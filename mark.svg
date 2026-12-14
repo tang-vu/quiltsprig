@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<rect width="1024" height="1024" fill="#174e43"/>
+<g transform="translate(512,512)">
+<g id="leaf">
+<path d="M-176 -352 L0 -176 L-176 0Z" fill="#ffede0"/>
+<path d="M176 -352 L0 -176 L176 0Z" fill="#f1806d"/>
+<path d="M-176 0 L0 -176 L176 0Z" fill="#ffbf4c"/>
+<path d="M-176 -352 L-176 -176 L-352 -176 Z" fill="#8bbc93"/>
+</g>
+<g transform="rotate(90)">
+<path d="M-176 -352 L0 -176 L-176 0Z" fill="#ffede0"/>
+<path d="M176 -352 L0 -176 L176 0Z" fill="#f1806d"/>
+<path d="M-176 0 L0 -176 L176 0Z" fill="#ffbf4c"/>
+<path d="M-176 -352 L-176 -176 L-352 -176 Z" fill="#8bbc93"/>
+</g>
+<g transform="rotate(180)">
+<path d="M-176 -352 L0 -176 L-176 0Z" fill="#ffede0"/>
+<path d="M176 -352 L0 -176 L176 0Z" fill="#f1806d"/>
+<path d="M-176 0 L0 -176 L176 0Z" fill="#ffbf4c"/>
+<path d="M-176 -352 L-176 -176 L-352 -176 Z" fill="#8bbc93"/>
+</g>
+<g transform="rotate(270)">
+<path d="M-176 -352 L0 -176 L-176 0Z" fill="#ffede0"/>
+<path d="M176 -352 L0 -176 L176 0Z" fill="#f1806d"/>
+<path d="M-176 0 L0 -176 L176 0Z" fill="#ffbf4c"/>
+<path d="M-176 -352 L-176 -176 L-352 -176 Z" fill="#8bbc93"/>
+</g>
+<path d="M0 -95 L95 0 L0 95 L-95 0Z" fill="#fff4d8"/>
+</g></svg>
