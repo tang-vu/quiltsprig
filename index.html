@@ -4,6 +4,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free star quilt pattern &amp; fabric guide · QuiltSprig</title>
 <meta name="description" content="Make a 48-inch sawtooth star quilt. Download a free printable cutting chart, check backing and binding, or get help with QuiltSprig on iPhone and iPad.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/">
+<meta property="og:title" content="Orchard stars · Free 48-inch quilt pattern">
+<meta property="og:description" content="Try your own fabric colors, share a quilt mockup and download the cutting chart.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Orchard stars quilt in pine, persimmon, blush and honey on cream">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -17,11 +27,19 @@
 <h1>Orchard stars</h1>
 <p>Four big stars, one weekend project. Make a 48″ square quilt with six fabrics, straight seams and two-at-a-time half-square triangles.</p>
 <a class="cta" href="orchard-stars.pdf" download>Download the pattern ↓</a>
-<p class="small">Includes a lettered map, yardage and cutting instructions. No sign-up.</p>
+<p class="small">Free PDF with the original colors, lettered map, yardage and cutting instructions. No sign-up.</p>
+<p class="small">Design your own pattern in QuiltSprig for iPhone and iPad. Planned at $4.99 in the US, paid once. <a href="#launch">Get a launch email</a></p>
 </div>
-<figure>
+<figure id="preview">
 <svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="A quilt with four eight-pointed patchwork stars"></svg>
-<figcaption><span>Try a palette</span><div class="choices" aria-label="Quilt colors"><button aria-pressed="true">Orchard</button><button aria-pressed="false">Sea</button><button aria-pressed="false">Plum</button></div></figcaption>
+<figcaption>
+<div class="toolbar"><span>Try a palette</span><div class="choices" role="group" aria-label="Quilt colors"><button aria-pressed="true">Orchard</button><button aria-pressed="false">Sea</button><button aria-pressed="false">Plum</button></div></div>
+<span>Tap any swatch to match your own fabrics.</span>
+<div id="swatches"></div>
+<div class="toolbar"><button id="copy" type="button">Copy this colorway’s link</button><span id="status" role="status"></span></div>
+<input hidden type="text" id="manual" readonly aria-label="Link to this colorway">
+</figcaption>
+<noscript><style>#quilt,figcaption{display:none}</style><img src="orchard-stars.png" alt="Orchard stars pattern" width="100%"></noscript>
 </figure>
 </section>
 <section id="guide">
@@ -36,7 +54,7 @@
 <section id="help">
 <p class="eyebrow">QuiltSprig for iPhone &amp; iPad · In development</p>
 <h2>Studio help</h2>
-<aside>
+<aside id="launch">
 <h3>Want to design your own?</h3>
 <p>QuiltSprig turns a grid you paint into a shopping list and a printable pattern. The planned US price is $4.99, paid once. The app is still in development.</p>
 <a href="mailto:tangvu421+quiltsprig@gmail.com?subject=QuiltSprig%20launch%20request&amp;body=Please%20email%20me%20once%20when%20QuiltSprig%20is%20available%20on%20the%20App%20Store.">Request one launch email ↗</a>
