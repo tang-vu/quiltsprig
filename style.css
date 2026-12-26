@@ -71,6 +71,13 @@ button{border:1px solid var(--line);background:none;color:var(--pine);font-weigh
 .steps{grid-template-columns:repeat(3,1fr);align-items:start;gap:clamp(24px,4vw,62px);margin-top:38px}
 .steps p,details p{color:#2e4d44}
 .chart{margin-top:24px}
+.pair-plans{margin-top:28px;padding:clamp(16px,3vw,32px);background:var(--mint);border-radius:20px;overflow-wrap:anywhere}
+.pair-plans h3{margin:0;font:normal clamp(24px,3vw,32px)/1.13 Georgia,serif;color:var(--deep)}
+.pair-plans p{margin:12px 0 18px;max-width:78ch}
+.pair-plans>div{display:flex;gap:12px;flex-wrap:wrap}
+.pair-plans a{padding:12px 18px;border-radius:12px;background:var(--cream);text-decoration:none;font-size:16px}
+.pair-plans a strong{display:block;font-size:18px;color:var(--deep)}
+.pair-plans a:hover,.pair-plans a:focus-visible{text-decoration:underline}
 .tool-link{margin:24px 0 0}.tool-link a{font-weight:650}
 details{padding:19px 0;border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
@@ -97,7 +104,7 @@ footer{padding:30px 0;gap:16px;flex-wrap:wrap}
 footer .brand{font-size:21px}
 .policy{max-width:740px;margin:auto}
 .policy h1{font-size:clamp(50px,6vw,76px)}
-.policy h3{margin-top:36px}
+.policy h2{margin:36px 0 12px;font-size:clamp(25px,3vw,32px);letter-spacing:-.02em}
 @media(max-width:960px){
   :root{--pad:4vw}
   .hero,#app,#help{gap:4vw}

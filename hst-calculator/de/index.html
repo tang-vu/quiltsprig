@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>HST-Rechner · Half Square Triangles, 2 oder 8 auf einmal | QuiltSprig</title>
+<meta name="description" content="Berechne Ausgangsquadrate, Trimmmaß und Stoffbedarf für Half Square Triangles (HST). Vergleiche 2 und 8 auf einmal. Drucke deinen Zuschnittplan in cm oder Inch.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/hst-calculator/de/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/hst-calculator/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/hst-calculator/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/hst-calculator/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/hst-calculator/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:title" content="HST-Rechner · Half Square Triangles, 2 oder 8 auf einmal | QuiltSprig">
+<meta property="og:description" content="Berechne Ausgangsquadrate, Trimmmaß und Stoffbedarf für Half Square Triangles (HST). Vergleiche 2 und 8 auf einmal. Drucke deinen Zuschnittplan in cm oder Inch.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/hst-calculator/de/">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Der Quilt Orchard stars mit vier Sternen in Orange, Rosa, Honiggelb und Tannengrün">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../hst.css">
+<script type="application/json" id="messages">{"exact":"Genaues Ausgangsmaß {square}. Trimme auf {trim}.","sameBuy":"Je {amount} kaufen","twoBuy":"Einkauf A {a} · B {b}","mapOne":"{label} · Ein Paar Quadrate ergibt {n} HST.","mapMany":"{label} · Nähe {k} Paare aus je zwei Quadraten für {n} HST.","hintIn":"Inch kannst du als 3,5, 3 1/2 oder 3½ eingeben.","hintCm":"Gib Zentimeter als 8,5 oder 8.5 ein.","errFinished":"Gib eine fertige Seite von {min} bis {max} ein.","errWidth":"Gib eine nutzbare Breite von {min} bis {max} ein.","errCount":"Gib eine ganze Zahl von 1 bis 9999 ein.","errExtra":"Gib einen ganzen Prozentsatz von 0 bis 50 ein.","errTest":"Gib ein positives Maß bis {max} ein.","invalid":"Prüfe die markierten Werte für den Zuschnittplan.","changed":"Maßeinheit geändert. Gib unvollständige Maße erneut ein.","missing":"Gib beide Maße des Probestücks ein.","short":"Zu klein. Mindestens eine Seite misst weniger als {trim}. Prüfe Ausgangsquadrate und Nahtzugabe und nähe ein neues Probepaar.","ready":"Beide Maße stimmen. Prüfe die rechten Winkel und ob die Naht zwei gegenüberliegende Ecken trifft.","trim":"Noch etwas Spielraum. Trimme auf {trim} pro Seite. Achte auf die Naht von Ecke zu Ecke und miss erneut.","pairs":"Stoffpaare · {n}","cant":"Zu schmal","need":"Für {mode} auf einmal braucht Stoff {letters} mindestens {size} nutzbare Breite.","needBoth":"Für {mode} auf einmal braucht jeder Stoff mindestens {size} nutzbare Breite.","offer":"Versuche es mit 2 auf einmal.","smaller":"Wähle eine kleinere fertige Seite oder breiteren Stoff.","one":"Schneide je Stoff ein Quadrat mit {size} Seitenlänge.","many":"Schneide je Stoff {n} Quadrate mit {size} Seitenlänge.","strip":"Schneide aus jedem Stoff {size} breite Streifen über die ganze Stoffbreite.","total":"Nähe {made} HST. Davon bleiben {spare} übrig. Trimme auf {trim}.","copied":"Planlink kopiert. Die Probemaße bleiben auf dieser Seite.","manual":"Markiere und kopiere den Link unten.","badLink":"Der Link ist unvollständig. Angezeigt wird das Beispiel Orchard stars.","sew2":"Lege A und B rechts auf rechts. Zeichne eine Diagonale ein. Nähe auf beiden Seiten im Abstand von je {seam}.","sew8":"Lege A und B rechts auf rechts. Zeichne beide Diagonalen ein. Nähe beidseits jeder Linie mit {seam} Abstand.","cut2":"Schneide zwischen den Nähten auf der markierten Diagonale. Klappe beide Teile auf.","cut8":"Halbiere das Quadrat zuerst waagerecht und senkrecht durch die Mitte. Schneide dann auf beiden Diagonalen.","inch":"in","or":"oder","methods":["2 auf einmal","8 auf einmal"]}</script>
+<script defer src="../plan.js"></script>
+<script defer src="../hst.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" tabindex="0">Zum HST-Rechner</a>
+<header>
+  <a class="brand" href="../../de/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Inhalt"><a href="../../de/#guide">Gratisanleitung</a><a href="#method">Rechenweg</a><a href="../../de/#help">Hilfe</a></nav>
+  <a class="store" aria-label="QuiltSprig im App Store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=HSTCalculatorDE&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main" tabindex="-1">
+  <section class="heading">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Kostenloser HST-Rechner</p>
+      <nav class="languages" aria-label="Sprache"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav>
+    </div>
+    <h1>Half Square Triangles</h1>
+    <p>Nähe aus zwei Stoffen zweifarbige Quadrate (HST). Vergleiche 2 oder 8 Stück auf einmal und drucke deinen Zuschnittplan.</p>
+  </section>
+  <noscript><p>Größentabelle und Rechenbeispiel sind unten zu finden. Aktiviere JavaScript für eigene Maße.</p></noscript>
+  <section id="tool" class="bench" hidden aria-label="Kostenloser HST-Rechner" data-unit="cm" data-method="2">
+    <div class="inputs">
+      <form id="measurements" autocomplete="off" novalidate aria-label="Deine Maße">
+        <div class="toolbar">
+          <h2>Ein Stoffpaar</h2>
+          <div role="group" id="units" aria-label="Maßeinheit">
+            <button type="button" data-unit="in" aria-pressed="false">Inch</button>
+            <button type="button" data-unit="cm" aria-pressed="true">cm</button>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+      <label for="finished">Fertige Seite</label>
+      <span class="entry"><input id="finished" name="finished" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="pair-help finished-error" required><span class="unit">cm</span></span>
+      <span id="finished-error" class="error" hidden></span>
+    </div>
+          <div class="field">
+      <label for="needed">Benötigte HST</label>
+      <span class="entry"><input id="needed" name="needed" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="pair-help needed-error" required></span>
+      <span id="needed-error" class="error" hidden></span>
+    </div>
+        </div>
+        <p id="pair-help" class="hint">Gib die Seitenlänge eines eingenähten Quadrats an. Zähle eine Kombination nach der anderen. A und B stehen hier für deine beiden Stoffe. <span id="format"></span></p>
+        <div class="two">
+          <div class="field">
+      <label for="a"><span class="swatch a" aria-hidden="true"></span>Breite A</label>
+      <span class="entry"><input id="a" name="a" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="width-help format a-error" required><span class="unit">cm</span></span>
+      <span id="a-error" class="error" hidden></span>
+    </div>
+          <div class="field">
+      <label for="b"><span class="swatch b" aria-hidden="true"></span>Breite B</label>
+      <span class="entry"><input id="b" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="width-help format b-error" required><span class="unit">cm</span></span>
+      <span id="b-error" class="error" hidden></span>
+    </div>
+        </div>
+        <p id="width-help" class="hint">Miss bei beiden Stoffen die nutzbare Breite ohne Webkanten.</p>
+        <div class="extra">
+          <div class="field">
+      <label for="extra">Reserve</label>
+      <span class="entry"><input id="extra" name="extra" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="extra-help extra-error"><span>%</span></span>
+      <span id="extra-error" class="error" hidden></span>
+    </div>
+          <p id="extra-help" class="hint">Optional für Einlaufen oder Verschnitt. Die Reserve erhöht die Einkaufsmenge. Die Schnittmaße bleiben gleich.</p>
+        </div>
+        <div class="tool-actions">
+          <button type="button" id="reset" class="text-link">Orchard stars laden</button>
+          <a class="jump" href="#results">Zum Plan ↓</a>
+        </div>
+        <p id="plan-alert" role="alert" class="error"></p>
+      </form>
+    </div>
+    <div id="results" role="region" aria-labelledby="plan-title" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="plan-title">Zuschnittplan</h2>
+        <button type="button" class="text-link" id="print">Plan drucken</button>
+      </div>
+      <div role="group" class="methods" aria-label="Nähmethode wählen">
+        <button type="button" id="method-2" data-method="2" aria-pressed="true">
+      <span class="method-title"><span>2 auf einmal</span><svg class="mini" width="23" height="12" viewBox="0 0 23 12" aria-hidden="true" focusable="false"><g transform="translate(1 1) rotate(0 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(12 1) rotate(90 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g></svg></span>
+      <strong id="square-2"></strong> <span class="starter">Ausgangsquadrat</span>
+      <span class="pair-count" id="pairs-2"></span>
+      <span class="compare" id="compare-2"></span>
+    </button>
+        <button type="button" id="method-8" data-method="8" aria-pressed="false">
+      <span class="method-title"><span>8 auf einmal</span><svg class="mini" width="45" height="23" viewBox="0 0 45 23" aria-hidden="true" focusable="false"><g transform="translate(1 1) rotate(0 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(12 1) rotate(90 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(23 1) rotate(180 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(34 1) rotate(270 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(1 12) rotate(270 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(12 12) rotate(0 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(23 12) rotate(90 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(34 12) rotate(180 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g></svg></span>
+      <strong id="square-8"></strong> <span class="starter">Ausgangsquadrat</span>
+      <span class="pair-count" id="pairs-8"></span>
+      <span class="compare" id="compare-8"></span>
+    </button>
+      </div>
+      <p id="unavailable" hidden></p>
+      <p id="summary" role="status" aria-atomic="true" class="sr-only"></p>
+      <div id="sheet" hidden>
+        <div class="print-only print-title"><span>QuiltSprig · Half Square Triangles</span><strong id="print-method"></strong></div>
+        <p id="instruction"></p>
+        <dl class="totals"><div><dt>Benötigt</dt><dd id="value-needed"></dd></div><div><dt>Genäht</dt><dd id="value-made"></dd></div><div><dt>Übrig</dt><dd id="value-spare"></dd></div><div><dt>Fertige Seite</dt><dd id="value-finished"></dd></div><div><dt>Trimmmaß</dt><dd id="value-trim"></dd></div></dl>
+        <p class="first-pair"><span>Nähe erst ein Probepaar. Stimmt das Maß, zählt es zur Gesamtmenge.</span> <a href="#trial">Probestück prüfen&nbsp;→</a></p>
+        <ol class="steps-hst" role="list">
+          <li><svg class="diagram" viewBox="0 0 126 106" width="126" height="106" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="sew-a" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff4db"/>
+      <path d="M2 2h.2M7 7h.2" stroke-linecap="round" stroke-width="2" stroke="#d3bd91"/>
+    </pattern>
+    <pattern id="sew-b" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c75536"/>
+      <path d="M-3 3L3-3M-3 15L15-3M9 15L15 9" fill="none" stroke="#f4a569" stroke-width="2"/>
+    </pattern>
+  </defs>
+      <rect x="28" y="17" width="82" height="82" fill="url(#sew-b)" stroke="#693326"/>
+      <rect x="17" y="6" width="82" height="82" fill="url(#sew-a)" stroke="#725f46"/>
+      <g transform="translate(17 6)">
+        <path class="marking" d="M0 0L82 82"/>
+        <path class="stitch" d="M0 8L74 82M8 0L82 74"/>
+        <g class="mode-eight">
+          <path class="marking" d="M0 82L82 0"/>
+          <path class="stitch" d="M0 74L74 0M8 82L82 8"/>
+        </g>
+      </g>
+</svg>
+    <div><strong><span aria-hidden="true">1 · </span>Nähen</strong><p id="sew-text"></p></div>
+  </li>
+          <li><svg class="diagram" viewBox="0 0 126 106" width="126" height="106" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="cut-a" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff4db"/>
+      <path d="M2 2h.2M7 7h.2" stroke-linecap="round" stroke-width="2" stroke="#d3bd91"/>
+    </pattern>
+    <pattern id="cut-b" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c75536"/>
+      <path d="M-3 3L3-3M-3 15L15-3M9 15L15 9" fill="none" stroke="#f4a569" stroke-width="2"/>
+    </pattern>
+  </defs>
+      <g class="mode-two">
+        <path d="M17 14v82h82Z" fill="url(#cut-a)" stroke="#725f46"/>
+        <path d="M28 5h82v82Z" fill="url(#cut-a)" stroke="#725f46"/>
+        <path class="stitch" d="M17 22L91 96M36 5L110 79"/>
+        <path class="blade" d="M20 7L107 94"/>
+      </g>
+      <g class="mode-eight" transform="translate(22 11)">
+        <rect width="82" height="82" fill="url(#cut-a)" stroke="#725f46"/>
+        <path class="fine-stitch" d="M0 6L76 82M6 0L82 76M0 76L76 0M6 82L82 6"/>
+        <path class="blade" d="M0 0L82 82M0 82L82 0"/>
+        <path class="blade" d="M41-8V90M-8 41H90"/>
+      </g>
+</svg>
+    <div><strong><span aria-hidden="true">2 · </span>Schneiden</strong><p id="cut-text"></p></div>
+  </li>
+          <li><svg class="diagram" viewBox="0 0 126 106" width="126" height="106" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="trim-a" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff4db"/>
+      <path d="M2 2h.2M7 7h.2" stroke-linecap="round" stroke-width="2" stroke="#d3bd91"/>
+    </pattern>
+    <pattern id="trim-b" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c75536"/>
+      <path d="M-3 3L3-3M-3 15L15-3M9 15L15 9" fill="none" stroke="#f4a569" stroke-width="2"/>
+    </pattern>
+  </defs>
+      <path d="M21 10h84v84Z" fill="url(#trim-a)"/>
+      <path d="M21 10v84h84Z" fill="url(#trim-b)"/>
+      <path d="M21 10l84 84" stroke="#183a34" stroke-width="1.8"/>
+      <rect x="21" y="10" width="84" height="84" stroke="#725f46" fill="none"/>
+      <rect x="28" y="17" width="70" height="70" stroke="white" stroke-width="4.5" fill="#fff" fill-opacity=".12"/>
+      <rect class="blade" x="28" y="17" width="70" height="70"/>
+      <path d="M32 87v7M36 87v4M40 87v4M44 87v4M48 87v7M52 87v4M56 87v4M60 87v4M64 87v7M68 87v4M72 87v4M76 87v4M80 87v7M84 87v4M88 87v4M92 87v4M96 87v7" stroke="#183a34"/>
+      <circle cx="28" cy="17" r="3.4" fill="#174e43"/>
+      <circle cx="98" cy="87" r="3.4" fill="#174e43"/>
+</svg>
+    <div><strong><span aria-hidden="true">3 · </span>Trimmen auf <span id="trim"></span></strong><p>Bügle das HST flach. Lege die 45°-Linie des Lineals auf die Naht. Begradige alle vier Seiten, sodass die Naht von Ecke zu Ecke läuft.</p></div>
+  </li>
+        </ol>
+        <p class="legend"><span class="sew-key">Naht</span><span class="cut-key">Schnitt</span>Skizzen sind nicht maßstabsgetreu.</p>
+        <table id="yardage">
+          <caption id="strip-note"></caption>
+          <thead><tr><th scope="col">Stoff</th><th scope="col"><span class="swatch a" aria-hidden="true"></span>A</th><th scope="col"><span class="swatch b" aria-hidden="true"></span>B</th></tr></thead>
+          <tbody>
+            <tr class="line-width"><th scope="row">Nutzbare Breite</th><td id="a-width"></td><td id="b-width"></td></tr>
+      <tr class="line-across"><th scope="row">Quadrate pro vollem Streifen</th><td id="a-across"></td><td id="b-across"></td></tr>
+      <tr class="line-strips"><th scope="row">Streifen gesamt</th><td id="a-strips"></td><td id="b-strips"></td></tr>
+      <tr class="line-last"><th scope="row">Quadrate aus letztem Streifen</th><td id="a-last"></td><td id="b-last"></td></tr>
+      <tr class="line-left"><th scope="row">Restbreite im letzten Streifen</th><td id="a-left"></td><td id="b-left"></td></tr>
+      <tr class="line-length"><th scope="row">Länge ohne Reserve</th><td id="a-length"></td><td id="b-length"></td></tr>
+      <tr class="line-order"><th scope="row">Einkauf <span id="margin"></span></th><td id="a-order"></td><td id="b-order"></td></tr>
+          </tbody>
+        </table>
+        <p class="hint shopping">Wähle Meter oder Yards. Der Einkauf enthält die Reserve und ist je Stoff auf volle 10 cm oder ⅛ yd aufgerundet. Prüfe die Schrittweite im Stoffladen.</p>
+        <p id="approx" class="hint" hidden>≈ steht für gerundete Inch-Angaben. Wechsle vor dem Zuschnitt zu cm für die genauen Maße. <span id="exact"></span></p>
+        <div class="print-only note-space"><strong>Stoffnamen oder Stoffproben</strong><div><span><span class="swatch a" aria-hidden="true"></span>A</span><span><span class="swatch b" aria-hidden="true"></span>B</span></div></div>
+        <div class="share">
+          <button type="button" class="text-link" id="copy">Planlink kopieren</button>
+          <span id="share-status" role="status">Der Link enthält nur Planmaße und Einstellungen.</span>
+          <label id="manual-link" hidden>Link zum Plan<input id="manual" autocomplete="off" readonly></label>
+        </div>
+      </div>
+    </div>
+    <div id="practice">
+    <div class="trial" id="trial" role="region" aria-labelledby="trial-heading" tabindex="-1">
+      <h2 id="trial-heading">Probestück prüfen</h2>
+      <p class="hint" id="trial-intro">Nähe zuerst ein Stoffpaar. Bügle ein HST flach und miss Breite und Höhe vor dem Einnähen.</p>
+      <p id="expect">Trimmmaß <strong id="target"></strong></p>
+      <div class="two">
+        <div class="field">
+      <label for="width">Breite</label>
+      <span class="entry"><input id="width" name="width" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="trial-intro expect width-error"><span class="unit">cm</span></span>
+      <span id="width-error" class="error" hidden></span>
+    </div>
+        <div class="field">
+      <label for="height">Höhe</label>
+      <span class="entry"><input id="height" name="height" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="trial-intro expect height-error"><span class="unit">cm</span></span>
+      <span id="height-error" class="error" hidden></span>
+    </div>
+      </div>
+      <p id="verdict" role="status"></p>
+    </div>
+    <div id="sample-map" role="region" aria-labelledby="map-title">
+        <h2 id="map-title">Welche HST gehören zusammen?</h2>
+        <p class="hint">Hebe eine Stoffkombination in Orchard stars hervor. Deine Maße bleiben dabei unverändert.</p>
+        <div class="map-body">
+          <svg id="map-figure" width="180" height="180" viewBox="0 0 160 160" role="img" aria-label="Stoffkombinationen in Orchard stars">
+            <rect width="160" height="160" fill="#fff3d8"/><g data-cells="ab"><path d="M20,0h20v20h-20ZM40,0h20v20h-20ZM0,20h20v20h-20ZM60,20h20v20h-20ZM0,40h20v20h-20ZM60,40h20v20h-20ZM20,60h20v20h-20ZM40,60h20v20h-20ZM100,80h20v20h-20ZM120,80h20v20h-20ZM80,100h20v20h-20ZM140,100h20v20h-20ZM80,120h20v20h-20ZM140,120h20v20h-20ZM100,140h20v20h-20ZM120,140h20v20h-20Z" fill="#fff3d8"/><path class="triangles" d="M40,20L20,20L20,0ZM60,0L60,20L40,20ZM0,20L20,20L20,40ZM60,40L60,20L80,20ZM20,40L20,60L0,60ZM80,60L60,60L60,40ZM20,80L20,60L40,60ZM40,60L60,60L60,80ZM120,100L100,100L100,80ZM140,80L140,100L120,100ZM80,100L100,100L100,120ZM140,120L140,100L160,100ZM100,120L100,140L80,140ZM160,140L140,140L140,120ZM100,160L100,140L120,140ZM120,140L140,140L140,160Z" fill="#ef704d"/><path class="outline" d="M20,0h20v20h-20ZM40,0h20v20h-20ZM0,20h20v20h-20ZM60,20h20v20h-20ZM0,40h20v20h-20ZM60,40h20v20h-20ZM20,60h20v20h-20ZM40,60h20v20h-20ZM100,80h20v20h-20ZM120,80h20v20h-20ZM80,100h20v20h-20ZM140,100h20v20h-20ZM80,120h20v20h-20ZM140,120h20v20h-20ZM100,140h20v20h-20ZM120,140h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g><g data-cells="ad"><path d="M100,0h20v20h-20ZM120,0h20v20h-20ZM80,20h20v20h-20ZM140,20h20v20h-20ZM80,40h20v20h-20ZM140,40h20v20h-20ZM100,60h20v20h-20ZM120,60h20v20h-20ZM20,80h20v20h-20ZM40,80h20v20h-20ZM0,100h20v20h-20ZM60,100h20v20h-20ZM0,120h20v20h-20ZM60,120h20v20h-20ZM20,140h20v20h-20ZM40,140h20v20h-20Z" fill="#fff3d8"/><path class="triangles" d="M120,20L100,20L100,0ZM140,0L140,20L120,20ZM80,20L100,20L100,40ZM140,40L140,20L160,20ZM100,40L100,60L80,60ZM160,60L140,60L140,40ZM100,80L100,60L120,60ZM120,60L140,60L140,80ZM40,100L20,100L20,80ZM60,80L60,100L40,100ZM0,100L20,100L20,120ZM60,120L60,100L80,100ZM20,120L20,140L0,140ZM80,140L60,140L60,120ZM20,160L20,140L40,140ZM40,140L60,140L60,160Z" fill="#234c43"/><path class="outline" d="M100,0h20v20h-20ZM120,0h20v20h-20ZM80,20h20v20h-20ZM140,20h20v20h-20ZM80,40h20v20h-20ZM140,40h20v20h-20ZM100,60h20v20h-20ZM120,60h20v20h-20ZM20,80h20v20h-20ZM40,80h20v20h-20ZM0,100h20v20h-20ZM60,100h20v20h-20ZM0,120h20v20h-20ZM60,120h20v20h-20ZM20,140h20v20h-20ZM40,140h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g><g data-cells="cf"><path d="M20,20h20v20h-20ZM40,20h20v20h-20ZM20,40h20v20h-20ZM40,40h20v20h-20ZM100,100h20v20h-20ZM120,100h20v20h-20ZM100,120h20v20h-20ZM120,120h20v20h-20Z" fill="#efab39"/><path class="triangles" d="M40,20L40,40L20,40ZM60,40L40,40L40,20ZM20,40L40,40L40,60ZM40,60L40,40L60,40ZM120,100L120,120L100,120ZM140,120L120,120L120,100ZM100,120L120,120L120,140ZM120,140L120,120L140,120Z" fill="#f7b1a3"/><path class="outline" d="M20,20h20v20h-20ZM40,20h20v20h-20ZM20,40h20v20h-20ZM40,40h20v20h-20ZM100,100h20v20h-20ZM120,100h20v20h-20ZM100,120h20v20h-20ZM120,120h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g><g data-cells="ef"><path d="M100,20h20v20h-20ZM120,20h20v20h-20ZM100,40h20v20h-20ZM120,40h20v20h-20ZM20,100h20v20h-20ZM40,100h20v20h-20ZM20,120h20v20h-20ZM40,120h20v20h-20Z" fill="#efab39"/><path class="triangles" d="M120,20L120,40L100,40ZM140,40L120,40L120,20ZM100,40L120,40L120,60ZM120,60L120,40L140,40ZM40,100L40,120L20,120ZM60,120L40,120L40,100ZM20,120L40,120L40,140ZM40,140L40,120L60,120Z" fill="#86ac87"/><path class="outline" d="M100,20h20v20h-20ZM120,20h20v20h-20ZM100,40h20v20h-20ZM120,40h20v20h-20ZM20,100h20v20h-20ZM40,100h20v20h-20ZM20,120h20v20h-20ZM40,120h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g>
+            <path d="M20 0v160M0 20h160M40 0v160M0 40h160M60 0v160M0 60h160M80 0v160M0 80h160M100 0v160M0 100h160M120 0v160M0 120h160M140 0v160M0 140h160" stroke="#594b33" stroke-width=".45" stroke-dasharray="1.5 1.5" opacity=".55" fill="none"/>
+          </svg>
+          <div id="map-groups" role="group" aria-label="Stoffkombinationen in Orchard stars"><button type="button" data-group="all" aria-pressed="true"><span>Alle</span><strong>48</strong></button><button type="button" data-group="ab" aria-pressed="false"><span>A + B</span><strong>16</strong></button><button type="button" data-group="ad" aria-pressed="false"><span>A + D</span><strong>16</strong></button><button type="button" data-group="cf" aria-pressed="false"><span>C + F</span><strong>8</strong></button><button type="button" data-group="ef" aria-pressed="false"><span>E + F</span><strong>8</strong></button></div>
+        </div>
+        <p id="map-status" role="status" class="hint">48 HST und 16 einfarbige Quadrate</p>
+        <a href="#app">So gruppiert QuiltSprig die Stoffpaare&nbsp;→</a>
+      </div>
+    </div>
+  </section>
+  <section id="method" aria-labelledby="method-title">
+    <div>
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Am Schneidetisch</p>
+      <h2 id="method-title">Zuschnitt und Trimmmaß</h2>
+      <div data-ruler="cm"><p>Für zwei HST addierst du 2,54 cm zur fertigen Seite. Für acht verdoppelst du die ganze Summe. Beide Methoden lassen etwas Spielraum. Trimme jedes gebügelte Quadrat auf die fertige Seite plus 1,27 cm.</p><table><caption>Zentimeter · ¼″ (0,635 cm) Nahtzugabe</caption><thead><tr><th scope="col">Fertig</th><th scope="col">2 auf einmal</th><th scope="col">8 auf einmal</th><th scope="col">Trimmen</th></tr></thead><tbody><tr><th scope="row">5</th><td>7,54</td><td>15,08</td><td>6,27</td></tr><tr><th scope="row">7,5</th><td>10,04</td><td>20,08</td><td>8,77</td></tr><tr><th scope="row">10</th><td>12,54</td><td>25,08</td><td>11,27</td></tr><tr><th scope="row">12,5</th><td>15,04</td><td>30,08</td><td>13,77</td></tr><tr><th scope="row">15,24</th><td>17,78</td><td>35,56</td><td>16,51</td></tr><tr><th scope="row">20</th><td>22,54</td><td>45,08</td><td>21,27</td></tr></tbody></table></div>
+      <div data-ruler="in" hidden><p>Für zwei HST addierst du 1″ zur fertigen Seite. Für acht verdoppelst du die ganze Summe. Trimme jedes gebügelte Quadrat auf die fertige Seite plus ½″.</p><table><caption>Inch · ¼″ Nahtzugabe</caption><thead><tr><th scope="col">Fertig</th><th scope="col">2 auf einmal</th><th scope="col">8 auf einmal</th><th scope="col">Trimmen</th></tr></thead><tbody><tr><th scope="row">2″</th><td>3″</td><td>6″</td><td>2½″</td></tr><tr><th scope="row">3″</th><td>4″</td><td>8″</td><td>3½″</td></tr><tr><th scope="row">4″</th><td>5″</td><td>10″</td><td>4½″</td></tr><tr><th scope="row">5″</th><td>6″</td><td>12″</td><td>5½″</td></tr><tr><th scope="row">6″</th><td>7″</td><td>14″</td><td>6½″</td></tr><tr><th scope="row">8″</th><td>9″</td><td>18″</td><td>8½″</td></tr></tbody></table></div>
+    </div>
+    <div id="example">
+      <h3>Beispiel Orchard stars</h3>
+      <p data-ruler="cm">Für die orangefarbenen Spitzen brauchst du 16 HST in Creme und Orange mit je 15,24 cm fertiger Seitenlänge. Für zwei auf einmal schneidest du aus A und B jeweils acht Quadrate à 17,78 cm. Für acht auf einmal brauchst du je zwei Quadrate à 35,56 cm. Trimme jedes HST auf 16,51 cm.</p>
+      <p data-ruler="in" hidden>Für die orangefarbenen Spitzen brauchst du 16 HST in Creme und Orange mit je 6″ fertiger Seitenlänge. Für zwei auf einmal schneidest du aus A und B jeweils acht Quadrate à 7″. Für acht auf einmal brauchst du je zwei Quadrate à 14″. Trimme jedes HST auf 6½″.</p>
+      <p><a href="../../de/#guide">Zur Anleitung für Orchard stars&nbsp;→</a></p>
+      <details><summary>Wie viel Stoff brauche ich?</summary><p>Teile die HST-Anzahl durch 2 oder 8 und runde auf ganze Stoffpaare auf. Teile die nutzbare Stoffbreite durch die Seite des Ausgangsquadrats und zähle nur ganze Quadrate. Teile die Anzahl der Paare durch diese Zahl. Runde auf volle Streifen auf und multipliziere mit der Streifenbreite. Wiederhole das für Stoff B.</p><p>Rechne jede Stoffkombination einzeln. Derselbe Stoff kann für mehrere Kombinationen aus einem Streifen geschnitten werden. Addierte Einkaufslisten können deshalb zu hoch ausfallen. Plane genug für Begradigen, Musterrapport und Einlaufen ein.</p></details>
+      <p class="references">Nähanleitungen auf Englisch<br><a lang="en" hreflang="en" href="https://suzyquilts.com/half-square-triangles-tutorial/">Suzy Quilts</a> · <a lang="en" hreflang="en" href="https://www.inquiringquilter.com/tutorialblog/half-square-triangles-eight-at-a-time">The Inquiring Quilter</a> · <a lang="en" hreflang="en" href="https://www.pennyspoolquilts.com/blogs/blog/half-square-triangles-eight-at-a-time-tutorial">Penny Spool Quilts</a></p>
+    </div>
+  </section>
+  <section id="app" aria-labelledby="app-title">
+    <div>
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>QuiltSprig für iPhone und iPad</p>
+      <h2 id="app-title">Den ganzen Quilt planen</h2>
+      <p>Zeichne deinen Quilt in QuiltSprig. Die App fasst gleiche Stoffpaare für jeweils zwei HST zusammen und exportiert Legeplan und Zuschnittliste als PDF. Die App ist auf Englisch und rechnet mit Inch und Yards. Nutze für acht HST auf einmal diesen Webrechner.</p>
+    </div>
+    <div class="get-app">
+      <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=HSTCalculatorDE&amp;mt=8">QuiltSprig im App Store <span aria-hidden="true">↗</span></a>
+      <p class="small">Einmal kaufen und offline entwerfen.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="brand" href="../../de/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+  <nav aria-label="Weitere Werkzeuge"><a href="../../calculator/de/">Rückseite und Einfassung</a><a href="../../de/#help">Hilfe</a></nav>
+  <a href="../../privacy/" hreflang="en">Datenschutz (Englisch)</a>
+</footer>
+</body></html>

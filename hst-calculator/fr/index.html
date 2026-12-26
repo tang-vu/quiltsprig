@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Calculateur de triangles demi-carrés (HST) par 2 ou 8 | QuiltSprig</title>
+<meta name="description" content="Calculez le côté des carrés de départ, la taille de recoupe et le métrage des triangles demi-carrés (HST) par 2 ou 8. Imprimez votre fiche en cm ou en pouces.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/hst-calculator/fr/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/hst-calculator/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/hst-calculator/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/hst-calculator/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/hst-calculator/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:title" content="Calculateur de triangles demi-carrés (HST) par 2 ou 8 | QuiltSprig">
+<meta property="og:description" content="Calculez le côté des carrés de départ, la taille de recoupe et le métrage des triangles demi-carrés (HST) par 2 ou 8. Imprimez votre fiche en cm ou en pouces.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/hst-calculator/fr/">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quilt Orchard stars avec quatre étoiles en patchwork orange, rose, miel et vert sapin">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../hst.css">
+<script type="application/json" id="messages">{"exact":"Côté exact du carré de départ de {square}. Recoupez à {trim}.","sameBuy":"{amount} par tissu","twoBuy":"Achat A {a} · B {b}","mapOne":"{label} · Une paire de carrés donne {n} HST.","mapMany":"{label} · Cousez {k} paires de carrés pour obtenir {n} HST.","hintIn":"En pouces, écrivez 3,5 ou encore 3 1/2 ou 3½.","hintCm":"En centimètres, écrivez 8,5 ou 8.5.","errFinished":"Saisissez un côté fini de {min} à {max}.","errWidth":"Saisissez une largeur utile de {min} à {max}.","errCount":"Saisissez un nombre entier de 1 à 9999.","errExtra":"Indiquez un pourcentage entier de 0 à 50.","errTest":"Indiquez une longueur positive jusqu’à {max}.","invalid":"Vérifiez les mesures signalées pour obtenir la fiche de coupe.","changed":"Unité modifiée. Saisissez à nouveau les mesures incomplètes.","missing":"Indiquez les deux mesures de votre essai.","short":"Trop petit. Un côté au moins mesure moins de {trim}. Vérifiez les carrés de départ et la marge de couture, puis refaites un essai.","ready":"Les deux côtés conviennent. Vérifiez les angles droits et la couture entre les coins opposés.","trim":"Il reste du tissu à retirer. Égalisez à {trim} de côté, couture d’un coin à l’autre. Mesurez à nouveau.","pairs":"Paires à coudre · {n}","cant":"Largeur insuffisante","need":"Par {mode}, il faut au moins {size} de largeur utile pour le tissu {letters}.","needBoth":"Par {mode}, chaque tissu doit avoir une largeur utile d’au moins {size}.","offer":"Essayez par 2.","smaller":"Essayez un côté fini plus petit ou un tissu plus large.","one":"Coupez un carré de {size} de côté dans chaque tissu.","many":"Coupez {n} carrés de {size} de côté dans chaque tissu.","strip":"Coupez des bandes de {size} de large sur toute la largeur de chaque tissu.","total":"Vous obtiendrez {made} HST, dont {spare} en plus. Recoupez à {trim}.","copied":"Lien copié. Les mesures d’essai restent sur cette page.","manual":"Sélectionnez et copiez le lien ci-dessous.","badLink":"Ce lien est incomplet. L’exemple Orchard stars est affiché.","sew2":"Superposez A et B endroit contre endroit. Tracez une diagonale. Piquez à {seam} de chaque côté du trait.","sew8":"Superposez A et B endroit contre endroit. Tracez les deux diagonales. Piquez à {seam} de chaque côté de chaque trait.","cut2":"Coupez sur la diagonale tracée, entre les deux coutures. Ouvrez les deux carrés.","cut8":"Coupez d’abord au milieu, horizontalement puis verticalement. Coupez ensuite sur les deux diagonales.","inch":"po","or":"ou","methods":["2 à la fois","8 à la fois"]}</script>
+<script defer src="../plan.js"></script>
+<script defer src="../hst.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" tabindex="0">Aller au calculateur</a>
+<header>
+  <a class="brand" href="../../fr/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Sommaire"><a href="../../fr/#guide">Modèle gratuit</a><a href="#method">Méthode</a><a href="../../fr/#help">Aide</a></nav>
+  <a class="store" aria-label="QuiltSprig sur l’App Store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=HSTCalculatorFR&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main" tabindex="-1">
+  <section class="heading">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Calculateur HST gratuit</p>
+      <nav class="languages" aria-label="Langue"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr" aria-current="page">Français</a></nav>
+    </div>
+    <h1>Triangles demi-carrés</h1>
+    <p>Avec deux tissus, réalisez 2 ou 8 carrés bicolores (HST) à la fois. Comparez les méthodes et imprimez votre fiche de coupe.</p>
+  </section>
+  <noscript><p>Le tableau des tailles et l’exemple ci-dessous restent disponibles. Activez JavaScript pour saisir vos mesures.</p></noscript>
+  <section id="tool" class="bench" hidden aria-label="Calculateur HST gratuit" data-unit="cm" data-method="2">
+    <div class="inputs">
+      <form id="measurements" autocomplete="off" novalidate aria-label="Vos mesures">
+        <div class="toolbar">
+          <h2>Deux tissus</h2>
+          <div role="group" id="units" aria-label="Unité">
+            <button type="button" data-unit="in" aria-pressed="false">Pouces</button>
+            <button type="button" data-unit="cm" aria-pressed="true">cm</button>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+      <label for="finished">Côté fini</label>
+      <span class="entry"><input id="finished" name="finished" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="pair-help finished-error" required><span class="unit">cm</span></span>
+      <span id="finished-error" class="error" hidden></span>
+    </div>
+          <div class="field">
+      <label for="needed">HST à prévoir</label>
+      <span class="entry"><input id="needed" name="needed" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="pair-help needed-error" required></span>
+      <span id="needed-error" class="error" hidden></span>
+    </div>
+        </div>
+        <p id="pair-help" class="hint">Indiquez le côté d’un carré cousu dans le quilt. Comptez une seule combinaison à la fois. A et B désignent ici les deux tissus choisis. <span id="format"></span></p>
+        <div class="two">
+          <div class="field">
+      <label for="a"><span class="swatch a" aria-hidden="true"></span>Largeur A</label>
+      <span class="entry"><input id="a" name="a" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="width-help format a-error" required><span class="unit">cm</span></span>
+      <span id="a-error" class="error" hidden></span>
+    </div>
+          <div class="field">
+      <label for="b"><span class="swatch b" aria-hidden="true"></span>Largeur B</label>
+      <span class="entry"><input id="b" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="width-help format b-error" required><span class="unit">cm</span></span>
+      <span id="b-error" class="error" hidden></span>
+    </div>
+        </div>
+        <p id="width-help" class="hint">Mesurez la largeur utile de chaque tissu, sans les deux lisières.</p>
+        <div class="extra">
+          <div class="field">
+      <label for="extra">Réserve</label>
+      <span class="entry"><input id="extra" name="extra" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="extra-help extra-error"><span>%</span></span>
+      <span id="extra-error" class="error" hidden></span>
+    </div>
+          <p id="extra-help" class="hint">Réserve facultative pour le retrait ou les erreurs. Elle augmente le métrage à acheter. Les coupes restent identiques.</p>
+        </div>
+        <div class="tool-actions">
+          <button type="button" id="reset" class="text-link">Recharger Orchard stars</button>
+          <a class="jump" href="#results">Voir la fiche ↓</a>
+        </div>
+        <p id="plan-alert" role="alert" class="error"></p>
+      </form>
+    </div>
+    <div id="results" role="region" aria-labelledby="plan-title" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="plan-title">Fiche de coupe</h2>
+        <button type="button" class="text-link" id="print">Imprimer</button>
+      </div>
+      <div role="group" class="methods" aria-label="Choisir une méthode">
+        <button type="button" id="method-2" data-method="2" aria-pressed="true">
+      <span class="method-title"><span>2 à la fois</span><svg class="mini" width="23" height="12" viewBox="0 0 23 12" aria-hidden="true" focusable="false"><g transform="translate(1 1) rotate(0 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(12 1) rotate(90 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g></svg></span>
+      <strong id="square-2"></strong> <span class="starter">carré de départ</span>
+      <span class="pair-count" id="pairs-2"></span>
+      <span class="compare" id="compare-2"></span>
+    </button>
+        <button type="button" id="method-8" data-method="8" aria-pressed="false">
+      <span class="method-title"><span>8 à la fois</span><svg class="mini" width="45" height="23" viewBox="0 0 45 23" aria-hidden="true" focusable="false"><g transform="translate(1 1) rotate(0 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(12 1) rotate(90 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(23 1) rotate(180 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(34 1) rotate(270 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(1 12) rotate(270 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(12 12) rotate(0 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(23 12) rotate(90 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g><g transform="translate(34 12) rotate(180 4.5 4.5)"><rect width="9" height="9" fill="#fff3d7"/><path d="M0 0v9h9Z" fill="#df633c"/></g></svg></span>
+      <strong id="square-8"></strong> <span class="starter">carré de départ</span>
+      <span class="pair-count" id="pairs-8"></span>
+      <span class="compare" id="compare-8"></span>
+    </button>
+      </div>
+      <p id="unavailable" hidden></p>
+      <p id="summary" role="status" aria-atomic="true" class="sr-only"></p>
+      <div id="sheet" hidden>
+        <div class="print-only print-title"><span>QuiltSprig · Triangles demi-carrés</span><strong id="print-method"></strong></div>
+        <p id="instruction"></p>
+        <dl class="totals"><div><dt>Prévus</dt><dd id="value-needed"></dd></div><div><dt>Obtenus</dt><dd id="value-made"></dd></div><div><dt>En plus</dt><dd id="value-spare"></dd></div><div><dt>Côté fini</dt><dd id="value-finished"></dd></div><div><dt>Recoupe</dt><dd id="value-trim"></dd></div></dl>
+        <p class="first-pair"><span>Cousez d’abord une paire d’essai. Si elle convient, comptez-la dans le total.</span> <a href="#trial">Vérifier un essai&nbsp;→</a></p>
+        <ol class="steps-hst" role="list">
+          <li><svg class="diagram" viewBox="0 0 126 106" width="126" height="106" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="sew-a" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff4db"/>
+      <path d="M2 2h.2M7 7h.2" stroke-linecap="round" stroke-width="2" stroke="#d3bd91"/>
+    </pattern>
+    <pattern id="sew-b" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c75536"/>
+      <path d="M-3 3L3-3M-3 15L15-3M9 15L15 9" fill="none" stroke="#f4a569" stroke-width="2"/>
+    </pattern>
+  </defs>
+      <rect x="28" y="17" width="82" height="82" fill="url(#sew-b)" stroke="#693326"/>
+      <rect x="17" y="6" width="82" height="82" fill="url(#sew-a)" stroke="#725f46"/>
+      <g transform="translate(17 6)">
+        <path class="marking" d="M0 0L82 82"/>
+        <path class="stitch" d="M0 8L74 82M8 0L82 74"/>
+        <g class="mode-eight">
+          <path class="marking" d="M0 82L82 0"/>
+          <path class="stitch" d="M0 74L74 0M8 82L82 8"/>
+        </g>
+      </g>
+</svg>
+    <div><strong><span aria-hidden="true">1 · </span>Coudre</strong><p id="sew-text"></p></div>
+  </li>
+          <li><svg class="diagram" viewBox="0 0 126 106" width="126" height="106" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="cut-a" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff4db"/>
+      <path d="M2 2h.2M7 7h.2" stroke-linecap="round" stroke-width="2" stroke="#d3bd91"/>
+    </pattern>
+    <pattern id="cut-b" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c75536"/>
+      <path d="M-3 3L3-3M-3 15L15-3M9 15L15 9" fill="none" stroke="#f4a569" stroke-width="2"/>
+    </pattern>
+  </defs>
+      <g class="mode-two">
+        <path d="M17 14v82h82Z" fill="url(#cut-a)" stroke="#725f46"/>
+        <path d="M28 5h82v82Z" fill="url(#cut-a)" stroke="#725f46"/>
+        <path class="stitch" d="M17 22L91 96M36 5L110 79"/>
+        <path class="blade" d="M20 7L107 94"/>
+      </g>
+      <g class="mode-eight" transform="translate(22 11)">
+        <rect width="82" height="82" fill="url(#cut-a)" stroke="#725f46"/>
+        <path class="fine-stitch" d="M0 6L76 82M6 0L82 76M0 76L76 0M6 82L82 6"/>
+        <path class="blade" d="M0 0L82 82M0 82L82 0"/>
+        <path class="blade" d="M41-8V90M-8 41H90"/>
+      </g>
+</svg>
+    <div><strong><span aria-hidden="true">2 · </span>Couper</strong><p id="cut-text"></p></div>
+  </li>
+          <li><svg class="diagram" viewBox="0 0 126 106" width="126" height="106" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="trim-a" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff4db"/>
+      <path d="M2 2h.2M7 7h.2" stroke-linecap="round" stroke-width="2" stroke="#d3bd91"/>
+    </pattern>
+    <pattern id="trim-b" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#c75536"/>
+      <path d="M-3 3L3-3M-3 15L15-3M9 15L15 9" fill="none" stroke="#f4a569" stroke-width="2"/>
+    </pattern>
+  </defs>
+      <path d="M21 10h84v84Z" fill="url(#trim-a)"/>
+      <path d="M21 10v84h84Z" fill="url(#trim-b)"/>
+      <path d="M21 10l84 84" stroke="#183a34" stroke-width="1.8"/>
+      <rect x="21" y="10" width="84" height="84" stroke="#725f46" fill="none"/>
+      <rect x="28" y="17" width="70" height="70" stroke="white" stroke-width="4.5" fill="#fff" fill-opacity=".12"/>
+      <rect class="blade" x="28" y="17" width="70" height="70"/>
+      <path d="M32 87v7M36 87v4M40 87v4M44 87v4M48 87v7M52 87v4M56 87v4M60 87v4M64 87v7M68 87v4M72 87v4M76 87v4M80 87v7M84 87v4M88 87v4M92 87v4M96 87v7" stroke="#183a34"/>
+      <circle cx="28" cy="17" r="3.4" fill="#174e43"/>
+      <circle cx="98" cy="87" r="3.4" fill="#174e43"/>
+</svg>
+    <div><strong><span aria-hidden="true">3 · </span>Recouper à <span id="trim"></span></strong><p>Repassez à plat. Alignez le repère à 45° de la règle sur la couture. Égalisez les quatre côtés en gardant la couture d’un coin à l’autre.</p></div>
+  </li>
+        </ol>
+        <p class="legend"><span class="sew-key">Couture</span><span class="cut-key">Coupe</span>Schémas sans échelle.</p>
+        <table id="yardage">
+          <caption id="strip-note"></caption>
+          <thead><tr><th scope="col">Tissu</th><th scope="col"><span class="swatch a" aria-hidden="true"></span>A</th><th scope="col"><span class="swatch b" aria-hidden="true"></span>B</th></tr></thead>
+          <tbody>
+            <tr class="line-width"><th scope="row">Largeur utile</th><td id="a-width"></td><td id="b-width"></td></tr>
+      <tr class="line-across"><th scope="row">Carrés par bande entière</th><td id="a-across"></td><td id="b-across"></td></tr>
+      <tr class="line-strips"><th scope="row">Bandes à couper</th><td id="a-strips"></td><td id="b-strips"></td></tr>
+      <tr class="line-last"><th scope="row">Carrés sur la dernière bande</th><td id="a-last"></td><td id="b-last"></td></tr>
+      <tr class="line-left"><th scope="row">Largeur restante sur la dernière bande</th><td id="a-left"></td><td id="b-left"></td></tr>
+      <tr class="line-length"><th scope="row">Longueur hors réserve</th><td id="a-length"></td><td id="b-length"></td></tr>
+      <tr class="line-order"><th scope="row">Achat <span id="margin"></span></th><td id="a-order"></td><td id="b-order"></td></tr>
+          </tbody>
+        </table>
+        <p class="hint shopping">Choisissez les mètres ou les yards. Réserve comprise, l’achat de chaque tissu est arrondi aux 10 cm ou au ⅛ de yard supérieurs. Vérifiez le pas de coupe de la boutique.</p>
+        <p id="approx" class="hint" hidden>≈ signale une mesure arrondie en pouces. Repassez en cm pour lire les mesures exactes avant de couper. <span id="exact"></span></p>
+        <div class="print-only note-space"><strong>Noms ou échantillons de tissu</strong><div><span><span class="swatch a" aria-hidden="true"></span>A</span><span><span class="swatch b" aria-hidden="true"></span>B</span></div></div>
+        <div class="share">
+          <button type="button" class="text-link" id="copy">Copier le lien</button>
+          <span id="share-status" role="status">Le lien contient uniquement les mesures et les réglages de la fiche.</span>
+          <label id="manual-link" hidden>Lien de la fiche<input id="manual" autocomplete="off" readonly></label>
+        </div>
+      </div>
+    </div>
+    <div id="practice">
+    <div class="trial" id="trial" role="region" aria-labelledby="trial-heading" tabindex="-1">
+      <h2 id="trial-heading">Vérifier un essai</h2>
+      <p class="hint" id="trial-intro">Cousez d’abord une paire. Repassez un HST à plat et mesurez ses deux côtés avant de l’assembler au quilt.</p>
+      <p id="expect">Côté après recoupe <strong id="target"></strong></p>
+      <div class="two">
+        <div class="field">
+      <label for="width">Largeur</label>
+      <span class="entry"><input id="width" name="width" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="trial-intro expect width-error"><span class="unit">cm</span></span>
+      <span id="width-error" class="error" hidden></span>
+    </div>
+        <div class="field">
+      <label for="height">Hauteur</label>
+      <span class="entry"><input id="height" name="height" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="trial-intro expect height-error"><span class="unit">cm</span></span>
+      <span id="height-error" class="error" hidden></span>
+    </div>
+      </div>
+      <p id="verdict" role="status"></p>
+    </div>
+    <div id="sample-map" role="region" aria-labelledby="map-title">
+        <h2 id="map-title">Quels HST vont ensemble ?</h2>
+        <p class="hint">Repérez une combinaison de tissus dans Orchard stars. Cet exemple conserve vos mesures.</p>
+        <div class="map-body">
+          <svg id="map-figure" width="180" height="180" viewBox="0 0 160 160" role="img" aria-label="Combinaisons de tissus dans Orchard stars">
+            <rect width="160" height="160" fill="#fff3d8"/><g data-cells="ab"><path d="M20,0h20v20h-20ZM40,0h20v20h-20ZM0,20h20v20h-20ZM60,20h20v20h-20ZM0,40h20v20h-20ZM60,40h20v20h-20ZM20,60h20v20h-20ZM40,60h20v20h-20ZM100,80h20v20h-20ZM120,80h20v20h-20ZM80,100h20v20h-20ZM140,100h20v20h-20ZM80,120h20v20h-20ZM140,120h20v20h-20ZM100,140h20v20h-20ZM120,140h20v20h-20Z" fill="#fff3d8"/><path class="triangles" d="M40,20L20,20L20,0ZM60,0L60,20L40,20ZM0,20L20,20L20,40ZM60,40L60,20L80,20ZM20,40L20,60L0,60ZM80,60L60,60L60,40ZM20,80L20,60L40,60ZM40,60L60,60L60,80ZM120,100L100,100L100,80ZM140,80L140,100L120,100ZM80,100L100,100L100,120ZM140,120L140,100L160,100ZM100,120L100,140L80,140ZM160,140L140,140L140,120ZM100,160L100,140L120,140ZM120,140L140,140L140,160Z" fill="#ef704d"/><path class="outline" d="M20,0h20v20h-20ZM40,0h20v20h-20ZM0,20h20v20h-20ZM60,20h20v20h-20ZM0,40h20v20h-20ZM60,40h20v20h-20ZM20,60h20v20h-20ZM40,60h20v20h-20ZM100,80h20v20h-20ZM120,80h20v20h-20ZM80,100h20v20h-20ZM140,100h20v20h-20ZM80,120h20v20h-20ZM140,120h20v20h-20ZM100,140h20v20h-20ZM120,140h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g><g data-cells="ad"><path d="M100,0h20v20h-20ZM120,0h20v20h-20ZM80,20h20v20h-20ZM140,20h20v20h-20ZM80,40h20v20h-20ZM140,40h20v20h-20ZM100,60h20v20h-20ZM120,60h20v20h-20ZM20,80h20v20h-20ZM40,80h20v20h-20ZM0,100h20v20h-20ZM60,100h20v20h-20ZM0,120h20v20h-20ZM60,120h20v20h-20ZM20,140h20v20h-20ZM40,140h20v20h-20Z" fill="#fff3d8"/><path class="triangles" d="M120,20L100,20L100,0ZM140,0L140,20L120,20ZM80,20L100,20L100,40ZM140,40L140,20L160,20ZM100,40L100,60L80,60ZM160,60L140,60L140,40ZM100,80L100,60L120,60ZM120,60L140,60L140,80ZM40,100L20,100L20,80ZM60,80L60,100L40,100ZM0,100L20,100L20,120ZM60,120L60,100L80,100ZM20,120L20,140L0,140ZM80,140L60,140L60,120ZM20,160L20,140L40,140ZM40,140L60,140L60,160Z" fill="#234c43"/><path class="outline" d="M100,0h20v20h-20ZM120,0h20v20h-20ZM80,20h20v20h-20ZM140,20h20v20h-20ZM80,40h20v20h-20ZM140,40h20v20h-20ZM100,60h20v20h-20ZM120,60h20v20h-20ZM20,80h20v20h-20ZM40,80h20v20h-20ZM0,100h20v20h-20ZM60,100h20v20h-20ZM0,120h20v20h-20ZM60,120h20v20h-20ZM20,140h20v20h-20ZM40,140h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g><g data-cells="cf"><path d="M20,20h20v20h-20ZM40,20h20v20h-20ZM20,40h20v20h-20ZM40,40h20v20h-20ZM100,100h20v20h-20ZM120,100h20v20h-20ZM100,120h20v20h-20ZM120,120h20v20h-20Z" fill="#efab39"/><path class="triangles" d="M40,20L40,40L20,40ZM60,40L40,40L40,20ZM20,40L40,40L40,60ZM40,60L40,40L60,40ZM120,100L120,120L100,120ZM140,120L120,120L120,100ZM100,120L120,120L120,140ZM120,140L120,120L140,120Z" fill="#f7b1a3"/><path class="outline" d="M20,20h20v20h-20ZM40,20h20v20h-20ZM20,40h20v20h-20ZM40,40h20v20h-20ZM100,100h20v20h-20ZM120,100h20v20h-20ZM100,120h20v20h-20ZM120,120h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g><g data-cells="ef"><path d="M100,20h20v20h-20ZM120,20h20v20h-20ZM100,40h20v20h-20ZM120,40h20v20h-20ZM20,100h20v20h-20ZM40,100h20v20h-20ZM20,120h20v20h-20ZM40,120h20v20h-20Z" fill="#efab39"/><path class="triangles" d="M120,20L120,40L100,40ZM140,40L120,40L120,20ZM100,40L120,40L120,60ZM120,60L120,40L140,40ZM40,100L40,120L20,120ZM60,120L40,120L40,100ZM20,120L40,120L40,140ZM40,140L40,120L60,120Z" fill="#86ac87"/><path class="outline" d="M100,20h20v20h-20ZM120,20h20v20h-20ZM100,40h20v20h-20ZM120,40h20v20h-20ZM20,100h20v20h-20ZM40,100h20v20h-20ZM20,120h20v20h-20ZM40,120h20v20h-20Z" fill="none" stroke="#172c24" stroke-width="1.4"/></g>
+            <path d="M20 0v160M0 20h160M40 0v160M0 40h160M60 0v160M0 60h160M80 0v160M0 80h160M100 0v160M0 100h160M120 0v160M0 120h160M140 0v160M0 140h160" stroke="#594b33" stroke-width=".45" stroke-dasharray="1.5 1.5" opacity=".55" fill="none"/>
+          </svg>
+          <div id="map-groups" role="group" aria-label="Combinaisons de tissus dans Orchard stars"><button type="button" data-group="all" aria-pressed="true"><span>Tous</span><strong>48</strong></button><button type="button" data-group="ab" aria-pressed="false"><span>A + B</span><strong>16</strong></button><button type="button" data-group="ad" aria-pressed="false"><span>A + D</span><strong>16</strong></button><button type="button" data-group="cf" aria-pressed="false"><span>C + F</span><strong>8</strong></button><button type="button" data-group="ef" aria-pressed="false"><span>E + F</span><strong>8</strong></button></div>
+        </div>
+        <p id="map-status" role="status" class="hint">48 HST et 16 carrés unis</p>
+        <a href="#app">Comment QuiltSprig regroupe les tissus&nbsp;→</a>
+      </div>
+    </div>
+  </section>
+  <section id="method" aria-labelledby="method-title">
+    <div>
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>À la table de coupe</p>
+      <h2 id="method-title">Départ et recoupe</h2>
+      <div data-ruler="cm"><p>Pour deux HST, ajoutez 2,54 cm au côté fini. Pour huit, doublez la somme obtenue. Les deux méthodes laissent de quoi égaliser chaque carré repassé au côté fini augmenté de 1,27 cm.</p><table><caption>Centimètres · marge de couture de ¼″ (0,635 cm)</caption><thead><tr><th scope="col">Fini</th><th scope="col">Par 2</th><th scope="col">Par 8</th><th scope="col">Recoupe</th></tr></thead><tbody><tr><th scope="row">5</th><td>7,54</td><td>15,08</td><td>6,27</td></tr><tr><th scope="row">7,5</th><td>10,04</td><td>20,08</td><td>8,77</td></tr><tr><th scope="row">10</th><td>12,54</td><td>25,08</td><td>11,27</td></tr><tr><th scope="row">12,5</th><td>15,04</td><td>30,08</td><td>13,77</td></tr><tr><th scope="row">15,24</th><td>17,78</td><td>35,56</td><td>16,51</td></tr><tr><th scope="row">20</th><td>22,54</td><td>45,08</td><td>21,27</td></tr></tbody></table></div>
+      <div data-ruler="in" hidden><p>Pour deux HST, ajoutez 1″ au côté fini. Pour huit, doublez la somme obtenue. Repassez, puis recoupez chaque carré au côté fini augmenté de ½″.</p><table><caption>Pouces · marge de couture de ¼″</caption><thead><tr><th scope="col">Fini</th><th scope="col">Par 2</th><th scope="col">Par 8</th><th scope="col">Recoupe</th></tr></thead><tbody><tr><th scope="row">2″</th><td>3″</td><td>6″</td><td>2½″</td></tr><tr><th scope="row">3″</th><td>4″</td><td>8″</td><td>3½″</td></tr><tr><th scope="row">4″</th><td>5″</td><td>10″</td><td>4½″</td></tr><tr><th scope="row">5″</th><td>6″</td><td>12″</td><td>5½″</td></tr><tr><th scope="row">6″</th><td>7″</td><td>14″</td><td>6½″</td></tr><tr><th scope="row">8″</th><td>9″</td><td>18″</td><td>8½″</td></tr></tbody></table></div>
+    </div>
+    <div id="example">
+      <h3>Exemple Orchard stars</h3>
+      <p data-ruler="cm">Pour les pointes orange, prévoyez 16 HST crème et orange de 15,24 cm de côté fini. Par deux, coupez huit carrés de 17,78 cm dans chaque tissu. Par huit, coupez deux carrés de 35,56 cm dans chacun. Recoupez chaque HST à 16,51 cm.</p>
+      <p data-ruler="in" hidden>Pour les pointes orange, prévoyez 16 HST crème et orange de 6″ de côté fini. Par deux, coupez huit carrés de 7″ dans chaque tissu. Par huit, coupez deux carrés de 14″ dans chacun. Recoupez chaque HST à 6½″.</p>
+      <p><a href="../../fr/#guide">Voir le modèle Orchard stars&nbsp;→</a></p>
+      <details><summary>Quel métrage acheter ?</summary><p>Divisez le nombre de HST par 2 ou 8 et arrondissez à la paire supérieure. Divisez la largeur utile par le côté du carré de départ et ne gardez que les carrés entiers. Divisez le nombre de paires par cette capacité. Arrondissez à la bande entière supérieure, puis multipliez par la largeur d’une bande. Répétez pour le tissu B.</p><p>Calculez une combinaison à la fois. Une même bande peut servir à plusieurs combinaisons. Additionner des listes séparées risque donc de surestimer les besoins. Prévoyez une marge pour redresser les bords, raccorder les motifs et compenser le retrait.</p></details>
+      <p class="references">Tutoriels de couture en anglais<br><a lang="en" hreflang="en" href="https://suzyquilts.com/half-square-triangles-tutorial/">Suzy Quilts</a> · <a lang="en" hreflang="en" href="https://www.inquiringquilter.com/tutorialblog/half-square-triangles-eight-at-a-time">The Inquiring Quilter</a> · <a lang="en" hreflang="en" href="https://www.pennyspoolquilts.com/blogs/blog/half-square-triangles-eight-at-a-time-tutorial">Penny Spool Quilts</a></p>
+    </div>
+  </section>
+  <section id="app" aria-labelledby="app-title">
+    <div>
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>QuiltSprig pour iPhone et iPad</p>
+      <h2 id="app-title">Dessinez tout le quilt</h2>
+      <p>Dans QuiltSprig, coloriez votre motif. L’app regroupe les paires de tissus pour coudre deux HST à la fois et exporte le plan et la liste de coupe en PDF. L’app est en anglais, en pouces et en yards. Pour huit HST à la fois, utilisez ce calculateur en ligne.</p>
+    </div>
+    <div class="get-app">
+      <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=HSTCalculatorFR&amp;mt=8">QuiltSprig sur l’App Store <span aria-hidden="true">↗</span></a>
+      <p class="small">Un achat unique. Créez hors ligne.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="brand" href="../../fr/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+  <nav aria-label="Autres outils"><a href="../../calculator/fr/">Dos et finition</a><a href="../../fr/#help">Aide</a></nav>
+  <a href="../../privacy/" hreflang="en">Confidentialité (anglais)</a>
+</footer>
+</body></html>
