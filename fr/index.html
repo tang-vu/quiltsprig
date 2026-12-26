@@ -23,6 +23,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
+<script defer src="../quilt.js"></script>
+<noscript><style>#preview figcaption{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Aller au modèle</a>
@@ -47,7 +49,7 @@
     </div>
     <figure id="preview">
       <div class="cloth">
-        <svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Quatre étoiles à huit branches, orange et vert sapin, sur un fond crème">
+        <svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Quatre étoiles à huit branches en patchwork">
           <defs>
             <g id="star">
               <path fill="currentColor" d="M50 0 100 50 150 0V50H200L150 100 200 150H150V200L100 150 50 200V150H0L50 100 0 50H50Z"/>
@@ -66,7 +68,16 @@
           <rect width="400" height="400" fill="url(#stitches)"/>
         </svg>
       </div>
-      <figcaption><span>Les étoiles orange et vertes alternent sur le fond crème. Vous pouvez <a href="../#preview" hreflang="en">essayer d’autres couleurs</a> sur la page en anglais.</span></figcaption>
+      <figcaption>
+        <div class="toolbar"><strong>Choisir une palette</strong>
+          <div class="choices" role="group" aria-label="Couleurs du quilt"><button type="button" aria-pressed="true">Verger</button><button type="button" aria-pressed="false">Mer</button><button type="button" aria-pressed="false">Prune</button></div>
+        </div>
+        <div id="swatches"></div>
+        <div class="toolbar"><span>Touchez un tissu pour changer sa couleur.</span><button id="copy" type="button" class="text-link">Copier le lien de la palette</button></div>
+        <a id="swatch-card" href="../swatch-card/fr/">Imprimer mon nuancier et estimer le coût du tissu →</a>
+        <span id="status" role="status"></span>
+        <input hidden type="text" id="manual" readonly aria-label="Lien vers ces couleurs">
+      </figcaption>
     </figure>
   </section>
   <section id="guide" aria-labelledby="shopping">
@@ -127,6 +138,15 @@
       <p><strong>L’interface et les PDF sont en anglais. Les mesures sont en pouces et en yards.</strong> Vous pouvez travailler hors ligne. Vos projets sont enregistrés sur votre appareil.</p>
       <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=OrchardFR&amp;mt=8">QuiltSprig sur l’App Store <span aria-hidden="true">↗</span></a>
       <p class="small">Achat unique, sans abonnement ni publicité. À partir d’iOS ou d’iPadOS 17. Le modèle gratuit ci-dessus s’utilise aussi sans l’app.</p>
+      <details class="watch">
+        <summary>Voir la démonstration (24 secondes)</summary>
+        <video controls playsinline preload="none" width="720" height="1280" poster="../walkthrough.jpg" aria-label="Création d’Orchard stars dans QuiltSprig" aria-describedby="demo-description">
+          <source src="../walkthrough.mp4" type="video/mp4">
+          <track kind="captions" src="../walkthrough-fr.vtt" srclang="fr" label="Français" default>
+          <a href="../walkthrough.mp4">Télécharger la vidéo</a>
+        </video>
+        <p id="demo-description" class="small">Pour le dessus de 48″ de côté, le modèle d’origine demande 3⅛ yards avec une largeur utile de 42″. Dans cette vidéo en accéléré, la rotation des triangles et la coloration des carrés portent le total à 3½ yards. Les lettres du PDF indiquent où placer chaque tissu. Musique instrumentale uniquement.</p>
+      </details>
     </div>
     <figure class="screens">
       <img loading="lazy" src="../design.png" width="1206" height="2622" alt="Le modèle Orchard stars et ses six tissus affichés sur iPhone">

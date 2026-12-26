@@ -72,5 +72,5 @@ function decodePlan(hash) {
   return {unit,data};
 }
 if(typeof module!=="undefined") module.exports={
-  INCH,CM,defaultPlan,validDimension,measure,plan,yardage,encodePlan,decodePlan
+  INCH,CM,defaultPlan,validDimension,measure,lengthInfo,plan,yardage,encodePlan,decodePlan
 };

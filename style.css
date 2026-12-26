@@ -63,6 +63,8 @@ button{border:1px solid var(--line);background:none;color:var(--pine);font-weigh
 #swatches input::-webkit-color-swatch{border:1px solid var(--line);border-radius:5px}
 #swatches input::-moz-color-swatch{border:1px solid var(--line);border-radius:5px}
 #manual{width:100%;min-width:0;font-size:16px;padding:9px}
+#swatch-card{font-weight:650;display:block;padding-block:6px;text-decoration-thickness:1px}
+@media(max-width:500px){.choices button{padding-inline:10px}}
 #status:empty{display:none}
 .text-link{border:none;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
 #launch{scroll-margin-top:1em}

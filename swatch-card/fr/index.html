@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Nuancier à imprimer et calcul du coût du tissu | QuiltSprig</title>
+<meta name="description" content="Associez six tissus pour le dessus du quilt Orchard stars. Estimez le coût en mètres ou en yards et imprimez une liste de courses avec vos échantillons.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/swatch-card/fr/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/swatch-card/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/swatch-card/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/swatch-card/fr/">
+<meta property="og:title" content="Nuancier à imprimer et calcul du coût du tissu | QuiltSprig">
+<meta property="og:description" content="Associez six tissus pour le dessus du quilt Orchard stars. Estimez le coût en mètres ou en yards et imprimez une liste de courses avec vos échantillons.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quilt Orchard stars aux tons crème, orange et vert sapin">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../card.css">
+<script defer src="../../quilt.js"></script>
+<script defer src="../../calculator/plan.js"></script>
+<script defer src="../estimate.js"></script>
+<script defer src="../card.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au nuancier</a>
+<header>
+  <a class="brand" href="../../fr/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Menu"><a id="pattern" href="../../fr/">Modèle gratuit</a><a href="#about">Mode d’emploi</a><a href="../../fr/#help">Aide</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=SwatchCardFR&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Orchard stars · 48″ × 48″</p>
+    <h1 id="title">Mon nuancier</h1>
+    <p>Associez six tissus, cochez ceux que vous avez déjà en quantité suffisante et emportez votre liste en boutique.</p>
+    <noscript><p>Activez JavaScript pour personnaliser votre nuancier. Le modèle gratuit contient une liste pour une largeur utile de 42″. <a href="../../fr/#guide">Modèle gratuit →</a></p></noscript>
+  </section>
+  <form id="sheet" aria-label="Nuancier pour Orchard stars" autocomplete="off" novalidate hidden>
+    <div class="side">
+      <figure>
+        <div class="cloth"><svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Quatre étoiles en patchwork dans vos six couleurs"></svg></div>
+        <figcaption><div class="toolbar"><strong>Choisir une palette</strong><div class="choices" role="group" aria-label="Couleurs du quilt"><button type="button" aria-pressed="true">Verger</button><button type="button" aria-pressed="false">Mer</button><button type="button" aria-pressed="false">Prune</button></div></div>
+          <span>Touchez une couleur de la liste pour la modifier. Ajoutez le nom ou la référence du tissu si vous le souhaitez.</span>
+        </figcaption>
+      </figure>
+      <div class="totals" role="status" aria-atomic="true">
+        <dl>
+          <div><dt>Dessus entier</dt><dd id="whole"></dd></div>
+          <div><dt>Reste à acheter</dt><dd id="need"></dd></div>
+          <div><dt>Coût estimé</dt><dd id="money" data-blank="Saisir un prix"></dd></div>
+        </dl>
+        <p id="complete" hidden>Vous avez déjà les six tissus.</p>
+        <p id="invalid" hidden>Vérifiez le champ indiqué avant d’imprimer.</p>
+      </div>
+      <button class="cta print" type="button">Imprimer le nuancier</button>
+      <span class="small">A4 ou US Letter • 1 page</span>
+    </div>
+    <div class="work">
+      <h2>Choisissez vos tissus</h2>
+      <div class="settings">
+        <div>
+          <label for="width">Largeur utile</label>
+          <div class="pair"><input type="text" id="width" inputmode="decimal" aria-describedby="width-error" required maxlength="12">
+          <select id="scale" aria-label="Unité de largeur"><option value="in">po</option><option value="cm" selected>cm</option></select></div>
+        </div>
+        <div><label for="unit">Achat en</label><select id="unit"><option value="yd">Yards (⅛ yd)</option><option value="m" selected>Mètres (10 cm)</option></select></div>
+        <div><label for="rate">Prix par <span id="rate-unit"></span></label>
+          <input id="rate" type="text" inputmode="decimal" aria-describedby="rate-error" maxlength="12" placeholder="Facultatif"></div>
+        <div><label for="currency">Devise</label><select id="currency"><option>USD</option><option selected>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CZK</option><option>DKK</option><option>HUF</option><option>PLN</option><option>RON</option><option>SEK</option><option>CHF</option></select></div>
+      </div>
+      <p class="error" id="width-error" hidden>Saisissez une largeur de 18 à 72 pouces ou de 45,72 à 182,88 cm, avec quatre décimales au maximum.</p>
+      <p class="error" id="rate-error" hidden>Saisissez un prix de 0 à 99999,99 avec deux décimales au maximum ou laissez le champ vide.</p>
+      <p class="small">Mesurez sans les lisières. Le prix s’applique à tous les tissus. Vous pouvez saisir un prix différent pour chaque unité et chaque devise.</p>
+      <ol id="fabrics" aria-label="Choisissez vos tissus">
+        <li>
+          <label class="picker"><input type="color" value="#fff3d8" aria-label="Couleur du tissu A"><b>A</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Nom ou référence" aria-label="Nom ou référence · Tissu A" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Stock suffisant · Tissu A">Stock suffisant</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#ef704d" aria-label="Couleur du tissu B"><b>B</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Nom ou référence" aria-label="Nom ou référence · Tissu B" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Stock suffisant · Tissu B">Stock suffisant</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#f7b1a3" aria-label="Couleur du tissu C"><b>C</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Nom ou référence" aria-label="Nom ou référence · Tissu C" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Stock suffisant · Tissu C">Stock suffisant</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#234c43" aria-label="Couleur du tissu D"><b>D</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Nom ou référence" aria-label="Nom ou référence · Tissu D" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Stock suffisant · Tissu D">Stock suffisant</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#86ac87" aria-label="Couleur du tissu E"><b>E</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Nom ou référence" aria-label="Nom ou référence · Tissu E" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Stock suffisant · Tissu E">Stock suffisant</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#efab39" aria-label="Couleur du tissu F"><b>F</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Nom ou référence" aria-label="Nom ou référence · Tissu F" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Stock suffisant · Tissu F">Stock suffisant</label>
+        </li>
+      </ol>
+      <p class="receipt" id="receipt"></p>
+      <p class="small">Les noms et les prix restent dans cet onglet. Seules les couleurs figurent dans le lien. Imprimez la fiche ou enregistrez-la en PDF avant de quitter la page.</p>
+      <button type="button" class="cta print">Imprimer le nuancier</button>
+    </div>
+  </form>
+  <section id="about" aria-labelledby="about-title">
+    <h2 id="about-title">Que comprend la liste ?</h2>
+    <div class="how"><p>Les lettres A à F correspondent au modèle gratuit, même si vous changez les couleurs. Le dessus demande 16 carrés unis de 6½″ et 48 carrés de départ de 7″.</p><p>Chaque taille de carré se coupe dans des bandes de pleine largeur. La quantité de chaque tissu est arrondie au ⅛ de yard ou aux 10 cm supérieurs. Prévoyez une marge pour le retrait, les raccords et les erreurs. Si les largeurs varient, utilisez la plus petite largeur utile.</p><p>Cochez un tissu uniquement si vous en avez assez pour toutes les pièces. Le coût additionne les montants restant à acheter, arrondis au centime par tissu. Il exclut les taxes, le transport, le molleton, le dos et la bordure.</p></div>
+    <p class="tool-link"><a href="../../orchard-stars.pdf" hreflang="en" download>Télécharger le plan avec les lettres (PDF en anglais) →</a></p>
+    <p class="tool-link"><a id="backing" href="../../calculator/fr/">Calculer le métrage du dos et de la bordure →</a></p>
+  </section>
+  <section id="app" aria-labelledby="app-title">
+    <div>
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>QuiltSprig</p>
+      <h2 id="app-title">À vous de créer</h2>
+      <p>Changez la taille des carrés ou dessinez vos blocs dans QuiltSprig. La fiche de coupe se met à jour. Emportez le plan et la liste des tissus en boutique.</p>
+      <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=SwatchCardFR&amp;mt=8">Voir QuiltSprig sur l’App Store <span aria-hidden="true">↗</span></a>
+      <p class="small">Achat unique pour iPhone et iPad · À partir d’iOS 17 · Appli en anglais</p>
+    </div>
+    <figure class="screens">
+      <img loading="lazy" src="../../design.png" width="1206" height="2622" alt="QuiltSprig · Orchard stars">
+      <img loading="lazy" src="../../plan.png" width="1206" height="2622" alt="QuiltSprig · Tissu A–F">
+    </figure>
+  </section>
+</main>
+<footer><a class="brand" href="../../fr/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+<nav class="languages" aria-label="Langues"><a lang="en" hreflang="en" href="../">English</a><a lang="de" hreflang="de" href="../de/">Deutsch</a></nav>
+<a href="../../privacy/" hreflang="en">Confidentialité (EN)</a></footer>
+<article id="paper" aria-label="Nuancier pour Orchard stars">
+  <div class="proof">
+    <div>
+      <p class="eyebrow">Orchard stars · 48″ × 48″</p>
+      <h2>Mon nuancier</h2>
+      <p>Collez les échantillons dans les cadres en pointillés.</p>
+      <p id="roll"></p>
+    </div>
+    <svg viewBox="0 0 400 400" role="img" aria-label="Quatre étoiles en patchwork dans vos six couleurs"></svg>
+  </div>
+  <table>
+    <thead><tr><th>Tissu</th><th>Nom ou référence</th><th>Besoin</th><th>Reste à acheter</th><th>Coût</th><th>Échantillon</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#fff3d8"/></svg>A</th>
+        <td><bdi></bdi><small>#FFF3D8</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#ef704d"/></svg>B</th>
+        <td><bdi></bdi><small>#EF704D</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#f7b1a3"/></svg>C</th>
+        <td><bdi></bdi><small>#F7B1A3</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#234c43"/></svg>D</th>
+        <td><bdi></bdi><small>#234C43</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#86ac87"/></svg>E</th>
+        <td><bdi></bdi><small>#86AC87</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#efab39"/></svg>F</th>
+        <td><bdi></bdi><small>#EFAB39</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+    </tbody>
+    <tfoot><tr><th colspan="2" scope="row">Dessus entier</th><td></td><td></td><td></td><td></td></tr></tfoot>
+  </table>
+  <p>Dessus seul. Mesurez sans les lisières. Prévoyez une marge pour le retrait, les raccords et les erreurs. Le dos, le molleton et la bordure sont à prévoir en plus. Les couleurs à l’écran sont indicatives. Comparez les tissus en boutique avant l’achat.</p>
+  <div class="press"><strong>Orchard stars · QuiltSprig</strong>tang-vu.github.io/quiltsprig/swatch-card/fr/</div>
+  <span id="in-stock" hidden>En stock</span>
+</article>
+<p id="print-error">Vérifiez le champ indiqué avant d’imprimer.</p>
+</body>
+</html>

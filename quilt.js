@@ -30,6 +30,12 @@ function decodePalette(hash) {
 }
 
 function mount() {
+  const lang = document.documentElement?.lang;
+  const t = lang === "de" ?
+    ["Stoff","Link kopiert","Markierten Link kopieren"] :
+    lang === "fr" ? ["Tissu","Lien copié","Copiez le lien sélectionné"] :
+    ["Fabric","Link copied","Copy the selected link"];
+  const swatchCard = document.getElementById("swatch-card");
   const controls = document.querySelectorAll(".choices button");
   const status = document.getElementById("status");
   const manual = document.getElementById("manual");
@@ -42,7 +48,7 @@ function mount() {
     const label = document.createElement("label");
     const input = document.createElement("input");
     input.type = "color";
-    input.setAttribute("aria-label","Fabric " + letter);
+    input.setAttribute("aria-label",t[0]+" "+letter);
     label.append(input,letter);
     document.getElementById("swatches").append(label);
     return input;
@@ -54,7 +60,9 @@ function mount() {
     controls.forEach((b,i) => b.setAttribute("aria-pressed",String(colors.join("")===palettes[i].join(""))));
     manual.hidden = true;
     status.textContent = "";
-    if(updateLink) history.replaceState(null,"","#colors="+colors.join(""));
+    const fragment = "#colors="+colors.join("");
+    if(swatchCard) swatchCard.hash = fragment;
+    if(updateLink) history.replaceState(null,"",fragment);
   };
   for (const input of inputs) {
     input.addEventListener("input",()=>render(current()));
@@ -65,13 +73,13 @@ function mount() {
     const url = location.origin+location.pathname+"#colors="+current().join("");
     try {
       await navigator.clipboard.writeText(url);
-      status.textContent = "Link copied";
+      status.textContent = t[1];
     } catch {
       manual.value = url;
       manual.hidden = false;
       manual.focus();
       manual.select();
-      status.textContent = "Copy the selected link";
+      status.textContent = t[2];
     }
   });
   window.addEventListener("hashchange",()=>{
@@ -80,5 +88,5 @@ function mount() {
   render(decodePalette(location.hash));
 }
 
-if (typeof document !== "undefined") mount();
+if (typeof document !== "undefined" && document.getElementById("swatches")) mount();
 if (typeof module !== "undefined") module.exports = {patchwork,decodePalette,palettes};
