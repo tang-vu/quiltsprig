@@ -85,6 +85,10 @@ thead{background:var(--mint)}
 .screens{display:flex;align-items:flex-start;gap:5%;padding:0 3%}
 .screens img{width:47.5%;height:auto;box-shadow:0 15px 32px -10px #102e2752,0 0 0 1px #183a3414;border-radius:13% / 6%}
 .screens img+img{margin-top:10%}
+.watch{border:0}
+.watch video{display:block;max-height:70vh;max-height:70dvh;width:auto;height:auto;max-width:100%;margin-top:16px;border-radius:12px;background:var(--cream);aspect-ratio:9/16}
+.watch summary{font-size:16px}
+#app:has(.watch[open]){align-items:start}
 #help{align-items:start;grid-template-columns:2fr 3fr}
 #help .small{max-width:37ch}
 footer{padding:30px 0;gap:16px;flex-wrap:wrap}

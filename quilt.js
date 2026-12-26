@@ -33,6 +33,11 @@ function mount() {
   const controls = document.querySelectorAll(".choices button");
   const status = document.getElementById("status");
   const manual = document.getElementById("manual");
+  const demo = document.getElementById("demo-description");
+  if (demo) {
+    const box = demo.closest("details");
+    box.addEventListener("toggle",()=>{ if (!box.open) box.querySelector("video").pause(); });
+  }
   const inputs = Array.from("ABCDEF", letter => {
     const label = document.createElement("label");
     const input = document.createElement("input");
