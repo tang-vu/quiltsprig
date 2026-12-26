@@ -5,10 +5,15 @@
 <title>Quilt backing &amp; binding calculator · Inches and cm | QuiltSprig</title>
 <meta name="description" content="Compare regular and wide quilt backing, see the seams, and calculate binding strips. Free printable cutting plan in yards and metres. No sign-up.">
 <link rel="canonical" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/calculator/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/calculator/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/calculator/">
 <meta name="apple-itunes-app" content="app-id=6850567368">
 <meta property="og:title" content="How much backing and binding do I need?">
 <meta property="og:description" content="Measure your quilt top, compare two fabric widths and print the cutting plan.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://tang-vu.github.io/quiltsprig/calculator/">
 <meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
 <meta property="og:image:alt" content="Orchard stars, a 48-inch example quilt">
@@ -27,13 +32,16 @@
 </header>
 <main id="main">
   <section class="heading">
-    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Fabric calculator</p>
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Free fabric calculator</p>
+      <nav class="languages" aria-label="Language"><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="de/" lang="de" hreflang="de">Deutsch</a><a href="fr/" lang="fr" hreflang="fr">Français</a></nav>
+    </div>
     <h1>Quilt backing &amp; binding</h1>
     <p>Measure the finished quilt top, including borders. Compare two fabric widths before you buy.</p>
   </section>
   <noscript><p>Enable JavaScript for custom estimates, or see the <a href="#example">48-inch example</a> and hand calculation below.</p></noscript>
   <section class="workbench" hidden aria-label="Calculate fabric">
-    <form id="measurements" novalidate>
+    <form id="measurements" autocomplete="off" novalidate>
       <div class="toolbar">
         <h2>Your quilt</h2>
         <div role="group" aria-label="Measurement units" id="units">
@@ -53,12 +61,12 @@
         <label>Regular fabric <span class="input"><input type="text" inputmode="decimal" name="standard" required><span class="unit">in</span></span></label>
         <label>Wide backing <span class="input"><input type="text" inputmode="decimal" name="wide" required><span class="unit">in</span></span></label>
       </div>
-      <p class="hint">Use actual fabric widths after removing selvages. Regular fabric also supplies the binding.</p>
+      <p class="hint" id="width-help">Use actual fabric widths after removing selvages. Regular fabric also supplies the binding.</p>
       <div class="measure">
         <label>Extra per side <span class="input"><input type="text" inputmode="decimal" name="overhang" required><span class="unit">in</span></span></label>
         <label>Binding strip <select id="binding" name="binding"></select></label>
       </div>
-      <p class="hint">Ask your quilter how much extra to leave on each side. Use the cut width of the strip here.</p>
+      <p class="hint" id="extras-help">Ask your quilter how much extra to leave on each side. Use the cut width of the strip here.</p>
       <label class="check"><input type="checkbox" name="rotate" checked><span>Allow rotated backing panels<small>Turn off for directional prints.</small></span></label>
       <div class="toolbar">
         <button type="reset" class="text-link">Reset example</button>
@@ -66,9 +74,9 @@
       </div>
       <p role="alert" id="error"></p>
     </form>
-    <div id="results">
+    <div id="results" role="region" aria-labelledby="cutting" tabindex="-1">
       <div class="toolbar">
-        <h2>Cutting plan</h2>
+        <h2 id="cutting">Cutting plan</h2>
         <button type="button" class="text-link" id="print">Print plan</button>
       </div>
       <p id="summary" role="status" aria-atomic="true"></p>
@@ -78,6 +86,12 @@
       </div>
       <article id="edge"></article>
       <p class="small" id="notes">Choose one backing option, then add binding. Allow extra for shrinkage, squaring up or matching prints.</p>
+      <p class="print-only">Dashed lines indicate joins. Allow ½″ per panel edge for the seam and 12″ for closing the binding. These allowances are included.</p>
+      <div class="print-only fabrics">
+        <h3>Fabric names and colors</h3>
+        <p>Backing</p>
+        <p>Binding</p>
+      </div>
       <div class="toolbar share">
         <button type="button" id="copy" class="text-link">Copy plan link</button>
         <span id="status" role="status"></span>
@@ -101,10 +115,12 @@
     <details><summary>Can I use centimetres?</summary><p>Yes. One inch equals 2.54 cm. Switching units converts the current measurements. The calculator rounds purchase lengths up to the next ⅛ yard and the next 10 cm independently. You may see a small difference between the two shopping amounts. Seam and closing allowances are the same in both modes.</p></details>
     <details><summary>What do the diagrams show?</summary><p>Each rectangle shows full panels joined side by side or one above another. Dashed lines mark seams. The outlined area is a possible trim line for the backing including overhang. Adjust your seam placement before cutting. Check print direction, seam placement and any minimum strip width with your quilter.</p></details>
   </section>
+  <p class="print-only source">tang-vu.github.io/quiltsprig/calculator/</p>
   <aside>
     <h2>Need the fabric list for the top?</h2>
     <p>Try the <a href="../">free Orchard stars pattern</a>, <a href="../row-labels/">print labels for each row</a> or paint your own layout in QuiltSprig. The iPhone and iPad app calculates yardage for each fabric and exports a printable assembly map. The app uses inches and yards.</p>
-    <a href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculator&amp;mt=8">View QuiltSprig on the App Store ↗</a>
+    <p class="small">QuiltSprig is a one-time purchase. The calculator on this page is free to use.</p>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculator&amp;mt=8">QuiltSprig on the App&nbsp;Store <span aria-hidden="true">↗</span></a>
   </aside>
 </main>
 <footer><a class="brand" href="../"><img src="../mark.svg" width="30" height="30" alt="">QuiltSprig</a><a href="../privacy/">Privacy policy</a></footer>

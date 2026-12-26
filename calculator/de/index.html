@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stoffrechner für Quiltrückseite und Einfassung | QuiltSprig</title>
+<meta name="description" content="Vergleiche zwei Stoffbreiten für die Rückseite deines Quilts. Berechne den Stoffbedarf für Rückseite und Einfassung. Kostenloser Zuschnittplan in cm und Inch.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/calculator/de/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/calculator/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/calculator/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:title" content="Wie viel Stoff brauche ich für Rückseite und Einfassung?">
+<meta property="og:description" content="Gib die Maße deines Quilttops ein, vergleiche zwei Stoffbreiten und drucke den Zuschnittplan aus.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/calculator/de/">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:alt" content="Orchard Stars, ein Beispielquilt mit vier Sternen und rund 122 cm Seitenlänge">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../calculator.css">
+<script defer src="../plan.js"></script><script defer src="../calculator.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Stoffrechner</a>
+<header>
+  <a class="brand" href="../../de/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Inhalt"><a href="../../de/">Gratisanleitung</a><a href="#method">Rechenweg</a><a href="../../de/#help">Hilfe</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculatorDE&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Kostenloser Stoffrechner</p>
+      <nav class="languages" aria-label="Sprache"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav>
+    </div>
+    <h1>Rückseite und Einfassung</h1>
+    <p>Miss dein fertiges Quilttop einschließlich der Ränder. Vergleiche zwei Stoffbreiten, bevor du einkaufst.</p>
+  </section>
+  <noscript><p>Das <a href="#example">Beispiel für Orchard Stars</a> zeigt den Stoffbedarf und den Rechenweg. Aktiviere JavaScript, um eigene Maße einzugeben.</p></noscript>
+  <section class="workbench" hidden aria-label="Stoffbedarf berechnen">
+    <form id="measurements" autocomplete="off" novalidate>
+      <div class="toolbar">
+        <h2>Dein Quilt</h2>
+        <div role="group" aria-label="Maßeinheit" id="units">
+          <button type="button" data-unit="in" aria-pressed="false">Inch</button><button type="button" data-unit="cm" aria-pressed="true">cm</button>
+        </div>
+      </div>
+      <label class="preset">Beispiel auswählen
+        <select id="preset">
+          <option value="48x48">Orchard Stars</option><option value="36x45">Babydecke</option>
+          <option value="60x72">Sofadecke</option><option value="90x96">Tagesdecke</option>
+          <option value="custom" disabled>Eigene Maße</option>
+        </select>
+      </label>
+      <div class="measure">
+        <label>Breite des Tops <span class="input"><input type="text" inputmode="decimal" name="width" required><span class="unit">cm</span></span></label>
+        <label>Länge des Tops <span class="input"><input type="text" inputmode="decimal" name="height" required><span class="unit">cm</span></span></label>
+        <label>Normalbreite <span class="input"><input type="text" inputmode="decimal" name="standard" required><span class="unit">cm</span></span></label>
+        <label>Überbreite <span class="input"><input type="text" inputmode="decimal" name="wide" required><span class="unit">cm</span></span></label>
+      </div>
+      <p class="hint" id="width-help">Miss beide Stoffbreiten ohne Webkanten. Für die Einfassung gilt die Normalbreite.</p>
+      <div class="measure">
+        <label>Überstand je Seite <span class="input"><input type="text" inputmode="decimal" name="overhang" required><span class="unit">cm</span></span></label>
+        <label>Streifenbreite <select id="binding" name="binding"></select></label>
+      </div>
+      <p class="hint" id="extras-help">Frag deinen Quiltservice nach dem nötigen Überstand. Wähle für die Einfassung die Streifenbreite vor dem Nähen.</p>
+      <label class="check"><input type="checkbox" name="rotate" checked><span>Drehen der Bahnen um 90° erlauben<small>Bei Mustern mit fester Laufrichtung ausschalten.</small></span></label>
+      <div class="toolbar">
+        <button type="reset" class="text-link">Zurücksetzen</button>
+        <a class="jump" href="#results">Zum Zuschnittplan ↓</a>
+      </div>
+      <p role="alert" id="error"></p>
+    </form>
+    <div id="results" role="region" aria-labelledby="cutting" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="cutting">Zuschnittplan</h2>
+        <button type="button" class="text-link" id="print">Plan drucken</button>
+      </div>
+      <p id="summary" role="status" aria-atomic="true"></p>
+      <div id="comparison">
+        <article id="regular"></article>
+        <article id="wide"></article>
+      </div>
+      <article id="edge"></article>
+      <p class="small" id="notes">Wähle eine der beiden Rückseiten und rechne die Einfassung separat dazu. Plane etwas Reserve fürs Einlaufen, Begradigen und für Musteranschlüsse ein.</p>
+      <p class="print-only">Die gestrichelten Linien zeigen die Nähte. Bei jeder Bahn ist je Naht eine Zugabe von 1,27 cm (½″) eingerechnet. Für den Abschluss der Einfassung sind 30,48 cm (12″) vorgesehen.</p>
+      <div class="print-only fabrics">
+        <h3>Stoffnamen und Farben</h3>
+        <p>Rückseite</p>
+        <p>Einfassung</p>
+      </div>
+      <div class="toolbar share">
+        <button type="button" id="copy" class="text-link">Link zum Plan kopieren</button>
+        <span id="status" role="status"></span>
+      </div>
+      <input id="manual" hidden readonly aria-label="Link zum Zuschnittplan">
+    </div>
+  </section>
+  <section id="method">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Rechenweg</p>
+    <h2>So berechnest du den Stoffbedarf</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Überstand einplanen</h3><p>Addiere zur Breite und zur Länge des Tops jeweils den doppelten Überstand. Das ergibt das Mindestmaß für die Rückseite. Kläre die Maße fürs Vlies separat mit deinem Quiltservice.</p></article>
+      <article><b>02</b><h3>Bahnen zählen</h3><p>Je Verbindungsnaht gehen an beiden Bahnen jeweils 1,27 cm (½″) verloren, zusammen also 2,54 cm. Wenn du das Drehen erlaubst, vergleicht der Rechner beide Richtungen und wählt die kürzere Gesamtlänge. Reststücke sind nicht eingerechnet.</p></article>
+      <article><b>03</b><h3>Einfassung zuschneiden</h3><p>Addiere zum Umfang des Tops 30,48 cm (12″) für den Abschluss. Jede diagonale Verbindung kostet eine Streifenbreite. Schneide quer über die Normalbreite, auch wenn du für die Rückseite einen Stoff in Überbreite wählst.</p></article>
+    </div>
+    <details id="example" open>
+      <summary>Beispiel für Orchard Stars mit 121,92 × 121,92 cm</summary>
+      <p>Bei 10,16 cm Überstand je Seite brauchst du eine Rückseite von 142,24 × 142,24 cm. Bei 106,68 cm nutzbarer Breite schneidest du zwei Bahnen à 142,24 cm zu. Für diese 284,48 cm kaufst du <strong>2,90 m</strong>. Bei 274,32 cm Breite genügt eine Bahn. Dafür kaufst du <strong>1,50 m</strong>.</p>
+      <p>Für die Einfassung brauchst du sechs Streifen à 6,35 × 106,68 cm. Nach fünf diagonalen Verbindungen bleiben 608,33 cm für einen Bedarf von 518,16 cm. Die sechs Streifen benötigen 38,1 cm Stofflänge. Kaufe dafür <strong>0,40 m</strong>.</p>
+    </details>
+    <details><summary>Kann ich in Inch rechnen?</summary><p>Ja. Beim Wechsel der Einheit werden deine Maße umgerechnet. 1″ entspricht 2,54 cm. Für den Einkauf wird die Zuschnittlänge getrennt auf volle 10 cm und auf Vielfache von ⅛ Yard aufgerundet. Deshalb stimmen die gerundeten Einkaufsmaße nicht immer genau überein.</p></details>
+    <details><summary>Warum hat die Streifenbreite so viele Nachkommastellen?</summary><p>Die Auswahl reicht von 2″ bis 3″ in Schritten von ⅛″. Das entspricht jeweils 3,175 mm. Die Maße in Zentimetern sind genau umgerechnet. Ein Streifen von 2½″ ist vor dem Nähen 6,35 cm breit.</p></details>
+    <details><summary>Was zeigen die Skizzen?</summary><p>Die Stoffbahnen liegen neben- oder übereinander. Gestrichelte Linien markieren die Nähte. Die Umrisslinie zeigt einen möglichen Zuschnitt mit Überstand. Prüfe vor dem Zuschneiden die Musterrichtung, die Nahtpositionen und die nötige Mindestbreite der Bahnen.</p></details>
+  </section>
+  <p class="print-only source">tang-vu.github.io/quiltsprig/calculator/de/</p>
+  <aside>
+    <h2>Welche Stoffe brauchst du für das Top?</h2>
+    <p>Hol dir die <a href="../../de/">Gratisanleitung für Orchard Stars</a> oder <a href="../../row-labels/de/">drucke Etiketten für deine Quiltreihen</a>. Mit QuiltSprig für iPhone und iPad kannst du dein eigenes Muster entwerfen, den Stoffbedarf für das Top berechnen und einen Legeplan als PDF ausgeben. Die App und ihre PDFs sind auf Englisch und verwenden Inch und Yard.</p>
+    <p class="small">Du zahlst einmalig für QuiltSprig. Den Stoffrechner auf dieser Seite kannst du kostenlos nutzen.</p>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculatorDE&amp;mt=8">QuiltSprig im App&nbsp;Store <span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer><a class="brand" href="../../de/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a><a href="../../privacy/" hreflang="en">Datenschutz (EN)</a></footer>
+</body></html>

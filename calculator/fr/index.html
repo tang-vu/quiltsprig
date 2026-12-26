@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur de tissu pour le dos et la finition du quilt | QuiltSprig</title>
+<meta name="description" content="Comparez deux largeurs de tissu pour le dos de votre quilt. Calculez le métrage et les bandes de finition. Plan de coupe gratuit en cm ou en pouces.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/calculator/fr/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/calculator/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/calculator/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:title" content="Combien de tissu prévoir pour le dos et la finition de votre quilt ?">
+<meta property="og:description" content="Mesurez le dessus de votre quilt, comparez deux largeurs de tissu et imprimez votre plan de coupe.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/calculator/fr/">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:alt" content="Orchard Stars, un quilt à quatre étoiles d’environ 122 cm de côté">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../calculator.css">
+<script defer src="../plan.js"></script><script defer src="../calculator.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au calculateur</a>
+<header>
+  <a class="brand" href="../../fr/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Sommaire"><a href="../../fr/">Modèle gratuit</a><a href="#method">Méthode</a><a href="../../fr/#help">Aide</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculatorFR&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Calculateur de tissu gratuit</p>
+      <nav class="languages" aria-label="Langue"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr" aria-current="page">Français</a></nav>
+    </div>
+    <h1>Dos et bande de finition</h1>
+    <p>Mesurez le dessus du quilt, bordures comprises. Comparez deux largeurs de tissu avant de faire vos achats.</p>
+  </section>
+  <noscript><p>Consultez l’<a href="#example">exemple Orchard Stars</a> pour voir le calcul du métrage. Activez JavaScript pour saisir vos propres mesures.</p></noscript>
+  <section class="workbench" hidden aria-label="Calcul du métrage">
+    <form id="measurements" autocomplete="off" novalidate>
+      <div class="toolbar">
+        <h2>Votre quilt</h2>
+        <div role="group" aria-label="Unité de mesure" id="units">
+          <button type="button" data-unit="in" aria-pressed="false">Pouces</button><button type="button" data-unit="cm" aria-pressed="true">cm</button>
+        </div>
+      </div>
+      <label class="preset">Choisir un exemple
+        <select id="preset">
+          <option value="48x48">Orchard Stars</option><option value="36x45">Quilt bébé</option>
+          <option value="60x72">Plaid</option><option value="90x96">Couvre-lit</option>
+          <option value="custom" disabled>Sur mesure</option>
+        </select>
+      </label>
+      <div class="measure">
+        <label>Largeur du dessus <span class="input"><input type="text" inputmode="decimal" name="width" required><span class="unit">cm</span></span></label>
+        <label>Longueur du dessus <span class="input"><input type="text" inputmode="decimal" name="height" required><span class="unit">cm</span></span></label>
+        <label>Largeur standard <span class="input"><input type="text" inputmode="decimal" name="standard" required><span class="unit">cm</span></span></label>
+        <label>Grande largeur <span class="input"><input type="text" inputmode="decimal" name="wide" required><span class="unit">cm</span></span></label>
+      </div>
+      <p class="hint" id="width-help">Mesurez les deux largeurs utiles sans les lisières. Les bandes de finition sont coupées dans le tissu de largeur standard.</p>
+      <div class="measure">
+        <label>Débord par côté <span class="input"><input type="text" inputmode="decimal" name="overhang" required><span class="unit">cm</span></span></label>
+        <label>Largeur de bande <select id="binding" name="binding"></select></label>
+      </div>
+      <p class="hint" id="extras-help">Vérifiez le débord avec votre atelier de matelassage. Choisissez la largeur des bandes de finition avant couture.</p>
+      <label class="check"><input type="checkbox" name="rotate" checked><span>Autoriser la rotation des lés à 90°<small>Décochez cette case si le motif a un sens.</small></span></label>
+      <div class="toolbar">
+        <button type="reset" class="text-link">Réinitialiser</button>
+        <a class="jump" href="#results">Voir le plan ↓</a>
+      </div>
+      <p role="alert" id="error"></p>
+    </form>
+    <div id="results" role="region" aria-labelledby="cutting" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="cutting">Plan de coupe</h2>
+        <button type="button" class="text-link" id="print">Imprimer le plan</button>
+      </div>
+      <p id="summary" role="status" aria-atomic="true"></p>
+      <div id="comparison">
+        <article id="regular"></article>
+        <article id="wide"></article>
+      </div>
+      <article id="edge"></article>
+      <p class="small" id="notes">Choisissez une des deux options pour le dos, puis ajoutez la bande de finition. Prévoyez une marge pour le rétrécissement, la mise d’équerre ou les raccords de motifs.</p>
+      <p class="print-only">Les pointillés indiquent les coutures. Le calcul prévoit une marge de 1,27 cm (½″) sur chaque bord à assembler et 30,48 cm (12″) pour fermer la bande de finition.</p>
+      <div class="print-only fabrics">
+        <h3>Noms et couleurs des tissus</h3>
+        <p>Dos</p>
+        <p>Finition</p>
+      </div>
+      <div class="toolbar share">
+        <button type="button" id="copy" class="text-link">Copier le lien du plan</button>
+        <span id="status" role="status"></span>
+      </div>
+      <input id="manual" hidden readonly aria-label="Lien du plan de coupe">
+    </div>
+  </section>
+  <section id="method">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Méthode</p>
+    <h2>Comment calculer le métrage</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Ajouter le débord</h3><p>Ajoutez deux fois le débord à la largeur et à la longueur du dessus. Vous obtenez les dimensions minimales du dos. Vérifiez séparément les dimensions du molleton avec votre atelier de matelassage.</p></article>
+      <article><b>02</b><h3>Compter les lés</h3><p>Chaque couture prend 1,27 cm (½″) sur chacun des deux lés, soit 2,54 cm au total. Si vous autorisez la rotation, le calculateur compare les deux sens et retient le métrage le plus court. Les chutes ne sont pas réutilisées.</p></article>
+      <article><b>03</b><h3>Préparer la finition</h3><p>Ajoutez 30,48 cm (12″) au périmètre du dessus pour fermer la bande. Chaque raccord en diagonale consomme une largeur de bande. Coupez les bandes dans la largeur du tissu standard, même si vous choisissez une grande largeur pour le dos.</p></article>
+    </div>
+    <details id="example" open>
+      <summary>Exemple pour Orchard Stars de 121,92 × 121,92 cm</summary>
+      <p>Avec 10,16 cm de débord par côté, le dos doit mesurer 142,24 × 142,24 cm. Pour une largeur utile de 106,68 cm, coupez deux lés de 142,24 cm. Il vous faut 284,48 cm de tissu, soit <strong>2,90 m</strong> à acheter. Avec une largeur utile de 274,32 cm, un seul lé suffit. Achetez <strong>1,50 m</strong>.</p>
+      <p>Pour la finition, coupez six bandes de 6,35 × 106,68 cm. Les cinq raccords en diagonale laissent 608,33 cm de bande pour un besoin de 518,16 cm. Les six bandes demandent 38,1 cm de tissu, soit <strong>0,40 m</strong> à acheter.</p>
+    </details>
+    <details><summary>Puis-je travailler en pouces ?</summary><p>Oui. Lorsque vous changez d’unité, le calculateur convertit vos mesures. Un pouce vaut 2,54 cm. Les longueurs à acheter sont arrondies séparément aux 10 cm supérieurs et au huitième de yard supérieur. Les deux quantités proposées peuvent donc différer légèrement.</p></details>
+    <details><summary>Pourquoi autant de décimales pour la largeur de bande ?</summary><p>Les largeurs proposées vont de 2″ à 3″ par pas de ⅛″, soit 3,175 mm. Les mesures en centimètres sont les conversions exactes. Une bande de 2½″ mesure 6,35 cm de large avant couture.</p></details>
+    <details><summary>Que montrent les schémas ?</summary><p>Les lés sont assemblés côte à côte ou l’un au-dessus de l’autre. Les pointillés indiquent les coutures. Le contour propose une ligne de coupe incluant le débord. Avant de couper, vérifiez le sens du motif, la position des coutures et la largeur minimale des lés.</p></details>
+  </section>
+  <p class="print-only source">tang-vu.github.io/quiltsprig/calculator/fr/</p>
+  <aside>
+    <h2>Et pour le dessus du quilt ?</h2>
+    <p>Découvrez le <a href="../../fr/">modèle gratuit Orchard Stars</a> ou <a href="../../row-labels/fr/">imprimez vos étiquettes de rangées</a>. Avec QuiltSprig sur iPhone ou iPad, dessinez votre motif, calculez le métrage par tissu pour le dessus et exportez un plan de montage en PDF. L’app et ses PDF sont en anglais, avec des mesures en pouces et en yards.</p>
+    <p class="small">QuiltSprig s’achète une seule fois. Le calculateur de cette page est gratuit.</p>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculatorFR&amp;mt=8">QuiltSprig sur l’App&nbsp;Store <span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer><a class="brand" href="../../fr/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a><a href="../../privacy/" hreflang="en">Confidentialité (EN)</a></footer>
+</body></html>
