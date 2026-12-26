@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quilt backing &amp; binding calculator · Inches and cm | QuiltSprig</title>
+<meta name="description" content="Compare regular and wide quilt backing, see the seams, and calculate binding strips. Free printable cutting plan in yards and metres. No sign-up.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:title" content="How much backing and binding do I need?">
+<meta property="og:description" content="Measure your quilt top, compare two fabric widths and print the cutting plan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/calculator/">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:alt" content="Orchard stars, a 48-inch example quilt">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="calculator.css">
+<script defer src="plan.js"></script><script defer src="calculator.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to calculator</a>
+<header>
+  <a class="brand" href="../"><img src="../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Main"><a href="../">Free pattern</a><a href="#method">How it works</a><a href="../#help">Support</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculator&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Fabric calculator</p>
+    <h1>Quilt backing &amp; binding</h1>
+    <p>Measure the finished quilt top, including borders. Compare two fabric widths before you buy.</p>
+  </section>
+  <noscript><p>Enable JavaScript for custom estimates, or see the <a href="#example">48-inch example</a> and hand calculation below.</p></noscript>
+  <section class="workbench" hidden aria-label="Calculate fabric">
+    <form id="measurements" novalidate>
+      <div class="toolbar">
+        <h2>Your quilt</h2>
+        <div role="group" aria-label="Measurement units" id="units">
+          <button type="button" data-unit="in" aria-pressed="true">Inches</button><button type="button" data-unit="cm" aria-pressed="false">cm</button>
+        </div>
+      </div>
+      <label class="preset">Start with an example
+        <select id="preset">
+          <option value="48x48">Orchard stars</option><option value="36x45">Baby quilt</option>
+          <option value="60x72">Throw</option><option value="90x96">Bed quilt</option>
+          <option value="custom" disabled>Custom size</option>
+        </select>
+      </label>
+      <div class="measure">
+        <label>Top width <span class="input"><input type="text" inputmode="decimal" name="width" required><span class="unit">in</span></span></label>
+        <label>Top length <span class="input"><input type="text" inputmode="decimal" name="height" required><span class="unit">in</span></span></label>
+        <label>Regular fabric <span class="input"><input type="text" inputmode="decimal" name="standard" required><span class="unit">in</span></span></label>
+        <label>Wide backing <span class="input"><input type="text" inputmode="decimal" name="wide" required><span class="unit">in</span></span></label>
+      </div>
+      <p class="hint">Use actual fabric widths after removing selvages. Regular fabric also supplies the binding.</p>
+      <div class="measure">
+        <label>Extra per side <span class="input"><input type="text" inputmode="decimal" name="overhang" required><span class="unit">in</span></span></label>
+        <label>Binding strip <select id="binding" name="binding"></select></label>
+      </div>
+      <p class="hint">Ask your quilter how much extra to leave on each side. Use the cut width of the strip here.</p>
+      <label class="check"><input type="checkbox" name="rotate" checked><span>Allow rotated backing panels<small>Turn off for directional prints.</small></span></label>
+      <div class="toolbar">
+        <button type="reset" class="text-link">Reset example</button>
+        <a class="jump" href="#results">View estimates ↓</a>
+      </div>
+      <p role="alert" id="error"></p>
+    </form>
+    <div id="results">
+      <div class="toolbar">
+        <h2>Cutting plan</h2>
+        <button type="button" class="text-link" id="print">Print plan</button>
+      </div>
+      <p id="summary" role="status" aria-atomic="true"></p>
+      <div id="comparison">
+        <article id="regular"></article>
+        <article id="wide"></article>
+      </div>
+      <article id="edge"></article>
+      <p class="small" id="notes">Choose one backing option, then add binding. Allow extra for shrinkage, squaring up or matching prints.</p>
+      <div class="toolbar share">
+        <button type="button" id="copy" class="text-link">Copy plan link</button>
+        <span id="status" role="status"></span>
+      </div>
+      <input id="manual" hidden readonly aria-label="Plan link">
+    </div>
+  </section>
+  <section id="method">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>How it works</p>
+    <h2>Where the numbers come from</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Add the overhang</h3><p>Add twice the extra per side to both dimensions. This gives the target backing size. Check the batting requirements with your quilter separately.</p></article>
+      <article><b>02</b><h3>Count the panels</h3><p>Each full-width join uses a ½″ seam allowance on each panel, so you lose 1″ per join. If rotation is allowed, we compare both directions and choose the shorter total length. We do not piece offcuts together.</p></article>
+      <article><b>03</b><h3>Finish the edge</h3><p>For straight-grain binding, start with the quilt perimeter and add 12″ for closing. Allow one strip width per diagonal join. Cut across the regular fabric, even if you buy wide backing.</p></article>
+    </div>
+    <details id="example" open>
+      <summary>Example for a 48″ × 48″ quilt</summary>
+      <p>With 4″ extra on each side, the backing needs to cover 56″ × 56″. With 42″ usable fabric, cut two 56″ lengths. You need 112″ total, or 3⅛ yards rounded up. With 108″ usable backing, one 56″ length takes 1⅝ yards rounded up.</p>
+      <p>For 2½″ binding, cut six strips from 42″ usable fabric. Five diagonal joins leave about 239½″ of binding. Five strips would leave only 200″, short of the 204″ target. Buy ½ yard for those six strips.</p>
+    </details>
+    <details><summary>Can I use centimetres?</summary><p>Yes. One inch equals 2.54 cm. Switching units converts the current measurements. The calculator rounds purchase lengths up to the next ⅛ yard and the next 10 cm independently. You may see a small difference between the two shopping amounts. Seam and closing allowances are the same in both modes.</p></details>
+    <details><summary>What do the diagrams show?</summary><p>Each rectangle shows full panels joined side by side or one above another. Dashed lines mark seams. The outlined area is a possible trim line for the backing including overhang. Adjust your seam placement before cutting. Check print direction, seam placement and any minimum strip width with your quilter.</p></details>
+  </section>
+  <aside>
+    <h2>Need the fabric list for the top?</h2>
+    <p>Try the <a href="../">free Orchard stars pattern</a> or paint your own layout in QuiltSprig. The iPhone and iPad app calculates yardage for each fabric and exports a printable assembly map. The app uses inches and yards.</p>
+    <a href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculator&amp;mt=8">View QuiltSprig on the App Store ↗</a>
+  </aside>
+</main>
+<footer><a class="brand" href="../"><img src="../mark.svg" width="30" height="30" alt="">QuiltSprig</a><a href="../privacy/">Privacy policy</a></footer>
+</body></html>

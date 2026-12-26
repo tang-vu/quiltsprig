@@ -69,6 +69,7 @@ button{border:1px solid var(--line);background:none;color:var(--pine);font-weigh
 .steps{grid-template-columns:repeat(3,1fr);align-items:start;gap:clamp(24px,4vw,62px);margin-top:38px}
 .steps p,details p{color:#2e4d44}
 .chart{margin-top:24px}
+.tool-link{margin:24px 0 0}.tool-link a{font-weight:650}
 details{padding:19px 0;border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
 summary{cursor:pointer;font-size:18px;font-weight:650;color:var(--deep)}
