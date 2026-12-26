@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etiketten für Quiltreihen zum Ausdrucken · A4 und US Letter | QuiltSprig</title>
+<meta name="description" content="Drucke kostenlos Etiketten für 2 bis 20 Quiltreihen mit Bügelrichtung, Stückzahl und auf Wunsch dem Projektnamen. In Farbe oder Schwarz-Weiß.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/row-labels/de/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/row-labels/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/row-labels/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/row-labels/de/">
+<meta property="og:title" content="Etiketten für Quiltreihen zum Ausdrucken · A4 und US Letter | QuiltSprig">
+<meta property="og:description" content="Drucke kostenlos Etiketten für 2 bis 20 Quiltreihen mit Bügelrichtung, Stückzahl und auf Wunsch dem Projektnamen. In Farbe oder Schwarz-Weiß.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Orchard Stars in Orange, Creme und Tannengrün">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../labels.css">
+<style id="paper-format">@page { size: A4 portrait; margin: 12mm; }</style>
+<script defer src="../labels.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zu den Etiketten</a>
+<header>
+  <a class="brand" href="../../de/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Inhalt"><a href="../../de/">Gratisanleitung</a><a href="#guide">Anwendung</a><a href="../../de/#help">Hilfe</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabels&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading" aria-labelledby="title">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Kostenlose Druckvorlage</p>
+      <nav class="languages" aria-label="Sprache"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav>
+    </div>
+    <h1 id="title">Etiketten für Quiltreihen</h1>
+    <p>So bleiben die Teile in der richtigen Reihenfolge. Drucke für jede Reihe ein Etikett und stecke es am ersten Teil fest.</p>
+  </section>
+  <div class="workbench" hidden>
+    <a class="jump quick" href="#preview"><span id="samples" aria-hidden="true"></span><span>Zur Vorschau <span aria-hidden="true">↓</span></span></a>
+    <form id="settings" aria-labelledby="setup" autocomplete="off" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="setup">Dein Quilt</h2>
+        <button type="button" class="text-link" id="restore">Zurücksetzen</button>
+      </div>
+      <label for="project">Projektname <span class="optional">(optional)</span></label>
+      <input id="project" type="text" maxlength="32" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="private" placeholder="Orchard Stars">
+      <p class="hint" id="private">Der Name bleibt auf dieser Seite. Beim Neuladen wird er gelöscht.</p>
+      <div class="pair">
+        <label>Reihen<select id="rows"></select></label>
+        <label>Teile pro Reihe<select id="pieces"></select></label>
+      </div>
+      <div class="pair directions">
+        <label>Erstes Teil<select id="start"><option value="left" selected>Links</option><option value="right">Rechts</option></select></label>
+        <label>Nahtzugaben bügeln<select id="press" aria-describedby="press-help"><option value="right" selected>Abwechselnd, zuerst rechts</option><option value="left">Abwechselnd, zuerst links</option><option value="open">Auseinanderbügeln</option><option value="none">Ohne Bügelhinweis</option></select></label>
+      </div>
+      <p class="hint" id="press-help">Der Kreis markiert das erste Teil. Die Pfeile zeigen die Bügelrichtung.</p>
+      <div class="colors">
+        <label>Etikettenfarben<select id="palette"><option value="orchard" selected>Obstgarten</option><option value="sea">Meer</option><option value="plum">Pflaume</option><option value="ink">Schwarz-Weiß</option><option value="custom" disabled>Eigene Farben</option></select></label>
+        <label>Ungerade Reihen<input type="color" id="odd" value="#cb4c2d"></label>
+        <label>Gerade Reihen<input type="color" id="even" value="#174e43"></label>
+      </div>
+      <div class="print-actions">
+        <label>Papier<select id="paper"><option value="letter">US Letter</option><option value="a4" selected>A4</option></select></label>
+        <button class="cta" id="print" type="button">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
+          Etiketten drucken
+        </button>
+      </div>
+      <p class="hint">Wähle im Druckdialog Hochformat und dasselbe Papierformat. Du kannst die Etiketten auch als PDF speichern.</p>
+    </form>
+    <div id="preview" role="region" aria-labelledby="preview-title" tabindex="-1">
+      <div class="toolbar preview-tools">
+        <h2 id="preview-title">Vorschau</h2>
+        <span role="status" aria-atomic="true" id="summary"></span>
+        <div id="pager" hidden>
+          <button type="button" aria-label="Vorheriges Blatt" id="back">←</button>
+          <span id="page-count"></span>
+          <button type="button" aria-label="Nächstes Blatt" id="next">→</button>
+        </div>
+      </div>
+      <div id="sheets"></div>
+      <div class="jump preview-actions">
+        <a href="#settings">Zu den Einstellungen <span aria-hidden="true">↑</span></a>
+        <button class="cta" id="reprint" type="button">Drucken</button>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <p>Du kannst die acht Musteretiketten direkt drucken. Aktiviere JavaScript, um die Vorlage anzupassen.</p>
+    <div class="sheet"><ol class="tags">
+        <li class="tag"><strong>○ Reihe 1</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>Nach rechts bügeln →</b></li>
+        <li class="tag"><strong>○ Reihe 2</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>← Nach links bügeln</b></li>
+        <li class="tag"><strong>○ Reihe 3</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>Nach rechts bügeln →</b></li>
+        <li class="tag"><strong>○ Reihe 4</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>← Nach links bügeln</b></li>
+        <li class="tag"><strong>○ Reihe 5</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>Nach rechts bügeln →</b></li>
+        <li class="tag"><strong>○ Reihe 6</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>← Nach links bügeln</b></li>
+        <li class="tag"><strong>○ Reihe 7</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>Nach rechts bügeln →</b></li>
+        <li class="tag"><strong>○ Reihe 8</strong><span class="project"></span><span>8 Teile · Links beginnen</span><b>← Nach links bügeln</b></li>
+    </ol></div>
+  </noscript>
+  <section id="guide" aria-labelledby="steps">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>An der Nähmaschine</p>
+    <h2 id="steps">Vom Legeplan zum Stapel</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Reihen zählen</h3><p>Lege alle Teile mit der rechten Stoffseite nach oben aus. Beginne oben mit Reihe 1. Wähle für jede Reihe dieselbe Startseite, damit du die Teile später wieder richtig auslegen kannst.</p></article>
+      <article><b>02</b><h3>Etiketten anstecken</h3><p>Schneide die Etiketten an den gestrichelten Linien aus. Stecke jedes Etikett durch den Kreis am ersten Teil seiner Reihe fest. Staple die Teile in Nähreihenfolge, das erste Teil liegt oben.</p></article>
+      <article><b>03</b><h3>Pfeile beachten</h3><p>Entferne Stecknadel und Etikett vor dem Nähen. Bügle die Nahtzugaben in Pfeilrichtung und hake die fertige Reihe ab. Falls deine Anleitung eine andere Bügelrichtung vorgibt, halte dich daran.</p></article>
+    </div>
+    <details open><summary>Beispiel für Orchard Stars</summary><p>Wähle für die <a href="../../de/">Gratisanleitung Orchard Stars</a> <strong>8 Reihen</strong> mit je <strong>8 Teilen</strong>. Bügle die Nahtzugaben der ungeraden Reihen nach rechts und die der geraden nach links. So greifen die Nähte beim Zusammennähen ineinander. Für Rückseite und Einfassung gibt es den <a href="../../calculator/" hreflang="en">Stoffrechner auf Englisch</a>.</p></details>
+  </section>
+  <aside aria-labelledby="plan">
+    <div>
+      <h2 id="plan">Entwirf dein nächstes Quilttop</h2>
+      <p>Ordne in QuiltSprig auf dem iPhone oder iPad Quadrate und Dreiecksquadrate an. Die App berechnet den Stoffbedarf und erstellt einen Legeplan mit Buchstaben als PDF. Die App und die PDFs sind auf Englisch und verwenden Inch und Yard.</p>
+      <p class="small">Du zahlst einmalig für QuiltSprig. Die Etiketten kannst du auch ohne App kostenlos drucken.</p>
+    </div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabels&amp;mt=8">QuiltSprig im App Store<span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer>
+  <a class="brand" href="../../de/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+  <a href="../../privacy/" hreflang="en">Datenschutz (EN)</a>
+</footer>
+</body>
+</html>

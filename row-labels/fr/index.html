@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Étiquettes de rangées de patchwork à imprimer · A4 et Lettre US | QuiltSprig</title>
+<meta name="description" content="Imprimez gratuitement de 2 à 20 étiquettes de rangées avec sens du repassage, nombre de pièces et nom du projet. En couleur ou en noir et blanc.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/row-labels/fr/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/row-labels/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/row-labels/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/row-labels/fr/">
+<meta property="og:title" content="Étiquettes de rangées de patchwork à imprimer · A4 et Lettre US | QuiltSprig">
+<meta property="og:description" content="Imprimez gratuitement de 2 à 20 étiquettes de rangées avec sens du repassage, nombre de pièces et nom du projet. En couleur ou en noir et blanc.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Orchard Stars en orange, crème et vert sapin">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../labels.css">
+<style id="paper-format">@page { size: A4 portrait; margin: 12mm; }</style>
+<script defer src="../labels.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller aux étiquettes</a>
+<header>
+  <a class="brand" href="../../fr/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Sommaire"><a href="../../fr/">Modèle gratuit</a><a href="#guide">Mode d’emploi</a><a href="../../fr/#help">Aide</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabels&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading" aria-labelledby="title">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>À imprimer gratuitement</p>
+      <nav class="languages" aria-label="Langue"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr" aria-current="page">Français</a></nav>
+    </div>
+    <h1 id="title">Étiquettes de rangées</h1>
+    <p>Gardez vos pièces de patchwork dans l’ordre. Imprimez une étiquette par rangée et épinglez-la sur la première pièce.</p>
+  </section>
+  <div class="workbench" hidden>
+    <a class="jump quick" href="#preview"><span id="samples" aria-hidden="true"></span><span>Voir les étiquettes <span aria-hidden="true">↓</span></span></a>
+    <form id="settings" aria-labelledby="setup" autocomplete="off" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="setup">Réglages</h2>
+        <button type="button" class="text-link" id="restore">Réinitialiser</button>
+      </div>
+      <label for="project">Nom du projet <span class="optional">(facultatif)</span></label>
+      <input id="project" type="text" maxlength="32" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="private" placeholder="Orchard Stars">
+      <p class="hint" id="private">Le nom reste sur cette page. Rechargez-la pour l’effacer.</p>
+      <div class="pair">
+        <label>Rangées<select id="rows"></select></label>
+        <label>Pièces par rangée<select id="pieces"></select></label>
+      </div>
+      <div class="pair directions">
+        <label>Première pièce<select id="start"><option value="left" selected>À gauche</option><option value="right">À droite</option></select></label>
+        <label>Marges de couture<select id="press" aria-describedby="press-help"><option value="right" selected>Alterner, d’abord à droite</option><option value="left">Alterner, d’abord à gauche</option><option value="open">Ouvrir les coutures</option><option value="none">Sans consigne</option></select></label>
+      </div>
+      <p class="hint" id="press-help">Le cercle repère la première pièce. Les flèches indiquent le sens du repassage.</p>
+      <div class="colors">
+        <label>Couleurs des étiquettes<select id="palette"><option value="orchard" selected>Verger</option><option value="sea">Mer</option><option value="plum">Prune</option><option value="ink">Noir et blanc</option><option value="custom" disabled>Sur mesure</option></select></label>
+        <label>Rangées impaires<input type="color" id="odd" value="#cb4c2d"></label>
+        <label>Rangées paires<input type="color" id="even" value="#174e43"></label>
+      </div>
+      <div class="print-actions">
+        <label>Papier<select id="paper"><option value="letter">Lettre US</option><option value="a4" selected>A4</option></select></label>
+        <button class="cta" id="print" type="button">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
+          Imprimer
+        </button>
+      </div>
+      <p class="hint">Dans la fenêtre d’impression, choisissez le format de papier indiqué et l’orientation portrait. Vous pouvez aussi enregistrer un PDF.</p>
+    </form>
+    <div id="preview" role="region" aria-labelledby="preview-title" tabindex="-1">
+      <div class="toolbar preview-tools">
+        <h2 id="preview-title">Aperçu</h2>
+        <span role="status" aria-atomic="true" id="summary"></span>
+        <div id="pager" hidden>
+          <button type="button" aria-label="Feuille précédente" id="back">←</button>
+          <span id="page-count"></span>
+          <button type="button" aria-label="Feuille suivante" id="next">→</button>
+        </div>
+      </div>
+      <div id="sheets"></div>
+      <div class="jump preview-actions">
+        <a href="#settings">Retour aux réglages <span aria-hidden="true">↑</span></a>
+        <button class="cta" id="reprint" type="button">Imprimer</button>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <p>Imprimez les huit étiquettes ci-dessous ou activez JavaScript pour personnaliser la feuille.</p>
+    <div class="sheet"><ol class="tags">
+        <li class="tag"><strong>○ Rangée 1</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>Repasser à droite →</b></li>
+        <li class="tag"><strong>○ Rangée 2</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>← Repasser à gauche</b></li>
+        <li class="tag"><strong>○ Rangée 3</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>Repasser à droite →</b></li>
+        <li class="tag"><strong>○ Rangée 4</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>← Repasser à gauche</b></li>
+        <li class="tag"><strong>○ Rangée 5</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>Repasser à droite →</b></li>
+        <li class="tag"><strong>○ Rangée 6</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>← Repasser à gauche</b></li>
+        <li class="tag"><strong>○ Rangée 7</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>Repasser à droite →</b></li>
+        <li class="tag"><strong>○ Rangée 8</strong><span class="project"></span><span>8 pièces · Départ à gauche</span><b>← Repasser à gauche</b></li>
+    </ol></div>
+  </noscript>
+  <section id="guide" aria-labelledby="steps">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>À la machine</p>
+    <h2 id="steps">Préparez les rangées</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Numérotez les rangées</h3><p>Disposez les pièces, endroit vers vous. La rangée 1 se trouve tout en haut. Commencez chaque rangée du même côté pour retrouver facilement l’ordre des pièces.</p></article>
+      <article><b>02</b><h3>Épinglez les étiquettes</h3><p>Découpez le long des pointillés. Passez une épingle dans le cercle pour fixer chaque étiquette à la première pièce de sa rangée. Empilez les pièces dans l’ordre de couture, la première sur le dessus.</p></article>
+      <article><b>03</b><h3>Suivez les flèches</h3><p>Retirez l’épingle et l’étiquette avant de coudre. Repassez les marges de couture dans le sens de la flèche, puis cochez la rangée terminée. Si votre modèle indique un autre sens de repassage, suivez ses consignes.</p></article>
+    </div>
+    <details open><summary>Exemple pour Orchard Stars</summary><p>Pour le <a href="../../fr/">modèle gratuit Orchard Stars</a>, choisissez <strong>8 rangées</strong> de <strong>8 pièces</strong>. Repassez les marges de couture des rangées impaires vers la droite et celles des rangées paires vers la gauche. Les coutures s’emboîteront à l’assemblage. Pour le dos et la bordure, utilisez le <a href="../../calculator/" hreflang="en">calculateur de tissu en anglais</a>.</p></details>
+  </section>
+  <aside aria-labelledby="plan">
+    <div>
+      <h2 id="plan">Dessinez votre prochain patchwork</h2>
+      <p>Sur iPhone ou iPad, disposez les carrés et les triangles demi-carrés dans QuiltSprig. L’app calcule le métrage par tissu et crée un plan de montage au format PDF avec des lettres pour repérer chaque tissu. L’interface et les PDF sont en anglais, avec des mesures en pouces et en yards.</p>
+      <p class="small">QuiltSprig s’achète une seule fois. Vous pouvez imprimer ces étiquettes gratuitement sans l’app.</p>
+    </div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabels&amp;mt=8">QuiltSprig sur l’App Store<span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer>
+  <a class="brand" href="../../fr/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+  <a href="../../privacy/" hreflang="en">Confidentialité (EN)</a>
+</footer>
+</body>
+</html>

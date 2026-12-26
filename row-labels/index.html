@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable quilt row labels · Free A4 &amp; US Letter sheets | QuiltSprig</title>
+<meta name="description" content="Print 2 to 20 quilt row labels with pressing arrows, patch counts and an optional project name. Choose your colors or print in black and white.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/row-labels/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/row-labels/fr/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/row-labels/">
+<meta property="og:title" content="Printable quilt row labels · Free A4 &amp; US Letter sheets | QuiltSprig">
+<meta property="og:description" content="Print 2 to 20 quilt row labels with pressing arrows, patch counts and an optional project name. Choose your colors or print in black and white.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/orchard-stars.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Orchard stars quilt in orange, cream and pine green">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="labels.css">
+<style id="paper-format">@page { size: letter portrait; margin: 12mm; }</style>
+<script defer src="labels.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to row labels</a>
+<header>
+  <a class="brand" href="../"><img src="../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Main"><a href="../">Free pattern</a><a href="#guide">How to use</a><a href="../#help">Support</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabels&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading" aria-labelledby="title">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Free printable</p>
+      <nav class="languages" aria-label="Language"><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="de/" lang="de" hreflang="de">Deutsch</a><a href="fr/" lang="fr" hreflang="fr">Français</a></nav>
+    </div>
+    <h1 id="title">Quilt row labels</h1>
+    <p>Keep each stack in order. Print a label for every row, then pin it to the first patch.</p>
+  </section>
+  <div class="workbench" hidden>
+    <a class="jump quick" href="#preview"><span id="samples" aria-hidden="true"></span><span>Preview labels <span aria-hidden="true">↓</span></span></a>
+    <form id="settings" aria-labelledby="setup" autocomplete="off" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="setup">Your quilt</h2>
+        <button type="button" class="text-link" id="restore">Reset</button>
+      </div>
+      <label for="project">Project name <span class="optional">(optional)</span></label>
+      <input id="project" type="text" maxlength="32" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="private" placeholder="Orchard stars">
+      <p class="hint" id="private">The name stays on this page. Reload to clear it.</p>
+      <div class="pair">
+        <label>Rows<select id="rows"></select></label>
+        <label>Patches per row<select id="pieces"></select></label>
+      </div>
+      <div class="pair directions">
+        <label>First patch<select id="start"><option value="left" selected>Left end</option><option value="right">Right end</option></select></label>
+        <label>Press seam allowances<select id="press" aria-describedby="press-help"><option value="right" selected>Alternate, right first</option><option value="left">Alternate, left first</option><option value="open">Press open</option><option value="none">No instructions</option></select></label>
+      </div>
+      <p class="hint" id="press-help">The circle marks the first patch. Arrows show which way to press.</p>
+      <div class="colors">
+        <label>Label colors<select id="palette"><option value="orchard" selected>Orchard</option><option value="sea">Sea</option><option value="plum">Plum</option><option value="ink">Black &amp; white</option><option value="custom" disabled>Custom</option></select></label>
+        <label>Odd rows<input type="color" id="odd" value="#cb4c2d"></label>
+        <label>Even rows<input type="color" id="even" value="#174e43"></label>
+      </div>
+      <div class="print-actions">
+        <label>Paper<select id="paper"><option value="letter" selected>US Letter</option><option value="a4">A4</option></select></label>
+        <button class="cta" id="print" type="button">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
+          Print labels
+        </button>
+      </div>
+      <p class="hint">Choose portrait orientation and the same paper size in the print dialog. You can also save a PDF.</p>
+    </form>
+    <div id="preview" role="region" aria-labelledby="preview-title" tabindex="-1">
+      <div class="toolbar preview-tools">
+        <h2 id="preview-title">Preview</h2>
+        <span role="status" aria-atomic="true" id="summary"></span>
+        <div id="pager" hidden>
+          <button type="button" aria-label="Previous sheet" id="back">←</button>
+          <span id="page-count"></span>
+          <button type="button" aria-label="Next sheet" id="next">→</button>
+        </div>
+      </div>
+      <div id="sheets"></div>
+      <div class="jump preview-actions">
+        <a href="#settings">Back to settings <span aria-hidden="true">↑</span></a>
+        <button class="cta" id="reprint" type="button">Print</button>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <p>Print the eight sample labels below, or turn on JavaScript to choose a different layout.</p>
+    <div class="sheet"><ol class="tags">
+        <li class="tag"><strong>○ Row 1</strong><span class="project"></span><span>8 patches · Start left</span><b>Press right →</b></li>
+        <li class="tag"><strong>○ Row 2</strong><span class="project"></span><span>8 patches · Start left</span><b>← Press left</b></li>
+        <li class="tag"><strong>○ Row 3</strong><span class="project"></span><span>8 patches · Start left</span><b>Press right →</b></li>
+        <li class="tag"><strong>○ Row 4</strong><span class="project"></span><span>8 patches · Start left</span><b>← Press left</b></li>
+        <li class="tag"><strong>○ Row 5</strong><span class="project"></span><span>8 patches · Start left</span><b>Press right →</b></li>
+        <li class="tag"><strong>○ Row 6</strong><span class="project"></span><span>8 patches · Start left</span><b>← Press left</b></li>
+        <li class="tag"><strong>○ Row 7</strong><span class="project"></span><span>8 patches · Start left</span><b>Press right →</b></li>
+        <li class="tag"><strong>○ Row 8</strong><span class="project"></span><span>8 patches · Start left</span><b>← Press left</b></li>
+    </ol></div>
+  </noscript>
+  <section id="guide" aria-labelledby="steps">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>At the sewing machine</p>
+    <h2 id="steps">From layout to stack</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Number the rows</h3><p>Lay the patches face up. Start with row 1 at the top. Choose the same starting edge for every row so you can lay the pieces back out in order.</p></article>
+      <article><b>02</b><h3>Pin the labels</h3><p>Cut around the dashed outlines. Pin each circle to the first patch in its row. Stack the rest in sewing order and keep that first patch on top.</p></article>
+      <article><b>03</b><h3>Check the arrows</h3><p>Remove the pin and label before sewing. Press each row’s seam allowances the way the arrow points, then check off the row. Follow your pattern if it calls for a different pressing order.</p></article>
+    </div>
+    <details open><summary>Try it with Orchard stars</summary><p>Use <strong>8 rows</strong> and <strong>8 patches per row</strong> for the <a href="../">free Orchard stars pattern</a>. Press the odd rows to the right and the even rows to the left so the adjoining seams nest. For backing and binding, try the <a href="../calculator/">fabric calculator</a>.</p></details>
+  </section>
+  <aside aria-labelledby="plan">
+    <div>
+      <h2 id="plan">Plan your next quilt top</h2>
+      <p>Arrange squares and half-square triangles in QuiltSprig for iPhone and iPad. See how much of each fabric to cut and take a lettered assembly map to your sewing table as a PDF. The app uses inches and yards.</p>
+      <p class="small">QuiltSprig is a one-time purchase. You can print these labels for free without the app.</p>
+    </div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabels&amp;mt=8">View QuiltSprig on the App Store<span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer>
+  <a class="brand" href="../"><img src="../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+  <a href="../privacy/" hreflang="en">Privacy policy</a>
+</footer>
+</body>
+</html>
