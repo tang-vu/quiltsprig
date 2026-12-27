@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
 <link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/swatch-card/de/">
 <link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/swatch-card/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/swatch-card/vi/">
 <link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
 <meta name="apple-itunes-app" content="app-id=6850567368">
 <meta property="og:type" content="website">
@@ -25,6 +26,7 @@
 <link rel="icon" href="../../mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../style.css">
 <link rel="stylesheet" href="../card.css">
+<script defer src="../../language.js"></script>
 <script defer src="../../quilt.js"></script>
 <script defer src="../../calculator/plan.js"></script>
 <script defer src="../estimate.js"></script>
@@ -75,10 +77,10 @@
         <div><label for="unit">Kauf in</label><select id="unit"><option value="yd">Yard (⅛ yd)</option><option value="m" selected>Metern (10 cm)</option></select></div>
         <div><label for="rate">Preis je <span id="rate-unit"></span></label>
           <input id="rate" type="text" inputmode="decimal" aria-describedby="rate-error" maxlength="12" placeholder="Optional"></div>
-        <div><label for="currency">Währung</label><select id="currency"><option>USD</option><option selected>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CZK</option><option>DKK</option><option>HUF</option><option>PLN</option><option>RON</option><option>SEK</option><option>CHF</option></select></div>
+        <div><label for="currency">Währung</label><select id="currency"><option>USD</option><option selected>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CZK</option><option>DKK</option><option>HUF</option><option>PLN</option><option>RON</option><option>SEK</option><option>CHF</option><option>VND</option></select></div>
       </div>
       <p class="error" id="width-error" hidden>Gib 18–72 Inch oder 45,72–182,88 cm mit höchstens vier Nachkommastellen ein.</p>
-      <p class="error" id="rate-error" hidden>Gib einen Preis zwischen 0 und 99999,99 mit höchstens zwei Nachkommastellen ein oder lass das Feld leer.</p>
+      <p class="error" id="rate-error" data-vnd="Gib 0 bis 9.999.999 ganze Đồng ohne Trennzeichen ein oder lasse den Preis frei." hidden>Gib einen Preis zwischen 0 und 99999,99 mit höchstens zwei Nachkommastellen ein oder lass das Feld leer.</p>
       <p class="small">Miss ohne Webkanten. Der Preis gilt für alle Stoffe. Für jede Einheit und Währung kannst du einen eigenen Preis eingeben.</p>
       <ol id="fabrics" aria-label="Stoffe auswählen">
         <li>
@@ -138,7 +140,7 @@
   <section id="about" aria-labelledby="about-title">
     <h2 id="about-title">Was ist eingerechnet?</h2>
     <div class="how"><p>Die Buchstaben A bis F entsprechen auch bei anderen Farben der Gratisanleitung. Schneide für das Top 16 einfarbige Quadrate à 6½″ und 48 Ausgangsquadrate à 7″ zu.</p><p>Für jede Quadratgröße zählen ganze Streifen über die nutzbare Breite. Die Einkaufsliste rundet jeden Stoff auf ⅛ Yard oder 10 cm auf. Rechne etwas mehr für Einlaufen, Musteranschlüsse und Verschnitt ein. Verwende bei verschiedenen Stoffbreiten die kleinste nutzbare Breite.</p><p>Setze den Haken nur, wenn dein Vorrat für alle Teile eines Stoffes reicht. Der Rechner rundet die Kosten pro fehlendem Stoff auf Cent und addiert sie. Steuern, Versand, Vlies, Rückseite und Einfassung kommen gegebenenfalls dazu.</p></div>
-    <p class="tool-link"><a href="../../orchard-stars.pdf" hreflang="en" download>PDF mit Legeplan laden (Englisch) →</a></p>
+    <p class="tool-link"><a href="../../orchard-stars-de.pdf" hreflang="de" download>Legeplan als PDF herunterladen →</a></p>
     <p class="tool-link"><a id="backing" href="../../calculator/de/">Rückseite und Einfassung berechnen →</a></p>
   </section>
   <section id="app" aria-labelledby="app-title">
@@ -156,8 +158,8 @@
   </section>
 </main>
 <footer><a class="brand" href="../../de/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
-<nav class="languages" aria-label="Sprachen"><a lang="en" hreflang="en" href="../">English</a><a lang="fr" hreflang="fr" href="../fr/">Français</a></nav>
-<a href="../../privacy/" hreflang="en">Datenschutz (EN)</a></footer>
+<nav class="languages" aria-label="Sprachen"><a lang="en" hreflang="en" href="../">English</a><a lang="fr" hreflang="fr" href="../fr/">Français</a><a lang="vi" hreflang="vi" href="../vi/">Tiếng Việt</a></nav>
+<a href="../../privacy/de/">Datenschutz</a></footer>
 <article id="paper" aria-label="Stoffkarte für Orchard stars">
   <div class="proof">
     <div>

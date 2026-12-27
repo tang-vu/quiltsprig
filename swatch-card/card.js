@@ -3,7 +3,7 @@
 (() => {
   const by = id => document.getElementById(id);
   const lang = document.documentElement.lang;
-  const locale = {en:"en-US",fr:"fr-FR",de:"de-DE"}[lang];
+  const locale = {en:"en-US",fr:"fr-FR",de:"de-DE",vi:"vi-VN"}[lang];
   const sheet = by("sheet");
   const scale = by("scale"), width = by("width"), unit = by("unit");
   const rate = by("rate"), currency = by("currency");
@@ -20,7 +20,8 @@
   const decimal = (number,digits) => number.toLocaleString(locale,{minimumFractionDigits:digits,
     maximumFractionDigits:digits, useGrouping:false});
   const quantity = n => unit.value==="yd" ? (n ? yardage(n) : "0 yd") : decimal(n/10,2)+" m";
-  const cash = n => n === null ? "—" : decimal(n/100,2);
+  const cash = n => n === null ? "—" : currency.value === "VND" ? n.toLocaleString(locale) : decimal(n/100,2);
+  const rateError = by("rate-error"), fractionalError = rateError.textContent;
   function setWidth() {
     width.value = (microns/(scale.value==="cm"?CM:INCH)).toLocaleString(locale,
       {maximumFractionDigits:4,useGrouping:false});
@@ -57,7 +58,9 @@
     foot[4].textContent=price===null?"":currency.value;
   }
   function render() {
-    const price=starFabrics.cents(rate.value);
+    const price=starFabrics.cents(rate.value,currency.value);
+    rateError.textContent=currency.value==="VND" ? rateError.dataset.vnd : fractionalError;
+    rate.inputMode=currency.value==="VND" ? "numeric" : "decimal";
     const badRate=Number.isNaN(price), badWidth=!validDimension("standard",microns);
     const bad=badRate || badWidth;
     for(const [field,invalid] of [[rate,badRate],[width,badWidth]]) {

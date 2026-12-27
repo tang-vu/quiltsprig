@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'none'; form-action 'none'; img-src 'self' blob:; script-src 'self'; style-src 'self'; object-src 'none'">
+<title>Palette de tissus à partir d’une photo · QuiltSprig</title>
+<meta name="description" content="Choisissez six couleurs sur une photo de tissus, essayez-les sur le quilt Orchard Stars et imprimez votre nuancier. La photo reste dans votre navigateur.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/fabric-palette/fr/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/fabric-palette/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/fabric-palette/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/fabric-palette/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/fabric-palette/fr/">
+<meta property="og:title" content="Palette de tissus à partir d’une photo · QuiltSprig">
+<meta property="og:description" content="Choisissez six couleurs sur une photo de tissus, essayez-les sur le quilt Orchard Stars et imprimez votre nuancier. La photo reste dans votre navigateur.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/cards/palette-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Six tissus à motifs et une rangée de six couleurs pour le quilt Orchard Stars.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../palette.css">
+<script defer src="../../language.js"></script>
+<script defer src="../../quilt.js"></script>
+<script defer src="../sample.js"></script>
+<script defer src="../colors.js"></script>
+<script defer src="../photo.js"></script>
+<script defer src="../picker.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au sélecteur de couleurs</a>
+<header>
+  <a href="../../fr/index.html" class="brand"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Menu principal"><a data-colors id="pattern" href="../../fr/index.html">Modèle gratuit</a><a href="#about">Mode d’emploi</a><a href="../../fr/index.html#help">Assistance</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricPaletteFR&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="studio" aria-labelledby="title">
+    <div class="mast">
+      <div><p class="eyebrow"><span class="star" aria-hidden="true"></span>Outil gratuit · Orchard Stars</p>
+        <h1 id="title">Palette de tissus</h1><p>Prélevez six couleurs sur une photo et voyez comment elles se marient dans un quilt.</p></div>
+      <div id="controls" hidden>
+        <div class="stack">
+          <button type="button" id="choose" class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="22" height="22"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="8" cy="9" r="1.7"/><path d="m3 18 5-4 3 2 5-6 5 6"/></svg>Choisir une photo</button>
+          <input id="upload" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" aria-label="Choisir une photo" hidden>
+          <button type="button" class="link" id="sample">Voir l’exemple</button>
+          <button type="button" class="link" id="cancel" hidden>Annuler</button>
+        </div>
+        <p class="small"><b>Votre photo reste dans cet onglet.</b><br>JPG, PNG ou WebP fixe · 12 Mo maximum</p>
+      </div>
+    </div>
+    <noscript><p>Activez JavaScript pour prélever des couleurs ou ouvrez le modèle à imprimer. <a href="../../fr/index.html">Modèle gratuit →</a></p></noscript>
+    <p id="failure" role="alert" hidden></p>
+    <div id="tool" class="work" hidden>
+      <div class="left">
+        <div class="tool-head"><h2 id="photo-title">Exemple de tissus</h2>
+          <button type="button" class="link" id="remove" hidden>Retirer la photo</button></div>
+        <div id="mat">
+          <canvas width="1200" height="900" tabindex="0" id="image" role="button" aria-label="Illustration de tissus à carreaux jaunes, fleuris verts et crème, corail, rose et vert sauge, avec bobine et ciseaux." aria-describedby="hint keyboard"></canvas>
+          <div id="points" aria-hidden="true"></div><div id="cross" aria-hidden="true" hidden></div>
+        </div>
+        <p class="small tip" id="hint">Choisissez une lettre, puis touchez l’image.</p>
+        <span class="sr" id="keyboard">Utilisez les flèches pour déplacer le curseur, Maj pour avancer plus vite et Entrée pour prélever la couleur.</span>
+        <div class="slots" role="group" aria-label="Choisir un tissu"><button type="button" data-slot="0" aria-pressed="false"><b>A</b><span class="hex"></span></button><button type="button" data-slot="1" aria-pressed="false"><b>B</b><span class="hex"></span></button><button type="button" data-slot="2" aria-pressed="false"><b>C</b><span class="hex"></span></button><button type="button" data-slot="3" aria-pressed="false"><b>D</b><span class="hex"></span></button><button type="button" data-slot="4" aria-pressed="false"><b>E</b><span class="hex"></span></button><button type="button" data-slot="5" aria-pressed="false"><b>F</b><span class="hex"></span></button></div>
+        <p class="small" id="tones" hidden>L’image contient peu de couleurs distinctes. Un contour pointillé indique une nuance suggérée.</p>
+        <div class="editor">
+          <label for="native" id="selection"></label>
+          <input type="color" id="native" aria-label="Modifier la couleur choisie">
+          <input type="text" id="hex" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="Code hexadécimal" maxlength="16">
+          <button type="button" id="apply">Appliquer</button>
+        </div>
+        <div class="edit-bar" role="group" aria-label="Organiser les couleurs">
+          <button type="button" id="swap" aria-pressed="false">Échanger</button>
+          <button type="button" id="auto">Reprendre six couleurs</button>
+          <div class="history">
+            <button type="button" id="undo" disabled aria-label="Annuler" title="Annuler">↶</button>
+            <button type="button" id="redo" disabled aria-label="Rétablir" title="Rétablir">↷</button>
+          </div>
+        </div>
+        <p id="edit-status" class="small" role="status"></p>
+      </div>
+      <div class="right">
+        <div class="tool-head"><h2>Orchard Stars</h2>
+          <div role="group" class="switch" aria-label="Aperçu du quilt">
+            <button id="color" type="button" aria-pressed="true">Couleur</button>
+            <button id="mono" type="button" aria-pressed="false">Niveaux de gris</button>
+          </div>
+        </div>
+        <div class="cloth"><svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Orchard Stars dans vos six couleurs"></svg></div>
+        <div class="seam">
+          <div id="pair" aria-hidden="true"><b></b><b></b></div>
+          <div><b id="weak"></b><p class="small">Passez en niveaux de gris pour voir si ces triangles se confondent.</p></div>
+        </div>
+        <div class="stack">
+          <button type="button" id="balance">Équilibrer le contraste</button>
+          <button type="button" id="sort">Du clair au foncé</button>
+        </div>
+      </div>
+      <div class="exports">
+        <div class="stack">
+          <a class="cta" data-colors id="shopping" href="../../swatch-card/fr/index.html">Estimer le coût et imprimer le nuancier →</a>
+          <button type="button" id="save">Enregistrer en PNG</button>
+          <button type="button" id="copy-link">Copier le lien du modèle</button>
+        </div>
+        <p class="small">Le PNG contient le quilt et les codes couleur. Le lien ouvre le modèle gratuit avec ces couleurs. Votre photo reste privée.</p>
+        <input type="text" id="manual" aria-label="Copiez le lien sélectionné." readonly hidden>
+        <p id="notice" role="status" class="small"></p>
+      </div>
+    </div>
+  </section>
+  <section id="about" aria-labelledby="how">
+    <h2 id="how">Du tissu au quilt</h2><div class="steps"><div><b>01</b><h3>Photographiez en lumière naturelle</h3><p>Posez les tissus côte à côte sous une lumière uniforme. Recadrez pour retirer la table et les ombres. Les motifs, l’éclairage et l’écran influencent les couleurs. Vérifiez les tissus réels avant l’achat.</p></div>
+<div><b>02</b><h3>Prélevez une nuance</h3><p>Choisissez une lettre et touchez un motif. Chaque couleur est la moyenne d’une petite zone. Pour inverser deux tissus, choisissez une lettre, puis Échanger et la seconde lettre.</p></div>
+<div><b>03</b><h3>Vérifiez les coutures</h3><p>L’outil compare les 720 dispositions de vos six tissus et privilégie la paire la moins contrastée sur les diagonales du modèle. Ajoutez les noms, les prix et les tissus en stock sur le nuancier.</p></div></div>
+  </section>
+  <section class="next" aria-labelledby="next">
+    <div><h2 id="next">Créez votre prochain quilt</h2><p>Sur iPhone et iPad, QuiltSprig permet de dessiner un modèle, de nommer les tissus et d’exporter un plan de coupe en PDF. L’application est en anglais. Réglez les couleurs à la main dans l’application.</p></div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricPaletteFR&amp;mt=8">Voir QuiltSprig sur l’App Store ↗</a>
+  </section>
+</main>
+<footer><a data-colors href="../../fr/index.html">QuiltSprig</a><nav class="languages" aria-label="Langues"><a lang="en" hreflang="en" href="../index.html">English</a><a lang="de" hreflang="de" href="../de/index.html">Deutsch</a><a lang="vi" hreflang="vi" href="../vi/index.html">Tiếng Việt</a></nav>
+  <a href="../../privacy/fr/index.html">Confidentialité</a></footer>
+<script type="application/json" id="captions">{"title":"Palette de tissus à partir d’une photo","descr":"Choisissez six couleurs sur une photo de tissus, essayez-les sur le quilt Orchard Stars et imprimez votre nuancier. La photo reste dans votre navigateur.","alt":"Six tissus à motifs et une rangée de six couleurs pour le quilt Orchard Stars.","skip":"Aller au sélecteur de couleurs","main":"Menu principal","pattern":"Modèle gratuit","guide":"Mode d’emploi","support":"Assistance","tag":"Outil gratuit · Orchard Stars","heading":"Palette de tissus","lead":"Prélevez six couleurs sur une photo et voyez comment elles se marient dans un quilt.","choose":"Choisir une photo","sample":"Voir l’exemple","remove":"Retirer la photo","cancel":"Annuler","privacy":"Votre photo reste dans cet onglet.","formats":"JPG, PNG ou WebP fixe · 12 Mo maximum","source":"Exemple de tissus","photo":"Votre photo","replace":"Touchez la photo pour définir le tissu {letter}.","keyboard":"Utilisez les flèches pour déplacer le curseur, Maj pour avancer plus vite et Entrée pour prélever la couleur.","sampleAlt":"Illustration de tissus à carreaux jaunes, fleuris verts et crème, corail, rose et vert sauge, avec bobine et ciseaux.","userAlt":"Votre photo de tissus, visible dans cet onglet uniquement","colorRow":"Choisir un tissu","fabric":"Tissu","pick":"Couleur prélevée","tone":"Nuance suggérée","custom":"Couleur modifiée","shared":"Couleur de la palette","input":"Modifier la couleur choisie","hex":"Code hexadécimal","apply":"Appliquer","invalid":"Saisissez trois ou six caractères hexadécimaux, par exemple #22514B.","arrange":"Organiser les couleurs","auto":"Reprendre six couleurs","swap":"Échanger","swapHelp":"Choisissez une autre lettre à échanger avec {letter}.","balance":"Équilibrer le contraste","sort":"Du clair au foncé","undo":"Annuler","redo":"Rétablir","toneTip":"L’image contient peu de couleurs distinctes. Un contour pointillé indique une nuance suggérée.","saved":"Le tissu {letter} utilise maintenant la couleur {hex}.","changed":"Palette mise à jour.","ready":"Choisissez une lettre, puis touchez l’image.","loading":"Recherche des couleurs…","empty":"Choisissez un point dans le tissu, hors des zones transparentes.","blank":"Cette photo est entièrement transparente. Essayez une autre image.","animated":"Choisissez une image fixe. Les animations ne sont pas prises en charge.","format":"Choisissez un fichier JPG, PNG ou WebP. Convertissez les fichiers HEIC en JPEG.","dimensions":"Réduisez l’image à 25 mégapixels maximum, sans dépasser 8 192 pixels de côté.","size":"Choisissez un fichier de 12 Mo maximum.","name":"Donnez un nom court et simple au fichier.","damaged":"Image illisible. Exportez un nouveau fichier JPG ou PNG puis réessayez.","one":"Choisissez une seule image à la fois.","preview":"Orchard Stars dans vos six couleurs","gray":"Niveaux de gris","color":"Couleur","view":"Aperçu du quilt","similar":"Valeurs les plus proches sur une couture en diagonale","similarNote":"Passez en niveaux de gris pour voir si ces triangles se confondent.","swatch":"Estimer le coût et imprimer le nuancier","save":"Enregistrer en PNG","share":"Copier le lien du modèle","copy":"Lien copié. Il contient uniquement les six couleurs.","manual":"Copiez le lien sélectionné.","fail":"Échec de l’enregistrement du PNG. Essayez le lien.","privacyTip":"Le PNG contient le quilt et les codes couleur. Le lien ouvre le modèle gratuit avec ces couleurs. Votre photo reste privée.","how":"Du tissu au quilt","step1":"Photographiez en lumière naturelle","body1":"Posez les tissus côte à côte sous une lumière uniforme. Recadrez pour retirer la table et les ombres. Les motifs, l’éclairage et l’écran influencent les couleurs. Vérifiez les tissus réels avant l’achat.","step2":"Prélevez une nuance","body2":"Choisissez une lettre et touchez un motif. Chaque couleur est la moyenne d’une petite zone. Pour inverser deux tissus, choisissez une lettre, puis Échanger et la seconde lettre.","step3":"Vérifiez les coutures","body3":"L’outil compare les 720 dispositions de vos six tissus et privilégie la paire la moins contrastée sur les diagonales du modèle. Ajoutez les noms, les prix et les tissus en stock sur le nuancier.","next":"Créez votre prochain quilt","pitch":"Sur iPhone et iPad, QuiltSprig permet de dessiner un modèle, de nommer les tissus et d’exporter un plan de coupe en PDF. L’application est en anglais. Réglez les couleurs à la main dans l’application.","get":"Voir QuiltSprig sur l’App Store","nojs":"Activez JavaScript pour prélever des couleurs ou ouvrez le modèle à imprimer.","policy":"Confidentialité","langs":"Langues"}</script>
+</body>
+</html>

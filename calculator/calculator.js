@@ -4,7 +4,7 @@
   const form = byId("measurements");
   const input = name => form.elements.namedItem(name);
   const lang = document.documentElement.lang;
-  const metric = lang === "de" || lang === "fr";
+  const metric = lang !== "en";
   const defaultUnit = metric ? "cm" : "in";
   const defaultHash = encodePlan(defaultPlan,defaultUnit);
   const defaults = () => ({unit:defaultUnit, data:{...defaultPlan}});
@@ -26,6 +26,19 @@
       position:rotated=>rotated?"Turn the print 90°.":"Keep the print upright.",
       strips:(n,size,joined,needed)=>"Cut <b>"+n+(n===1?" strip</b>, ":" strips</b>, each ")+size+
         (n===1?".":". Join diagonally for "+joined+" of binding.")+" You need "+needed+" including tails."
+    },
+    vi: {
+      fields:{width:"Chiều rộng mặt chăn",height:"Chiều dài mặt chăn",overhang:"Phần dư mỗi bên",
+        standard:"Khổ vải thường",wide:"Khổ vải rộng",binding:"Cỡ dải viền"},
+      regular:"Khổ thường",wide:"Khổ rộng",edge:"Viền cắt ngang khổ vải",
+      copied:"Đã sao chép liên kết",manual:"Sao chép liên kết đã chọn.",
+      error:(field,range)=>field+" phải nằm trong khoảng "+range+".",
+      summary:(top,extra,back)=>"Mặt chăn "+top+" · Chừa "+extra+" mỗi bên để được tấm lưng "+back+".",
+      cut:(n,size)=>"Cắt "+n+" tấm, mỗi tấm <b>"+size+"</b>.",
+      joins:(n,rotated)=>n ? n+(rotated?" đường nối ngang.":" đường nối dọc.") : "Không cần nối vải.",
+      position:rotated=>rotated?"Xoay họa tiết 90°.":"Giữ nguyên chiều họa tiết.",
+      strips:(n,size,joined,needed)=>"Cắt <b>"+n+" dải</b> rộng "+size+". "+
+        (n===1?"":"Nối chéo để được "+joined+" vải viền. ")+"Bạn cần "+needed+", gồm phần dư để nối hai đầu."
     },
     de: {
       fields:{width:"Breite des Tops", height:"Länge des Tops", overhang:"Überstand je Seite",

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'none'; form-action 'none'; img-src 'self' blob:; script-src 'self'; style-src 'self'; object-src 'none'">
+<title>Free fabric color palette from a photo · QuiltSprig</title>
+<meta name="description" content="Find six colors in a fabric photo, try them on the Orchard Stars quilt and print a swatch card. Your image stays in this browser.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/fabric-palette/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/fabric-palette/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/fabric-palette/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<meta property="og:title" content="Free fabric color palette from a photo · QuiltSprig">
+<meta property="og:description" content="Find six colors in a fabric photo, try them on the Orchard Stars quilt and print a swatch card. Your image stays in this browser.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/cards/palette-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Six patterned fabric swatches and a row of six colors for the Orchard Stars quilt.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="palette.css">
+<script defer src="../language.js"></script>
+<script defer src="../quilt.js"></script>
+<script defer src="sample.js"></script>
+<script defer src="colors.js"></script>
+<script defer src="photo.js"></script>
+<script defer src="picker.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to color picker</a>
+<header>
+  <a href="../index.html" class="brand"><img src="../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Main navigation"><a data-colors id="pattern" href="../index.html">Free pattern</a><a href="#about">How to use</a><a href="../index.html#help">Support</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricPalette&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="studio" aria-labelledby="title">
+    <div class="mast">
+      <div><p class="eyebrow"><span class="star" aria-hidden="true"></span>Free tool · Orchard Stars</p>
+        <h1 id="title">Fabric palette</h1><p>Pick six colors from a photo and see how they work together in a quilt.</p></div>
+      <div id="controls" hidden>
+        <div class="stack">
+          <button type="button" id="choose" class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="22" height="22"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="8" cy="9" r="1.7"/><path d="m3 18 5-4 3 2 5-6 5 6"/></svg>Choose a photo</button>
+          <input id="upload" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" aria-label="Choose a photo" hidden>
+          <button type="button" class="link" id="sample">Use sample</button>
+          <button type="button" class="link" id="cancel" hidden>Cancel</button>
+        </div>
+        <p class="small"><b>Your photo stays in this tab.</b><br>Still JPG, PNG or WebP · up to 12 MB</p>
+      </div>
+    </div>
+    <noscript><p>Enable JavaScript to pick colors or open the printable pattern. <a href="../index.html">Free pattern →</a></p></noscript>
+    <p id="failure" role="alert" hidden></p>
+    <div id="tool" class="work" hidden>
+      <div class="left">
+        <div class="tool-head"><h2 id="photo-title">Sample fabrics</h2>
+          <button type="button" class="link" id="remove" hidden>Remove photo</button></div>
+        <div id="mat">
+          <canvas width="1200" height="900" tabindex="0" id="image" role="button" aria-label="Illustration with yellow checks, green and cream florals, coral, pink and sage fabrics, a spool and scissors." aria-describedby="hint keyboard"></canvas>
+          <div id="points" aria-hidden="true"></div><div id="cross" aria-hidden="true" hidden></div>
+        </div>
+        <p class="small tip" id="hint">Choose a letter, then tap the image.</p>
+        <span class="sr" id="keyboard">Use arrow keys to move, Shift for larger steps and Enter to sample.</span>
+        <div class="slots" role="group" aria-label="Select a fabric"><button type="button" data-slot="0" aria-pressed="false"><b>A</b><span class="hex"></span></button><button type="button" data-slot="1" aria-pressed="false"><b>B</b><span class="hex"></span></button><button type="button" data-slot="2" aria-pressed="false"><b>C</b><span class="hex"></span></button><button type="button" data-slot="3" aria-pressed="false"><b>D</b><span class="hex"></span></button><button type="button" data-slot="4" aria-pressed="false"><b>E</b><span class="hex"></span></button><button type="button" data-slot="5" aria-pressed="false"><b>F</b><span class="hex"></span></button></div>
+        <p class="small" id="tones" hidden>The image had few distinct colors. A dotted edge marks a suggested shade.</p>
+        <div class="editor">
+          <label for="native" id="selection"></label>
+          <input type="color" id="native" aria-label="Edit selected color">
+          <input type="text" id="hex" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="Hex code" maxlength="16">
+          <button type="button" id="apply">Apply</button>
+        </div>
+        <div class="edit-bar" role="group" aria-label="Arrange colors">
+          <button type="button" id="swap" aria-pressed="false">Swap two</button>
+          <button type="button" id="auto">Pick six again</button>
+          <div class="history">
+            <button type="button" id="undo" disabled aria-label="Undo" title="Undo">↶</button>
+            <button type="button" id="redo" disabled aria-label="Redo" title="Redo">↷</button>
+          </div>
+        </div>
+        <p id="edit-status" class="small" role="status"></p>
+      </div>
+      <div class="right">
+        <div class="tool-head"><h2>Orchard Stars</h2>
+          <div role="group" class="switch" aria-label="Quilt preview">
+            <button id="color" type="button" aria-pressed="true">Color</button>
+            <button id="mono" type="button" aria-pressed="false">Grayscale</button>
+          </div>
+        </div>
+        <div class="cloth"><svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Orchard Stars in your six colors"></svg></div>
+        <div class="seam">
+          <div id="pair" aria-hidden="true"><b></b><b></b></div>
+          <div><b id="weak"></b><p class="small">Switch to grayscale to see whether these triangles blend together.</p></div>
+        </div>
+        <div class="stack">
+          <button type="button" id="balance">Balance contrast</button>
+          <button type="button" id="sort">Light to dark</button>
+        </div>
+      </div>
+      <div class="exports">
+        <div class="stack">
+          <a class="cta" data-colors id="shopping" href="../swatch-card/index.html">Estimate cost &amp; print swatches →</a>
+          <button type="button" id="save">Save palette PNG</button>
+          <button type="button" id="copy-link">Copy pattern link</button>
+        </div>
+        <p class="small">The PNG shows your quilt and color codes. The link opens the free pattern with these colors. Neither includes your photo.</p>
+        <input type="text" id="manual" aria-label="Copy the selected link." readonly hidden>
+        <p id="notice" role="status" class="small"></p>
+      </div>
+    </div>
+  </section>
+  <section id="about" aria-labelledby="how">
+    <h2 id="how">From fabric to quilt</h2><div class="steps"><div><b>01</b><h3>Photograph in daylight</h3><p>Place your fabrics side by side in even light. Crop out the table and shadows. Prints, lighting and screens affect color, so check real swatches before buying.</p></div>
+<div><b>02</b><h3>Pick a detail</h3><p>Select a letter and click the print. Each pick averages a small area. To trade positions, select a letter, choose Swap two, then pick the second letter.</p></div>
+<div><b>03</b><h3>Check the seams</h3><p>Balance contrast compares all 720 arrangements of your six fabrics. It gives priority to the least distinct diagonal pair in this pattern. Use the swatch card to add names, prices and fabrics you already own.</p></div></div>
+  </section>
+  <section class="next" aria-labelledby="next">
+    <div><h2 id="next">Design your next quilt</h2><p>On iPhone and iPad, QuiltSprig lets you draw your own layout, name fabrics and export a cutting plan as a PDF. The app is in English. Set your colors manually in the app.</p></div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricPalette&amp;mt=8">View QuiltSprig on the App Store ↗</a>
+  </section>
+</main>
+<footer><a data-colors href="../index.html">QuiltSprig</a><nav class="languages" aria-label="Languages"><a lang="de" hreflang="de" href="de/index.html">Deutsch</a><a lang="fr" hreflang="fr" href="fr/index.html">Français</a><a lang="vi" hreflang="vi" href="vi/index.html">Tiếng Việt</a></nav>
+  <a href="../privacy/index.html">Privacy</a></footer>
+<script type="application/json" id="captions">{"title":"Free fabric color palette from a photo","descr":"Find six colors in a fabric photo, try them on the Orchard Stars quilt and print a swatch card. Your image stays in this browser.","alt":"Six patterned fabric swatches and a row of six colors for the Orchard Stars quilt.","skip":"Skip to color picker","main":"Main navigation","pattern":"Free pattern","guide":"How to use","support":"Support","tag":"Free tool · Orchard Stars","heading":"Fabric palette","lead":"Pick six colors from a photo and see how they work together in a quilt.","choose":"Choose a photo","sample":"Use sample","remove":"Remove photo","cancel":"Cancel","privacy":"Your photo stays in this tab.","formats":"Still JPG, PNG or WebP · up to 12 MB","source":"Sample fabrics","photo":"Your photo","replace":"Tap a spot to set fabric {letter}.","keyboard":"Use arrow keys to move, Shift for larger steps and Enter to sample.","sampleAlt":"Illustration with yellow checks, green and cream florals, coral, pink and sage fabrics, a spool and scissors.","userAlt":"Your fabric photo, shown only in this tab","colorRow":"Select a fabric","fabric":"Fabric","pick":"From image","tone":"Suggested shade","custom":"Edited color","shared":"From palette","input":"Edit selected color","hex":"Hex code","apply":"Apply","invalid":"Enter three or six hexadecimal digits, for example #22514B.","arrange":"Arrange colors","auto":"Pick six again","swap":"Swap two","swapHelp":"Choose another letter to swap with {letter}.","balance":"Balance contrast","sort":"Light to dark","undo":"Undo","redo":"Redo","toneTip":"The image had few distinct colors. A dotted edge marks a suggested shade.","saved":"Fabric {letter} now uses {hex}.","changed":"Palette updated.","ready":"Choose a letter, then tap the image.","loading":"Finding colors…","empty":"Choose a spot inside the fabric, away from transparent areas.","blank":"This photo is fully transparent. Try a different image.","animated":"Choose a still image. Animated files are not supported.","format":"Choose a JPG, PNG or WebP file. Convert HEIC to JPEG first.","dimensions":"Resize to 25 megapixels or fewer, with no side longer than 8,192 pixels.","size":"Choose a file no larger than 12 MB.","name":"Rename the file with a shorter, simple name.","damaged":"Unable to read this image. Export a new JPG or PNG and try again.","one":"Choose just one image at a time.","preview":"Orchard Stars in your six colors","gray":"Grayscale","color":"Color","view":"Quilt preview","similar":"Closest in value along a diagonal seam","similarNote":"Switch to grayscale to see whether these triangles blend together.","swatch":"Estimate cost & print swatches","save":"Save palette PNG","share":"Copy pattern link","copy":"Link copied. Only the six colors are included.","manual":"Copy the selected link.","fail":"Could not save the PNG. Try the link instead.","privacyTip":"The PNG shows your quilt and color codes. The link opens the free pattern with these colors. Neither includes your photo.","how":"From fabric to quilt","step1":"Photograph in daylight","body1":"Place your fabrics side by side in even light. Crop out the table and shadows. Prints, lighting and screens affect color, so check real swatches before buying.","step2":"Pick a detail","body2":"Select a letter and click the print. Each pick averages a small area. To trade positions, select a letter, choose Swap two, then pick the second letter.","step3":"Check the seams","body3":"Balance contrast compares all 720 arrangements of your six fabrics. It gives priority to the least distinct diagonal pair in this pattern. Use the swatch card to add names, prices and fabrics you already own.","next":"Design your next quilt","pitch":"On iPhone and iPad, QuiltSprig lets you draw your own layout, name fabrics and export a cutting plan as a PDF. The app is in English. Set your colors manually in the app.","get":"View QuiltSprig on the App Store","nojs":"Enable JavaScript to pick colors or open the printable pattern.","policy":"Privacy","langs":"Languages"}</script>
+</body>
+</html>

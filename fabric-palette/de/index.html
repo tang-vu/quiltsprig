@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'none'; form-action 'none'; img-src 'self' blob:; script-src 'self'; style-src 'self'; object-src 'none'">
+<title>Stofffarben aus einem Foto auswählen · QuiltSprig</title>
+<meta name="description" content="Wähle sechs Farben aus deinem Stofffoto, teste sie am Quilt Orchard Stars und drucke deine Stoffkarte. Das Foto bleibt in deinem Browser.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/fabric-palette/de/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/fabric-palette/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/fabric-palette/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/fabric-palette/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/fabric-palette/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/fabric-palette/de/">
+<meta property="og:title" content="Stofffarben aus einem Foto auswählen · QuiltSprig">
+<meta property="og:description" content="Wähle sechs Farben aus deinem Stofffoto, teste sie am Quilt Orchard Stars und drucke deine Stoffkarte. Das Foto bleibt in deinem Browser.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/cards/palette-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sechs gemusterte Stoffe und eine Reihe mit sechs Farben für den Quilt Orchard Stars.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../palette.css">
+<script defer src="../../language.js"></script>
+<script defer src="../../quilt.js"></script>
+<script defer src="../sample.js"></script>
+<script defer src="../colors.js"></script>
+<script defer src="../photo.js"></script>
+<script defer src="../picker.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zur Farbauswahl</a>
+<header>
+  <a href="../../de/index.html" class="brand"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Hauptmenü"><a data-colors id="pattern" href="../../de/index.html">Anleitung</a><a href="#about">So geht’s</a><a href="../../de/index.html#help">Hilfe</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricPaletteDE&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="studio" aria-labelledby="title">
+    <div class="mast">
+      <div><p class="eyebrow"><span class="star" aria-hidden="true"></span>Kostenlos · Orchard Stars</p>
+        <h1 id="title">Stofffarben</h1><p>Wähle sechs Farben aus einem Foto und sieh dir an, wie sie im Quilt zusammenwirken.</p></div>
+      <div id="controls" hidden>
+        <div class="stack">
+          <button type="button" id="choose" class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="22" height="22"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="8" cy="9" r="1.7"/><path d="m3 18 5-4 3 2 5-6 5 6"/></svg>Foto auswählen</button>
+          <input id="upload" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" aria-label="Foto auswählen" hidden>
+          <button type="button" class="link" id="sample">Beispiel laden</button>
+          <button type="button" class="link" id="cancel" hidden>Abbrechen</button>
+        </div>
+        <p class="small"><b>Dein Foto bleibt in diesem Tab.</b><br>JPG, PNG oder WebP · Standbild bis 12 MB</p>
+      </div>
+    </div>
+    <noscript><p>Aktiviere JavaScript für die Farbauswahl oder öffne die Druckvorlage. <a href="../../de/index.html">Anleitung →</a></p></noscript>
+    <p id="failure" role="alert" hidden></p>
+    <div id="tool" class="work" hidden>
+      <div class="left">
+        <div class="tool-head"><h2 id="photo-title">Beispielstoffe</h2>
+          <button type="button" class="link" id="remove" hidden>Foto entfernen</button></div>
+        <div id="mat">
+          <canvas width="1200" height="900" tabindex="0" id="image" role="button" aria-label="Illustration mit gelbem Karo, grünen und cremefarbenen Blumenstoffen, Koralle, Rosa und Salbeigrün, Garnrolle und Schere." aria-describedby="hint keyboard"></canvas>
+          <div id="points" aria-hidden="true"></div><div id="cross" aria-hidden="true" hidden></div>
+        </div>
+        <p class="small tip" id="hint">Wähle einen Buchstaben und tippe auf das Bild.</p>
+        <span class="sr" id="keyboard">Mit Pfeiltasten bewegen, mit Umschalt in größeren Schritten. Mit der Eingabetaste Farbe wählen.</span>
+        <div class="slots" role="group" aria-label="Stoff auswählen"><button type="button" data-slot="0" aria-pressed="false"><b>A</b><span class="hex"></span></button><button type="button" data-slot="1" aria-pressed="false"><b>B</b><span class="hex"></span></button><button type="button" data-slot="2" aria-pressed="false"><b>C</b><span class="hex"></span></button><button type="button" data-slot="3" aria-pressed="false"><b>D</b><span class="hex"></span></button><button type="button" data-slot="4" aria-pressed="false"><b>E</b><span class="hex"></span></button><button type="button" data-slot="5" aria-pressed="false"><b>F</b><span class="hex"></span></button></div>
+        <p class="small" id="tones" hidden>Das Bild hat wenige unterschiedliche Farben. Ein gepunkteter Rand kennzeichnet einen ergänzten Farbton.</p>
+        <div class="editor">
+          <label for="native" id="selection"></label>
+          <input type="color" id="native" aria-label="Ausgewählte Farbe ändern">
+          <input type="text" id="hex" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="Hex-Code" maxlength="16">
+          <button type="button" id="apply">Übernehmen</button>
+        </div>
+        <div class="edit-bar" role="group" aria-label="Farben anordnen">
+          <button type="button" id="swap" aria-pressed="false">Tauschen</button>
+          <button type="button" id="auto">Neu auswählen</button>
+          <div class="history">
+            <button type="button" id="undo" disabled aria-label="Zurück" title="Zurück">↶</button>
+            <button type="button" id="redo" disabled aria-label="Wiederholen" title="Wiederholen">↷</button>
+          </div>
+        </div>
+        <p id="edit-status" class="small" role="status"></p>
+      </div>
+      <div class="right">
+        <div class="tool-head"><h2>Orchard Stars</h2>
+          <div role="group" class="switch" aria-label="Quiltvorschau">
+            <button id="color" type="button" aria-pressed="true">Farbe</button>
+            <button id="mono" type="button" aria-pressed="false">Graustufen</button>
+          </div>
+        </div>
+        <div class="cloth"><svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Orchard Stars in deinen sechs Farben"></svg></div>
+        <div class="seam">
+          <div id="pair" aria-hidden="true"><b></b><b></b></div>
+          <div><b id="weak"></b><p class="small">Prüfe in Graustufen, ob diese Dreiecke miteinander verschmelzen.</p></div>
+        </div>
+        <div class="stack">
+          <button type="button" id="balance">Kontrast verteilen</button>
+          <button type="button" id="sort">Hell nach dunkel</button>
+        </div>
+      </div>
+      <div class="exports">
+        <div class="stack">
+          <a class="cta" data-colors id="shopping" href="../../swatch-card/de/index.html">Kosten schätzen und Stoffkarte drucken →</a>
+          <button type="button" id="save">Palette als PNG</button>
+          <button type="button" id="copy-link">Musterlink kopieren</button>
+        </div>
+        <p class="small">Das PNG zeigt Quilt und Farbcodes. Der Link öffnet die kostenlose Anleitung mit diesen Farben. Dein Foto bleibt privat.</p>
+        <input type="text" id="manual" aria-label="Kopiere den markierten Link." readonly hidden>
+        <p id="notice" role="status" class="small"></p>
+      </div>
+    </div>
+  </section>
+  <section id="about" aria-labelledby="how">
+    <h2 id="how">Vom Stoff zum Quilt</h2><div class="steps"><div><b>01</b><h3>Bei Tageslicht fotografieren</h3><p>Lege die Stoffe nebeneinander in gleichmäßiges Licht. Schneide Tisch und Schatten weg. Druckmuster, Beleuchtung und Bildschirm beeinflussen die Farbe. Prüfe vor dem Kauf echte Stoffproben.</p></div>
+<div><b>02</b><h3>Ein Detail auswählen</h3><p>Wähle einen Buchstaben und tippe auf ein Motiv. Die Farbe wird aus einem kleinen Bereich gemittelt. Wähle zum Tauschen einen Buchstaben, dann Tauschen und den zweiten Buchstaben.</p></div>
+<div><b>03</b><h3>Nähte prüfen</h3><p>Die Kontrastfunktion vergleicht alle 720 Anordnungen deiner sechs Stoffe. Sie verbessert zuerst das schwächste Kontrastpaar an den diagonalen Nähten. Ergänze Namen, Preise und Vorräte auf der Stoffkarte.</p></div></div>
+  </section>
+  <section class="next" aria-labelledby="next">
+    <div><h2 id="next">Dein nächster Quilt</h2><p>Mit QuiltSprig kannst du auf iPhone und iPad ein eigenes Muster entwerfen, Stoffe benennen und einen Zuschnittplan als PDF ausgeben. Die App ist auf Englisch. Stelle die Farben dort von Hand ein.</p></div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricPaletteDE&amp;mt=8">QuiltSprig im App Store ↗</a>
+  </section>
+</main>
+<footer><a data-colors href="../../de/index.html">QuiltSprig</a><nav class="languages" aria-label="Sprachen"><a lang="en" hreflang="en" href="../index.html">English</a><a lang="fr" hreflang="fr" href="../fr/index.html">Français</a><a lang="vi" hreflang="vi" href="../vi/index.html">Tiếng Việt</a></nav>
+  <a href="../../privacy/de/index.html">Datenschutz</a></footer>
+<script type="application/json" id="captions">{"title":"Stofffarben aus einem Foto auswählen","descr":"Wähle sechs Farben aus deinem Stofffoto, teste sie am Quilt Orchard Stars und drucke deine Stoffkarte. Das Foto bleibt in deinem Browser.","alt":"Sechs gemusterte Stoffe und eine Reihe mit sechs Farben für den Quilt Orchard Stars.","skip":"Zur Farbauswahl","main":"Hauptmenü","pattern":"Anleitung","guide":"So geht’s","support":"Hilfe","tag":"Kostenlos · Orchard Stars","heading":"Stofffarben","lead":"Wähle sechs Farben aus einem Foto und sieh dir an, wie sie im Quilt zusammenwirken.","choose":"Foto auswählen","sample":"Beispiel laden","remove":"Foto entfernen","cancel":"Abbrechen","privacy":"Dein Foto bleibt in diesem Tab.","formats":"JPG, PNG oder WebP · Standbild bis 12 MB","source":"Beispielstoffe","photo":"Dein Foto","replace":"Tippe auf eine Stelle für Stoff {letter}.","keyboard":"Mit Pfeiltasten bewegen, mit Umschalt in größeren Schritten. Mit der Eingabetaste Farbe wählen.","sampleAlt":"Illustration mit gelbem Karo, grünen und cremefarbenen Blumenstoffen, Koralle, Rosa und Salbeigrün, Garnrolle und Schere.","userAlt":"Dein Stofffoto, nur in diesem Tab zu sehen","colorRow":"Stoff auswählen","fabric":"Stoff","pick":"Aus dem Bild","tone":"Ergänzter Farbton","custom":"Geändert","shared":"Aus der Palette","input":"Ausgewählte Farbe ändern","hex":"Hex-Code","apply":"Übernehmen","invalid":"Gib drei oder sechs Hex-Zeichen ein, zum Beispiel #22514B.","arrange":"Farben anordnen","auto":"Neu auswählen","swap":"Tauschen","swapHelp":"Wähle einen zweiten Buchstaben zum Tausch mit {letter}.","balance":"Kontrast verteilen","sort":"Hell nach dunkel","undo":"Zurück","redo":"Wiederholen","toneTip":"Das Bild hat wenige unterschiedliche Farben. Ein gepunkteter Rand kennzeichnet einen ergänzten Farbton.","saved":"Stoff {letter} hat jetzt die Farbe {hex}.","changed":"Palette aktualisiert.","ready":"Wähle einen Buchstaben und tippe auf das Bild.","loading":"Farben werden ermittelt…","empty":"Wähle eine Stelle auf dem Stoff außerhalb transparenter Flächen.","blank":"Dieses Foto ist vollständig transparent. Wähle ein anderes Bild.","animated":"Bitte wähle ein Standbild. Animierte Dateien werden nicht unterstützt.","format":"Wähle JPG, PNG oder WebP. Wandle HEIC vorher in JPEG um.","dimensions":"Verkleinere das Bild auf höchstens 25 Megapixel und 8.192 Pixel pro Seite.","size":"Die Datei darf höchstens 12 MB groß sein.","name":"Gib der Datei einen kurzen, einfachen Namen.","damaged":"Das Bild lässt sich nicht lesen. Exportiere eine neue JPG- oder PNG-Datei.","one":"Wähle jeweils nur ein Bild aus.","preview":"Orchard Stars in deinen sechs Farben","gray":"Graustufen","color":"Farbe","view":"Quiltvorschau","similar":"Ähnlichste Helligkeit an einer diagonalen Naht","similarNote":"Prüfe in Graustufen, ob diese Dreiecke miteinander verschmelzen.","swatch":"Kosten schätzen und Stoffkarte drucken","save":"Palette als PNG","share":"Musterlink kopieren","copy":"Link kopiert. Nur die sechs Farben sind enthalten.","manual":"Kopiere den markierten Link.","fail":"PNG konnte nicht gespeichert werden. Versuche es mit dem Link.","privacyTip":"Das PNG zeigt Quilt und Farbcodes. Der Link öffnet die kostenlose Anleitung mit diesen Farben. Dein Foto bleibt privat.","how":"Vom Stoff zum Quilt","step1":"Bei Tageslicht fotografieren","body1":"Lege die Stoffe nebeneinander in gleichmäßiges Licht. Schneide Tisch und Schatten weg. Druckmuster, Beleuchtung und Bildschirm beeinflussen die Farbe. Prüfe vor dem Kauf echte Stoffproben.","step2":"Ein Detail auswählen","body2":"Wähle einen Buchstaben und tippe auf ein Motiv. Die Farbe wird aus einem kleinen Bereich gemittelt. Wähle zum Tauschen einen Buchstaben, dann Tauschen und den zweiten Buchstaben.","step3":"Nähte prüfen","body3":"Die Kontrastfunktion vergleicht alle 720 Anordnungen deiner sechs Stoffe. Sie verbessert zuerst das schwächste Kontrastpaar an den diagonalen Nähten. Ergänze Namen, Preise und Vorräte auf der Stoffkarte.","next":"Dein nächster Quilt","pitch":"Mit QuiltSprig kannst du auf iPhone und iPad ein eigenes Muster entwerfen, Stoffe benennen und einen Zuschnittplan als PDF ausgeben. Die App ist auf Englisch. Stelle die Farben dort von Hand ein.","get":"QuiltSprig im App Store","nojs":"Aktiviere JavaScript für die Farbauswahl oder öffne die Druckvorlage.","policy":"Datenschutz","langs":"Sprachen"}</script>
+</body>
+</html>

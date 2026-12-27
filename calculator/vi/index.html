@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tính vải lưng và viền chăn miễn phí | QuiltSprig</title>
+<meta name="description" content="Đo mặt chăn, so sánh hai khổ vải lưng và tính số dải viền. In bảng cắt theo cm hoặc inch.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/calculator/vi/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/calculator/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/calculator/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/calculator/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/calculator/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:title" content="Tính vải lưng và viền chăn miễn phí | QuiltSprig">
+<meta property="og:description" content="Đo mặt chăn, so sánh hai khổ vải lưng và tính số dải viền. In bảng cắt theo cm hoặc inch.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/calculator/vi/">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/cards/backing-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tính vải lưng và viền chăn. So sánh hai khổ vải và xem số dải viền cần cắt để hoàn thiện chăn.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../calculator.css">
+<script defer src="../../language.js"></script>
+<script defer src="../plan.js"></script><script defer src="../calculator.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến công cụ tính</a>
+<header>
+  <a class="brand" href="../../vi/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Điều hướng chính"><a href="../../vi/">Mẫu miễn phí</a><a href="#method">Cách tính</a><a href="../../vi/#help">Hỗ trợ</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculatorVI&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>Công cụ tính vải miễn phí</p>
+      <nav class="languages" aria-label="Ngôn ngữ"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../vi/" lang="vi" hreflang="vi" aria-current="page">Tiếng Việt</a></nav>
+    </div>
+    <h1>Vải lưng và viền chăn</h1>
+    <p>Đo mặt chăn, gồm cả đường viền ngoài. So sánh hai khổ vải lưng, xem cách ghép và tính số dải cần cắt để viền chăn.</p>
+  </section>
+  <noscript><p>Xem<a href="#example">ví dụ Orchard stars</a> để biết cách tính lượng vải. Bật JavaScript để nhập số đo của bạn.</p></noscript>
+  <section class="workbench" hidden aria-label="Tính lượng vải">
+    <form id="measurements" autocomplete="off" novalidate>
+      <div class="toolbar">
+        <h2>Chăn của bạn</h2>
+        <div role="group" aria-label="Đơn vị đo" id="units">
+          <button type="button" data-unit="in" aria-pressed="false">Inch</button><button type="button" data-unit="cm" aria-pressed="true">cm</button>
+        </div>
+      </div>
+      <label class="preset">Chọn ví dụ
+        <select id="preset">
+          <option value="48x48">Orchard Stars</option><option value="36x45">Chăn em bé</option>
+          <option value="60x72">Chăn nhỏ</option><option value="90x96">Phủ giường</option>
+          <option value="custom" disabled>Tùy chỉnh</option>
+        </select>
+      </label>
+      <div class="measure">
+        <label>Chiều rộng mặt chăn <span class="input"><input type="text" inputmode="decimal" name="width" required><span class="unit">cm</span></span></label>
+        <label>Chiều dài mặt chăn <span class="input"><input type="text" inputmode="decimal" name="height" required><span class="unit">cm</span></span></label>
+        <label>Khổ vải thường <span class="input"><input type="text" inputmode="decimal" name="standard" required><span class="unit">cm</span></span></label>
+        <label>Khổ vải rộng <span class="input"><input type="text" inputmode="decimal" name="wide" required><span class="unit">cm</span></span></label>
+      </div>
+      <p class="hint" id="width-help">Đo khổ hữu dụng của hai loại vải, không tính các biên vải.</p>
+      <div class="measure">
+        <label>Phần dư mỗi bên <span class="input"><input type="text" inputmode="decimal" name="overhang" required><span class="unit">cm</span></span></label>
+        <label>Cỡ dải viền <select id="binding" name="binding"></select></label>
+      </div>
+      <p class="hint" id="extras-help">Hỏi cơ sở chần chăn về phần vải cần chừa. Đo dải viền trước khi gấp.</p>
+      <label class="check"><input type="checkbox" name="rotate" checked><span>Cho phép xoay tấm vải 90°<small>Bỏ chọn nếu họa tiết có chiều cố định.</small></span></label>
+      <div class="toolbar">
+        <button type="reset" class="text-link">Đặt lại</button>
+        <a class="jump" href="#results">Xem sơ đồ ↓</a>
+      </div>
+      <p role="alert" id="error"></p>
+    </form>
+    <div id="results" role="region" aria-labelledby="cutting" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="cutting">Bảng cắt</h2>
+        <button type="button" class="text-link" id="print">In bảng cắt</button>
+      </div>
+      <p id="summary" role="status" aria-atomic="true"></p>
+      <div id="comparison">
+        <article id="regular"></article>
+        <article id="wide"></article>
+      </div>
+      <article id="edge"></article>
+      <p class="small" id="notes">Chọn một trong hai cách làm mặt lưng. Tính riêng phần viền. Mua vải theo mét hoặc yard. Chừa dư để bù co vải, sửa mép và canh họa tiết.</p>
+      <p class="print-only">Nét đứt là đường may. Đã tính phần chừa 1,27 cm (½″) trên mỗi mép ghép và 30,48 cm (12″) để nối hai đầu dải viền.</p>
+      <div class="print-only fabrics">
+        <h3>Tên và màu vải</h3>
+        <p>Mặt lưng</p>
+        <p>Viền</p>
+      </div>
+      <div class="toolbar share">
+        <button type="button" id="copy" class="text-link">Sao chép liên kết</button>
+        <span id="status" role="status"></span>
+      </div>
+      <input id="manual" hidden readonly aria-label="Liên kết bảng cắt">
+    </div>
+  </section>
+  <section id="method">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Cách tính</p>
+    <h2>Cách tính lượng vải</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Cộng phần dư</h3><p>Cộng hai lần phần dư mỗi bên vào chiều rộng và chiều dài mặt chăn để có cỡ lưng tối thiểu. Hỏi cơ sở chần chăn riêng về kích thước bông lót.</p></article>
+      <article><b>02</b><h3>Đếm số tấm</h3><p>Mỗi đường nối dùng 1,27 cm (½″) ở mỗi tấm, tổng cộng 2,54 cm. Nếu được phép xoay, công cụ so sánh hai hướng và chọn hướng cần ít vải hơn. Phép tính không tận dụng vải thừa.</p></article>
+      <article><b>03</b><h3>Chuẩn bị viền</h3><p>Cộng 30,48 cm (12″) vào chu vi mặt chăn để nối hai đầu viền. Mỗi mối nối chéo tốn một đoạn bằng chiều rộng dải. Cắt dải ngang khổ vải thường, kể cả khi dùng vải khổ rộng cho mặt lưng.</p></article>
+    </div>
+    <details id="example" open>
+      <summary>Ví dụ Orchard stars cỡ 121,92 × 121,92 cm</summary>
+      <p>Chừa 10,16 cm mỗi bên nên mặt lưng cần đạt 142,24 × 142,24 cm. Với khổ hữu dụng 106,68 cm, cắt hai tấm dài 142,24 cm. Bạn cần 284,48 cm vải, nên mua <strong>2,90 m</strong> vải. Với khổ hữu dụng 274,32 cm, chỉ cần một tấm. Hãy mua <strong>1,50 m</strong>.</p>
+      <p>Để viền chăn, cắt sáu dải 6,35 × 106,68 cm. Sau năm mối nối chéo, bạn có 608,33 cm dải viền, đủ cho 518,16 cm cần dùng. Sáu dải cần 38,1 cm vải, nên mua <strong>0,40 m</strong> vải.</p>
+    </details>
+    <details><summary>Tôi có thể dùng inch không?</summary><p>Có. Khi đổi đơn vị, công cụ chuyển đổi số đo của bạn. Một inch bằng 2,54 cm. Lượng mua được làm tròn lên riêng theo từng 10 cm hoặc ⅛ yard nên hai kết quả có thể chênh nhau một chút.</p></details>
+    <details><summary>Vì sao cỡ dải viền có nhiều số thập phân?</summary><p>Các cỡ từ 2″ đến 3″ cách nhau ⅛″, tức 3,175 mm. Kích thước tính bằng cm là kết quả chuyển đổi chính xác. Dải 2½″ rộng 6,35 cm trước khi may.</p></details>
+    <details><summary>Sơ đồ cho biết điều gì?</summary><p>Các tấm vải được ghép ngang hoặc dọc. Nét đứt là đường may. Đường bao gợi ý vị trí cắt, gồm cả phần dư. Trước khi cắt, hãy kiểm tra chiều họa tiết, vị trí đường nối và khổ tối thiểu của các tấm.</p></details>
+  </section>
+  <p class="print-only source">tang-vu.github.io/quiltsprig/calculator/vi/</p>
+  <aside>
+    <h2>Còn mặt chăn thì sao?</h2>
+    <p>Khám phá <a href="../../vi/">mẫu Orchard stars miễn phí</a>, <a href="../../hst-calculator/vi/">tính ô ghép hai tam giác</a> hoặc <a href="../../row-labels/vi/">in nhãn cho từng hàng</a>. Với QuiltSprig trên iPhone và iPad, bạn có thể vẽ mẫu, tính lượng vải mặt chăn theo từng loại và xuất sơ đồ ghép thành PDF. Bản 1.0 dùng tiếng Anh, inch và yard.</p>
+    <p class="small">QuiltSprig chỉ cần mua một lần. Công cụ tính trên trang này miễn phí.</p>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=FabricCalculatorVI&amp;mt=8">QuiltSprig trên App Store <span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer><a class="brand" href="../../vi/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a><a href="../../privacy/vi/">Quyền riêng tư</a></footer>
+</body></html>

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Thẻ mẫu vải và công cụ tính chi phí may chăn | QuiltSprig</title>
+<meta name="description" content="Chọn sáu loại vải cho mặt chăn Orchard stars. Tính giá theo mét hoặc yard, đánh dấu vải đã có rồi in danh sách đi mua trên một trang.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/swatch-card/vi/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/swatch-card/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/swatch-card/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/swatch-card/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/swatch-card/vi/">
+<meta property="og:title" content="Thẻ mẫu vải và công cụ tính chi phí may chăn | QuiltSprig">
+<meta property="og:description" content="Chọn sáu loại vải cho mặt chăn Orchard stars. Tính giá theo mét hoặc yard, đánh dấu vải đã có rồi in danh sách đi mua trên một trang.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/cards/swatches-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thẻ mẫu vải Orchard stars gồm sáu mẫu từ A đến F. Tính chi phí vải và in danh sách đi mua.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../card.css">
+<script defer src="../../language.js"></script>
+<script defer src="../../quilt.js"></script>
+<script defer src="../../calculator/plan.js"></script>
+<script defer src="../estimate.js"></script>
+<script defer src="../card.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến thẻ mẫu vải</a>
+<header>
+  <a class="brand" href="../../vi/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Điều hướng chính"><a id="pattern" href="../../vi/">Mẫu miễn phí</a><a href="#about">Cách dùng</a><a href="../../vi/#help">Hỗ trợ</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=SwatchCardVI&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Orchard stars · 48″ × 48″</p>
+    <h1 id="title">Thẻ mẫu vải</h1>
+    <p>Phối sáu loại vải cho mặt chăn, đánh dấu những loại bạn đã có và mang một tờ in đến cửa hàng.</p>
+    <noscript><p>Bật JavaScript để chỉnh thẻ. Mở mẫu miễn phí để xem danh sách cho khổ vải hữu dụng 42″. <a href="../../vi/#guide">Mẫu miễn phí →</a></p></noscript>
+  </section>
+  <form id="sheet" aria-label="Thẻ mẫu vải cho Orchard stars" autocomplete="off" novalidate hidden>
+    <div class="side">
+      <figure>
+        <div class="cloth"><svg id="quilt" viewBox="0 0 400 400" role="img" aria-label="Chăn Orchard stars với sáu màu của bạn"></svg></div>
+        <figcaption><div class="toolbar"><strong>Thử bảng màu</strong><div class="choices" role="group" aria-label="Màu chăn"><button type="button" aria-pressed="true">Vườn quả</button><button type="button" aria-pressed="false">Biển</button><button type="button" aria-pressed="false">Mận</button></div></div>
+          <span>Chạm vào một màu trong danh sách để đổi màu chăn. Bạn có thể ghi thêm tên vải hoặc mã kệ hàng.</span>
+        </figcaption>
+      </figure>
+      <div class="totals" role="status" aria-atomic="true">
+        <dl>
+          <div><dt>Cả mặt chăn</dt><dd id="whole"></dd></div>
+          <div><dt>Còn cần mua</dt><dd id="need"></dd></div>
+          <div><dt>Chi phí dự tính</dt><dd id="money" data-blank="Nhập giá"></dd></div>
+        </dl>
+        <p id="complete" hidden>Bạn đã có đủ sáu loại vải.</p>
+        <p id="invalid" hidden>Kiểm tra ô được đánh dấu trước khi in.</p>
+      </div>
+      <button class="cta print" type="button">In thẻ mẫu vải</button>
+      <span class="small">A4 hoặc US Letter • 1 trang</span>
+    </div>
+    <div class="work">
+      <h2>Chọn vải</h2>
+      <div class="settings">
+        <div>
+          <label for="width">Khổ hữu dụng</label>
+          <div class="pair"><input type="text" id="width" inputmode="decimal" aria-describedby="width-error" required maxlength="12">
+          <select id="scale" aria-label="Đơn vị khổ vải"><option value="in">inch</option><option value="cm" selected>cm</option></select></div>
+        </div>
+        <div><label for="unit">Mua theo</label><select id="unit"><option value="yd">Yard (⅛ yd)</option><option value="m" selected>Mét (10 cm)</option></select></div>
+        <div><label for="rate">Giá mỗi <span id="rate-unit"></span></label>
+          <input id="rate" type="text" inputmode="decimal" aria-describedby="rate-error" maxlength="12" placeholder="Không bắt buộc"></div>
+        <div><label for="currency">Tiền tệ</label><select id="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CZK</option><option>DKK</option><option>HUF</option><option>PLN</option><option>RON</option><option>SEK</option><option>CHF</option><option selected>VND</option></select></div>
+      </div>
+      <p class="error" id="width-error" hidden>Nhập từ 18 đến 72 inch hoặc 45,72 đến 182,88 cm, tối đa bốn chữ số sau dấu phẩy.</p>
+      <p class="error" id="rate-error" data-vnd="Nhập từ 0 đến 9.999.999 đồng, chỉ dùng chữ số. Để trống nếu không cần tính giá." hidden>Nhập giá từ 0 đến 99.999,99 với tối đa hai chữ số thập phân. Để trống nếu không cần tính giá.</p>
+      <p class="small">Đo giữa hai biên vải. Dùng một đơn giá cho cả sáu loại vải. Mỗi tổ hợp đơn vị đo và tiền tệ có đơn giá riêng.</p>
+      <ol id="fabrics" aria-label="Chọn vải">
+        <li>
+          <label class="picker"><input type="color" value="#fff3d8" aria-label="Màu vải A"><b>A</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Tên hoặc mã" aria-label="Tên hoặc mã · Vải A" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Đã có đủ · Vải A">Đã có đủ</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#ef704d" aria-label="Màu vải B"><b>B</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Tên hoặc mã" aria-label="Tên hoặc mã · Vải B" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Đã có đủ · Vải B">Đã có đủ</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#f7b1a3" aria-label="Màu vải C"><b>C</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Tên hoặc mã" aria-label="Tên hoặc mã · Vải C" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Đã có đủ · Vải C">Đã có đủ</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#234c43" aria-label="Màu vải D"><b>D</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Tên hoặc mã" aria-label="Tên hoặc mã · Vải D" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Đã có đủ · Vải D">Đã có đủ</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#86ac87" aria-label="Màu vải E"><b>E</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Tên hoặc mã" aria-label="Tên hoặc mã · Vải E" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Đã có đủ · Vải E">Đã có đủ</label>
+        </li>
+        <li>
+          <label class="picker"><input type="color" value="#efab39" aria-label="Màu vải F"><b>F</b></label>
+          <div class="reference">
+            <span class="amount"></span>
+            <input type="text" maxlength="30" placeholder="Tên hoặc mã" aria-label="Tên hoặc mã · Vải F" spellcheck="false" dir="auto">
+          </div>
+          <label class="owned"><input type="checkbox" aria-label="Đã có đủ · Vải F">Đã có đủ</label>
+        </li>
+      </ol>
+      <p class="receipt" id="receipt"></p>
+      <p class="small">Tên và giá chỉ ở trong thẻ này. Liên kết chỉ mang theo mã màu. Hãy in hoặc lưu PDF trước khi rời trang.</p>
+      <button type="button" class="cta print">In thẻ mẫu vải</button>
+    </div>
+  </form>
+  <section id="about" aria-labelledby="about-title">
+    <h2 id="about-title">Thẻ này tính những gì?</h2>
+    <div class="how"><p>Dùng thẻ với mẫu miễn phí. Các chữ A–F khớp với PDF kể cả khi bạn đổi màu. Mặt chăn cần 16 ô vuông đơn sắc cạnh 6½″ và 48 ô vuông ban đầu cạnh 7″.</p><p>Danh sách tính riêng số dải nguyên khổ cho từng cỡ ô vuông. Mỗi loại vải được làm tròn lên đến ⅛ yard hoặc 10 cm. Chừa dư để bù co vải, canh họa tiết và cắt nhầm. Nếu khổ vải khác nhau, nhập khổ hữu dụng nhỏ nhất trong sáu loại.</p><p>Chỉ đánh dấu khi đã có đủ vải cho mọi miếng cần cắt. Chi phí cộng các khoản còn phải mua sau khi làm tròn từng dòng theo đơn vị tiền tệ. Chưa gồm thuế, vận chuyển, bông lót, vải lưng và viền.</p></div>
+    <p class="tool-link"><a href="../../orchard-stars-vi.pdf" hreflang="vi" download>Tải sơ đồ có ký hiệu chữ cái (PDF tiếng Việt) →</a></p>
+    <p class="tool-link"><a id="backing" href="../../calculator/vi/">Tính vải lưng và viền →</a></p>
+  </section>
+  <section id="app" aria-labelledby="app-title">
+    <div>
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>QuiltSprig</p>
+      <h2 id="app-title">Tạo mẫu chăn riêng</h2>
+      <p>Thử đổi cỡ ô hoặc tự vẽ các khối trong QuiltSprig. Bảng cắt sẽ cập nhật theo mẫu. Bạn có thể mang sơ đồ và danh sách vải đến cửa hàng.</p>
+      <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=SwatchCardVI&amp;mt=8">Xem QuiltSprig trên App Store <span aria-hidden="true">↗</span></a>
+      <p class="small">Mua một lần cho iPhone và iPad · iOS 17 trở lên · Bản 1.0 bằng tiếng Anh</p>
+    </div>
+    <figure class="screens">
+      <img loading="lazy" src="../../design.png" width="1206" height="2622" alt="QuiltSprig · Orchard stars">
+      <img loading="lazy" src="../../plan.png" width="1206" height="2622" alt="QuiltSprig · Vải A–F">
+    </figure>
+  </section>
+</main>
+<footer><a class="brand" href="../../vi/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+<nav class="languages" aria-label="Ngôn ngữ"><a lang="en" hreflang="en" href="../">English</a><a lang="de" hreflang="de" href="../de/">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/">Français</a></nav>
+<a href="../../privacy/vi/">Quyền riêng tư</a></footer>
+<article id="paper" aria-label="Thẻ mẫu vải cho Orchard stars">
+  <div class="proof">
+    <div>
+      <p class="eyebrow">Orchard stars · 48″ × 48″</p>
+      <h2>Thẻ mẫu vải</h2>
+      <p>Gắn mẫu vải vào ô nét đứt.</p>
+      <p id="roll"></p>
+    </div>
+    <svg viewBox="0 0 400 400" role="img" aria-label="Chăn Orchard stars với sáu màu của bạn"></svg>
+  </div>
+  <table>
+    <thead><tr><th>Vải</th><th>Tên hoặc mã</th><th>Cần dùng</th><th>Còn cần mua</th><th>Chi phí</th><th>Mẫu vải</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#fff3d8"/></svg>A</th>
+        <td><bdi></bdi><small>#FFF3D8</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#ef704d"/></svg>B</th>
+        <td><bdi></bdi><small>#EF704D</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#f7b1a3"/></svg>C</th>
+        <td><bdi></bdi><small>#F7B1A3</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#234c43"/></svg>D</th>
+        <td><bdi></bdi><small>#234C43</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#86ac87"/></svg>E</th>
+        <td><bdi></bdi><small>#86AC87</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+      <tr><th scope="row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="18" height="18" stroke="#667670" stroke-width=".45" fill="#efab39"/></svg>F</th>
+        <td><bdi></bdi><small>#EFAB39</small></td><td></td><td></td><td></td><td><div></div></td></tr>
+    </tbody>
+    <tfoot><tr><th colspan="2" scope="row">Cả mặt chăn</th><td></td><td></td><td></td><td></td></tr></tfoot>
+  </table>
+  <p>Chỉ tính mặt chăn. Đo khổ vải không tính biên. Chừa dư để bù co vải, canh họa tiết và cắt nhầm. Tính riêng vải lưng, bông lót và viền. Màu vải chỉ để tham khảo. Xem mẫu thật trước khi mua.</p>
+  <div class="press"><strong>Orchard stars · QuiltSprig</strong>tang-vu.github.io/quiltsprig/swatch-card/vi/</div>
+  <span id="in-stock" hidden>Đã có</span>
+</article>
+<p id="print-error">Kiểm tra ô được đánh dấu trước khi in.</p>
+</body>
+</html>

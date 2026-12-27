@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
 <link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/swatch-card/de/">
 <link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/swatch-card/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/swatch-card/vi/">
 <link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/swatch-card/">
 <meta name="apple-itunes-app" content="app-id=6850567368">
 <meta property="og:type" content="website">
@@ -25,6 +26,7 @@
 <link rel="icon" href="../../mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../style.css">
 <link rel="stylesheet" href="../card.css">
+<script defer src="../../language.js"></script>
 <script defer src="../../quilt.js"></script>
 <script defer src="../../calculator/plan.js"></script>
 <script defer src="../estimate.js"></script>
@@ -75,10 +77,10 @@
         <div><label for="unit">Achat en</label><select id="unit"><option value="yd">Yards (⅛ yd)</option><option value="m" selected>Mètres (10 cm)</option></select></div>
         <div><label for="rate">Prix par <span id="rate-unit"></span></label>
           <input id="rate" type="text" inputmode="decimal" aria-describedby="rate-error" maxlength="12" placeholder="Facultatif"></div>
-        <div><label for="currency">Devise</label><select id="currency"><option>USD</option><option selected>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CZK</option><option>DKK</option><option>HUF</option><option>PLN</option><option>RON</option><option>SEK</option><option>CHF</option></select></div>
+        <div><label for="currency">Devise</label><select id="currency"><option>USD</option><option selected>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CZK</option><option>DKK</option><option>HUF</option><option>PLN</option><option>RON</option><option>SEK</option><option>CHF</option><option>VND</option></select></div>
       </div>
       <p class="error" id="width-error" hidden>Saisissez une largeur de 18 à 72 pouces ou de 45,72 à 182,88 cm, avec quatre décimales au maximum.</p>
-      <p class="error" id="rate-error" hidden>Saisissez un prix de 0 à 99999,99 avec deux décimales au maximum ou laissez le champ vide.</p>
+      <p class="error" id="rate-error" data-vnd="Saisissez un montant entier de 0 à 9 999 999 dongs sans séparateur ou laissez le prix vide." hidden>Saisissez un prix de 0 à 99999,99 avec deux décimales au maximum ou laissez le champ vide.</p>
       <p class="small">Mesurez sans les lisières. Le prix s’applique à tous les tissus. Vous pouvez saisir un prix différent pour chaque unité et chaque devise.</p>
       <ol id="fabrics" aria-label="Choisissez vos tissus">
         <li>
@@ -138,7 +140,7 @@
   <section id="about" aria-labelledby="about-title">
     <h2 id="about-title">Que comprend la liste ?</h2>
     <div class="how"><p>Les lettres A à F correspondent au modèle gratuit, même si vous changez les couleurs. Le dessus demande 16 carrés unis de 6½″ et 48 carrés de départ de 7″.</p><p>Chaque taille de carré se coupe dans des bandes de pleine largeur. La quantité de chaque tissu est arrondie au ⅛ de yard ou aux 10 cm supérieurs. Prévoyez une marge pour le retrait, les raccords et les erreurs. Si les largeurs varient, utilisez la plus petite largeur utile.</p><p>Cochez un tissu uniquement si vous en avez assez pour toutes les pièces. Le coût additionne les montants restant à acheter, arrondis au centime par tissu. Il exclut les taxes, le transport, le molleton, le dos et la bordure.</p></div>
-    <p class="tool-link"><a href="../../orchard-stars.pdf" hreflang="en" download>Télécharger le plan avec les lettres (PDF en anglais) →</a></p>
+    <p class="tool-link"><a href="../../orchard-stars-fr.pdf" hreflang="fr" download>Télécharger le plan avec les lettres (PDF) →</a></p>
     <p class="tool-link"><a id="backing" href="../../calculator/fr/">Calculer le métrage du dos et de la bordure →</a></p>
   </section>
   <section id="app" aria-labelledby="app-title">
@@ -156,8 +158,8 @@
   </section>
 </main>
 <footer><a class="brand" href="../../fr/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
-<nav class="languages" aria-label="Langues"><a lang="en" hreflang="en" href="../">English</a><a lang="de" hreflang="de" href="../de/">Deutsch</a></nav>
-<a href="../../privacy/" hreflang="en">Confidentialité (EN)</a></footer>
+<nav class="languages" aria-label="Langues"><a lang="en" hreflang="en" href="../">English</a><a lang="de" hreflang="de" href="../de/">Deutsch</a><a lang="vi" hreflang="vi" href="../vi/">Tiếng Việt</a></nav>
+<a href="../../privacy/fr/">Confidentialité</a></footer>
 <article id="paper" aria-label="Nuancier pour Orchard stars">
   <div class="proof">
     <div>

@@ -8,6 +8,12 @@
       press: {left: "Press left", right: "Press right", open: "Press open"},
       cut: "Cut along the dashed lines. Pin each label to the first patch in its row.",
     },
+    vi: {
+      row:"Hàng", pieces:"miếng", labels:"nhãn", page:"Tờ",
+      left:"Từ trái", right:"Từ phải", sewn:"Đã may",
+      press:{left:"Là sang trái",right:"Là sang phải",open:"Là rẽ đường may"},
+      cut:"Cắt theo nét đứt. Ghim nhãn vào miếng đầu tiên của mỗi hàng.",
+    },
     de: {
       row: "Reihe", pieces: "Teile", labels: "Etiketten", page: "Blatt",
       left: "Links beginnen", right: "Rechts beginnen", sewn: "Genäht",

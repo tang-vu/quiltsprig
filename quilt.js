@@ -34,8 +34,11 @@ function mount() {
   const t = lang === "de" ?
     ["Stoff","Link kopiert","Markierten Link kopieren"] :
     lang === "fr" ? ["Tissu","Lien copié","Copiez le lien sélectionné"] :
+    lang === "vi" ? ["Vải","Đã sao chép liên kết","Sao chép liên kết đã chọn"] :
     ["Fabric","Link copied","Copy the selected link"];
   const swatchCard = document.getElementById("swatch-card");
+  const picker = document.getElementById("fabric-palette");
+  const local = location.protocol === "file:";
   const controls = document.querySelectorAll(".choices button");
   const status = document.getElementById("status");
   const manual = document.getElementById("manual");
@@ -62,7 +65,15 @@ function mount() {
     status.textContent = "";
     const fragment = "#colors="+colors.join("");
     if(swatchCard) swatchCard.hash = fragment;
-    if(updateLink) history.replaceState(null,"",fragment);
+    for(const link of document.querySelectorAll("footer nav a[lang]")) {
+      link.hash = updateLink || location.hash.startsWith("#colors=") ? fragment : "";
+    }
+    if(picker) picker.hash=updateLink||location.hash.startsWith("#colors=")||
+      colors.join("")!==palettes[0].join("")?fragment:"";
+    if(updateLink){
+      try { history.replaceState(null,"",fragment); }
+      catch { /* Explicit color links still work in file viewers without history access. */ }
+    }
   };
   for (const input of inputs) {
     input.addEventListener("input",()=>render(current()));
@@ -70,7 +81,8 @@ function mount() {
   }
   controls.forEach((b,i) => b.addEventListener("click",()=>render(palettes[i],true)));
   document.getElementById("copy").addEventListener("click",async () => {
-    const url = location.origin+location.pathname+"#colors="+current().join("");
+    const base = local ? document.querySelector('link[rel="canonical"]').href : location.origin+location.pathname;
+    const url = base+"#colors="+current().join("");
     try {
       await navigator.clipboard.writeText(url);
       status.textContent = t[1];

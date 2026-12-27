@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In nhãn từng hàng chăn ghép vải · A4 và US Letter | QuiltSprig</title>
+<meta name="description" content="In miễn phí nhãn cho 2 đến 20 hàng, kèm hướng là đường may, số miếng và tên dự án. Chọn in màu hoặc đen trắng.">
+<link rel="canonical" href="https://tang-vu.github.io/quiltsprig/row-labels/vi/">
+<link rel="alternate" hreflang="en" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<link rel="alternate" hreflang="de" href="https://tang-vu.github.io/quiltsprig/row-labels/de/">
+<link rel="alternate" hreflang="fr" href="https://tang-vu.github.io/quiltsprig/row-labels/fr/">
+<link rel="alternate" hreflang="vi" href="https://tang-vu.github.io/quiltsprig/row-labels/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tang-vu.github.io/quiltsprig/row-labels/">
+<meta name="apple-itunes-app" content="app-id=6850567368">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://tang-vu.github.io/quiltsprig/row-labels/vi/">
+<meta property="og:title" content="In nhãn từng hàng chăn ghép vải · A4 và US Letter | QuiltSprig">
+<meta property="og:description" content="In miễn phí nhãn cho 2 đến 20 hàng, kèm hướng là đường may, số miếng và tên dự án. Chọn in màu hoặc đen trắng.">
+<meta property="og:image" content="https://tang-vu.github.io/quiltsprig/cards/rows-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nhãn in cho 2 đến 20 hàng chăn. Hai nhãn có mũi tên chỉ hướng là ngược nhau cho hàng đầu và hàng thứ hai.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../labels.css">
+<style id="paper-format">@page { size: A4 portrait; margin: 12mm; }</style>
+<script defer src="../../language.js"></script>
+<script defer src="../labels.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến phần nhãn</a>
+<header>
+  <a class="brand" href="../../vi/"><img src="../../mark.svg" width="38" height="38" alt="">QuiltSprig</a>
+  <nav aria-label="Điều hướng chính"><a href="../../vi/">Mẫu miễn phí</a><a href="#guide">Cách dùng</a><a href="../../vi/#help">Hỗ trợ</a></nav>
+  <a class="store" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabelsVI&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="heading" aria-labelledby="title">
+    <div class="toolbar">
+      <p class="eyebrow"><span class="star" aria-hidden="true"></span>In miễn phí</p>
+      <nav class="languages" aria-label="Ngôn ngữ"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../vi/" lang="vi" hreflang="vi" aria-current="page">Tiếng Việt</a></nav>
+    </div>
+    <h1 id="title">Nhãn từng hàng chăn</h1>
+    <p>Giữ các mảnh vải đúng thứ tự. In một nhãn cho mỗi hàng rồi ghim vào miếng đầu tiên của hàng đó.</p>
+  </section>
+  <div class="workbench" hidden>
+    <a class="jump quick" href="#preview"><span id="samples" aria-hidden="true"></span><span>Xem nhãn <span aria-hidden="true">↓</span></span></a>
+    <form id="settings" aria-labelledby="setup" autocomplete="off" tabindex="-1">
+      <div class="toolbar">
+        <h2 id="setup">Thiết lập</h2>
+        <button type="button" class="text-link" id="restore">Đặt lại</button>
+      </div>
+      <label for="project">Tên dự án <span class="optional">(không bắt buộc)</span></label>
+      <input id="project" type="text" maxlength="32" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="private" placeholder="Orchard Stars">
+      <p class="hint" id="private">Tên chỉ ở trên trang này. Tải lại trang để xóa tên.</p>
+      <div class="pair">
+        <label>Số hàng<select id="rows"></select></label>
+        <label>Số miếng mỗi hàng<select id="pieces"></select></label>
+      </div>
+      <div class="pair directions">
+        <label>Miếng đầu tiên<select id="start"><option value="left" selected>Bên trái</option><option value="right">Bên phải</option></select></label>
+        <label>Hướng là đường may<select id="press" aria-describedby="press-help"><option value="right" selected>Xen kẽ, sang phải trước</option><option value="left">Xen kẽ, sang trái trước</option><option value="open">Là rẽ đường may</option><option value="none">Không ghi hướng</option></select></label>
+      </div>
+      <p class="hint" id="press-help">Vòng tròn đánh dấu miếng đầu tiên. Mũi tên chỉ hướng là phần dư đường may.</p>
+      <div class="colors">
+        <label>Màu nhãn<select id="palette"><option value="orchard" selected>Vườn quả</option><option value="sea">Biển</option><option value="plum">Mận</option><option value="ink">Đen trắng</option><option value="custom" disabled>Tùy chỉnh</option></select></label>
+        <label>Hàng lẻ<input type="color" id="odd" value="#cb4c2d"></label>
+        <label>Hàng chẵn<input type="color" id="even" value="#174e43"></label>
+      </div>
+      <div class="print-actions">
+        <label>Khổ giấy<select id="paper"><option value="letter">US Letter</option><option value="a4" selected>A4</option></select></label>
+        <button class="cta" id="print" type="button">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
+          In nhãn
+        </button>
+      </div>
+      <p class="hint">Trong hộp thoại in, chọn đúng khổ giấy và hướng dọc. Bạn cũng có thể lưu thành PDF.</p>
+    </form>
+    <div id="preview" role="region" aria-labelledby="preview-title" tabindex="-1">
+      <div class="toolbar preview-tools">
+        <h2 id="preview-title">Xem trước</h2>
+        <span role="status" aria-atomic="true" id="summary"></span>
+        <div id="pager" hidden>
+          <button type="button" aria-label="Tờ trước" id="back">←</button>
+          <span id="page-count"></span>
+          <button type="button" aria-label="Tờ sau" id="next">→</button>
+        </div>
+      </div>
+      <div id="sheets"></div>
+      <div class="jump preview-actions">
+        <a href="#settings">Quay lại thiết lập <span aria-hidden="true">↑</span></a>
+        <button class="cta" id="reprint" type="button">In nhãn</button>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <p>In tám nhãn bên dưới hoặc bật JavaScript để tùy chỉnh.</p>
+    <div class="sheet"><ol class="tags">
+        <li class="tag"><strong>○ Hàng 1</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>Là sang phải →</b></li>
+        <li class="tag"><strong>○ Hàng 2</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>← Là sang trái</b></li>
+        <li class="tag"><strong>○ Hàng 3</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>Là sang phải →</b></li>
+        <li class="tag"><strong>○ Hàng 4</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>← Là sang trái</b></li>
+        <li class="tag"><strong>○ Hàng 5</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>Là sang phải →</b></li>
+        <li class="tag"><strong>○ Hàng 6</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>← Là sang trái</b></li>
+        <li class="tag"><strong>○ Hàng 7</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>Là sang phải →</b></li>
+        <li class="tag"><strong>○ Hàng 8</strong><span class="project"></span><span>8 miếng · Từ trái</span><b>← Là sang trái</b></li>
+    </ol></div>
+  </noscript>
+  <section id="guide" aria-labelledby="steps">
+    <p class="eyebrow"><span class="star" aria-hidden="true"></span>Tại máy may</p>
+    <h2 id="steps">Chuẩn bị từng hàng</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Đánh số hàng</h3><p>Xếp các mảnh vải ngửa mặt phải. Hàng 1 ở trên cùng. Bắt đầu mọi hàng từ cùng một phía để dễ nhớ thứ tự các miếng.</p></article>
+      <article><b>02</b><h3>Ghim nhãn</h3><p>Cắt theo nét đứt. Ghim qua vòng tròn để gắn nhãn vào miếng đầu tiên của mỗi hàng. Xếp chồng các miếng theo thứ tự may, miếng đầu tiên ở trên cùng.</p></article>
+      <article><b>03</b><h3>Làm theo mũi tên</h3><p>Tháo ghim và nhãn trước khi may. Là phần dư đường may theo hướng mũi tên rồi đánh dấu hàng đã may. Nếu mẫu của bạn chỉ dẫn hướng khác, hãy làm theo mẫu.</p></article>
+    </div>
+    <details open><summary>Ví dụ Orchard stars</summary><p>Với <a href="../../vi/">mẫu Orchard stars miễn phí</a>, chọn <strong>8 hàng</strong> mỗi hàng <strong>8 miếng</strong>. Là phần dư đường may của hàng lẻ sang phải và hàng chẵn sang trái để đường may khớp nhau khi nối. Để tính vải lưng và viền, dùng <a href="../../calculator/vi/">công cụ tính vải</a>.</p></details>
+  </section>
+  <aside aria-labelledby="plan">
+    <div>
+      <h2 id="plan">Thiết kế chiếc chăn tiếp theo</h2>
+      <p>Trên iPhone và iPad, dùng QuiltSprig để xếp ô vuông và ô ghép hai tam giác. Ứng dụng tính lượng vải từng loại và tạo sơ đồ ghép dạng PDF với chữ cái tương ứng từng loại vải. Bản 1.0 dùng tiếng Anh, inch và yard.</p>
+      <p class="small">QuiltSprig chỉ cần mua một lần. Bạn có thể in các nhãn này miễn phí mà không cần ứng dụng.</p>
+    </div>
+    <a class="cta" href="https://apps.apple.com/app/apple-store/id6850567368?pt=130040900&amp;ct=RowLabelsVI&amp;mt=8">QuiltSprig trên App Store<span aria-hidden="true">↗</span></a>
+  </aside>
+</main>
+<footer>
+  <a class="brand" href="../../vi/"><img src="../../mark.svg" width="30" height="30" alt="">QuiltSprig</a>
+  <a href="../../privacy/vi/">Quyền riêng tư</a>
+</footer>
+</body>
+</html>

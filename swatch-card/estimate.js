@@ -1,15 +1,17 @@
 /* The free Orchard stars chart cuts each square size from its own strips.
    Work in whole micrometres. Round each fabric for the shop, then round its
-   line cost to one cent. Skipping a fabric never changes the cutting chart. */
+   line cost to one minor currency unit (one đồng for VND). Skipping a
+   fabric never changes the cutting chart. */
 "use strict";
 const starFabrics = (() => {
   const sizes = typeof module !== "undefined" ? require("../calculator/plan.js") :
     { INCH, validDimension, lengthInfo };
   const counts = [[16,16],[0,8],[0,4],[0,8],[0,4],[0,8]];
   const units = {yd:8, m:10};
-  function cents(input) {
+  function cents(input,currency) {
     const raw=String(input).trim().replace(",",".");
     if(!raw) return null;
+    if(currency==="VND")return /^\d{1,7}$/.test(raw) ? Number(raw) : NaN;
     if(!/^(?:\d{1,5}(?:\.\d{1,2})?|\.\d{1,2})$/.test(raw)) return NaN;
     const [major,minor=""] = raw.split(".");
     return Number(major)*100+Number(minor.padEnd(2,"0"));

@@ -63,7 +63,7 @@ button{border:1px solid var(--line);background:none;color:var(--pine);font-weigh
 #swatches input::-webkit-color-swatch{border:1px solid var(--line);border-radius:5px}
 #swatches input::-moz-color-swatch{border:1px solid var(--line);border-radius:5px}
 #manual{width:100%;min-width:0;font-size:16px;padding:9px}
-#swatch-card{font-weight:650;display:block;padding-block:6px;text-decoration-thickness:1px}
+#swatch-card,#fabric-palette{font-weight:650;display:block;padding-block:6px;text-decoration-thickness:1px}
 @media(max-width:500px){.choices button{padding-inline:10px}}
 #status:empty{display:none}
 .text-link{border:none;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
@@ -142,3 +142,33 @@ footer .brand{font-size:21px}
   th,td{font-size:13px;padding:8px 3px}
   .store{font-size:13px;padding:8px 10px}
 }
+
+/* A native language picker works with a keyboard, VoiceOver and touch. */
+header .language-control{
+  display:inline-flex;position:relative;align-items:center;justify-content:center;
+  min-width:54px;height:40px;gap:5px;font:700 13px system-ui,sans-serif;
+  color:var(--pine);border:1px solid var(--line);border-radius:24px;cursor:pointer
+}
+header .language-control:hover{background:#fff}
+header .language-control:focus-within{outline:3px solid var(--clay);outline-offset:3px}
+header #site-language{
+  display:block;position:absolute;inset:0;opacity:0;overflow:hidden;cursor:pointer;-webkit-appearance:none;appearance:none;
+  width:100%;max-width:100%;height:100%;min-height:0;min-width:0;padding:0;border:0;font-size:16px
+}
+nav.languages,footer nav{flex-wrap:wrap}
+@media(max-width:960px){
+  header{flex-wrap:wrap}
+  header nav:not(.languages){order:3;width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}
+}
+@media(max-width:460px){
+  body header{gap:8px}
+  header .language-control{min-width:44px;height:40px;gap:3px;font-size:12px}
+  header .language-control svg{width:15px}
+}
+@media(max-width:390px){
+  body header .brand{font-size:20px;gap:5px}
+  body header .brand img{width:26px;height:26px}
+  body header .store{font-size:13px;padding-inline:10px}
+  body header .store span{display:none}
+}
+@media print{header .language-control{display:none}}
